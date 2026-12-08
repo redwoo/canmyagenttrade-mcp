@@ -1,0 +1,17 @@
+name: Sync data
+on:
+  schedule:
+    - cron: "41 1 * * *"   # daily 01:41 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync from canmyagenttrade.com
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash scripts/sync-data.sh
