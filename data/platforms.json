@@ -1,0 +1,5074 @@
+[
+ {
+  "affiliateKey": "ibkr",
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "yes",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "yes",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "yes",
+    "NL": "yes",
+    "PH": "yes",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "yes",
+    "US": "yes",
+    "VN": "yes",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://www.interactivebrokers.com/en/accounts/countries-list.php",
+    "https://www.interactivebrokers.com/en/home.php"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade-with-approval"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "perplexity",
+     "grok"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "IBKR AI Integration (MCP)",
+    "type": "agent-guide",
+    "url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "Listed in the Claude connector directory: \"Trade, invest, analyze, and manage global markets\"",
+    "status": "verified",
+    "url": "https://claude.com/connectors"
+   },
+   {
+    "checked": "2026-12-04",
+    "claim": "Refer a Friend pays the referrer USD 200 per funded referral, max 15 a year",
+    "status": "verified",
+    "url": "https://www.interactivebrokers.com/support/faq/content/refer-friend-program-work-121296038"
+   }
+  ],
+  "guardrails": [
+   "Orders are created as instructions for the client to confirm"
+  ],
+  "kind": "broker",
+  "level": 5,
+  "levelStatus": "verified",
+  "levelWhy": "Listed in the Claude connector directory with account, market-data and order-instruction tools; OAuth sign-in.",
+  "mcp": "remote",
+  "name": "Interactive Brokers",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures",
+   "crypto-spot",
+   "forex",
+   "cfd",
+   "prediction"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "interactive-brokers",
+  "website": "https://www.interactivebrokers.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "unknown",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "unknown",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.questrade.com/learning/questrade-basics/how-to-open-an-account/who-can-open-an-account",
+    "https://www.questrade.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade-with-approval"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "cursor",
+     "vscode-copilot",
+     "codex",
+     "goose",
+     "zed",
+     "gemini-cli",
+     "hermes",
+     "opencode"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Questrade MCP technical reference",
+    "type": "mcp",
+    "url": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "Listed in the Claude connector directory: check portfolio, real-time market data, explore trades",
+    "status": "verified",
+    "url": "https://claude.com/connectors"
+   }
+  ],
+  "guardrails": [
+   "Orders are created as instructions"
+  ],
+  "kind": "broker",
+  "level": 5,
+  "levelStatus": "verified",
+  "levelWhy": "Listed in the Claude connector directory with portfolio, market-data and order-instruction tools.",
+  "mcp": "remote",
+  "name": "Questrade",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "forex",
+   "cfd"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "questrade",
+  "website": "https://www.questrade.com"
+ },
+ {
+  "auth": [
+   "oauth",
+   "api-key"
+  ],
+  "availability": {
+   "agentScope": "Cloud MCP mainly for US, Hong Kong and Singapore accounts; other regions phased.",
+   "agentScopeStatus": "reported",
+   "open": {
+    "AE": "no",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "unknown",
+    "GB": "yes",
+    "HK": "yes",
+    "ID": "yes",
+    "IN": "no",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "no",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "no",
+    "NL": "yes",
+    "PH": "no",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "no",
+    "US": "yes",
+    "VN": "no",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://www.webull.com",
+    "https://www.webull.eu",
+    "https://www.webull.com.sg",
+    "https://www.webull-uk.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade-with-approval"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "codex",
+     "cursor",
+     "grok",
+     "zed",
+     "kiro",
+     "cherry-studio"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Webull OpenAPI MCP",
+    "type": "mcp",
+    "url": "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "kiro"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: webull-inc/webull-openapi-mcp",
+    "type": "github",
+    "url": "https://github.com/webull-inc/webull-openapi-mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Webull OpenAPI Python SDK",
+    "type": "github",
+    "url": "https://github.com/webull-inc/openapi-python-sdk"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "Cloud MCP is hosted by Webull; users connect through OAuth",
+    "status": "verified",
+    "url": "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/"
+   },
+   {
+    "checked": "2026-12-05",
+    "claim": "Official local MCP server, Apache-2.0",
+    "status": "verified",
+    "url": "https://github.com/webull-inc/webull-openapi-mcp"
+   },
+   {
+    "checked": "2026-12-05",
+    "claim": "Listed in the Claude connector directory",
+    "status": "verified",
+    "url": "https://claude.com/connectors"
+   }
+  ],
+  "guardrails": [
+   "Trading tools can be disabled (WEBULL_TOOLSETS)",
+   "Cloud MCP prepares trades for approval",
+   "Disconnect any time"
+  ],
+  "kind": "broker",
+  "launched": "2026-06-11",
+  "level": 5,
+  "levelStatus": "verified",
+  "levelWhy": "Hosted Cloud MCP with OAuth, an open-source local MCP, and a Claude connector directory listing.",
+  "mcp": "local+remote",
+  "mcpUrl": "https://api.webull.com/mcp",
+  "name": "Webull",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures",
+   "crypto-spot",
+   "prediction"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "webull",
+  "website": "https://www.webull.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "agentScope": "Agentic Trading is for eligible US customers; the UK is announced as next.",
+   "agentScopeStatus": "verified",
+   "open": {
+    "AE": "no",
+    "AU": "no",
+    "BR": "no",
+    "CA": "unknown",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "no",
+    "ID": "no",
+    "IN": "no",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "no",
+    "MX": "no",
+    "MY": "no",
+    "NG": "no",
+    "NL": "yes",
+    "PH": "no",
+    "SG": "no",
+    "TH": "no",
+    "TR": "no",
+    "US": "yes",
+    "VN": "no",
+    "ZA": "no"
+   },
+   "sources": [
+    "https://robinhood.com/us/en/support/articles/account-eligibility/",
+    "https://robinhood.com/gb/en/",
+    "https://robinhood.com/eu/en/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "perplexity",
+     "grok",
+     "openclaw",
+     "replit"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Onboarding an external agent",
+    "type": "agent-guide",
+    "url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "perplexity",
+     "grok",
+     "openclaw",
+     "replit"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Agentic Trading overview",
+    "type": "agent-guide",
+    "url": "https://robinhood.com/us/en/support/articles/agentic-trading-overview/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Robinhood Crypto Trading API Docs",
+    "type": "api",
+    "url": "https://docs.robinhood.com/crypto/trading/"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "MCP link https://agent.robinhood.com/mcp/trading; setup for Claude Code, Claude Desktop, ChatGPT, Codex, Cursor",
+    "status": "verified",
+    "url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/"
+   },
+   {
+    "checked": "2026-12-05",
+    "claim": "Agentic Trading connects a third-party agent to a dedicated account",
+    "status": "verified",
+    "url": "https://robinhood.com/us/en/agentic-trading"
+   }
+  ],
+  "guardrails": [
+   "Dedicated Agentic account",
+   "Push notification on every trade",
+   "Client asks permission before tool actions"
+  ],
+  "kind": "broker",
+  "launched": "2026-05-27",
+  "level": 4,
+  "levelStatus": "verified",
+  "levelWhy": "Hosted Trading MCP with OAuth into a dedicated Agentic account; added as a custom connector, not a directory listing.",
+  "mcp": "remote",
+  "mcpUrl": "https://agent.robinhood.com/mcp/trading",
+  "name": "Robinhood",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "crypto-spot",
+   "futures",
+   "prediction"
+  ],
+  "productsStatus": "reported",
+  "publicApi": false,
+  "slug": "robinhood",
+  "website": "https://robinhood.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "agentScope": "US accounts only.",
+   "agentScopeStatus": "reported",
+   "open": {
+    "AE": "no",
+    "AU": "no",
+    "BR": "no",
+    "CA": "no",
+    "DE": "no",
+    "ES": "no",
+    "FR": "no",
+    "GB": "no",
+    "HK": "no",
+    "ID": "no",
+    "IN": "no",
+    "IT": "no",
+    "JP": "no",
+    "KR": "no",
+    "MX": "no",
+    "MY": "no",
+    "NG": "no",
+    "NL": "no",
+    "PH": "no",
+    "SG": "no",
+    "TH": "no",
+    "TR": "no",
+    "US": "yes",
+    "VN": "no",
+    "ZA": "no"
+   },
+   "sources": [
+    "https://public.com/learn/who-can-open-a-public-account",
+    "https://public.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "note": "Public Holdings",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "perplexity"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Public hosted MCP server",
+    "type": "mcp",
+    "url": "https://public.com/api/docs/templates/hosted-mcp"
+   },
+   {
+    "agents": [
+     "perplexity"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Perplexity Agent Skill",
+    "type": "skill",
+    "url": "https://public.com/api/docs/templates/perplexity-agent-skill"
+   },
+   {
+    "agents": [
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OpenClaw Agent Skill",
+    "type": "skill",
+    "url": "https://public.com/api/docs/templates/openclaw-agent-skill"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "PublicDotCom/publicdotcom-mcp-server",
+    "type": "github",
+    "url": "https://github.com/PublicDotCom/publicdotcom-mcp-server"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "Claude directory: view your Public portfolio, market data and preflight trades",
+    "status": "verified",
+    "url": "https://claude.com/connectors"
+   }
+  ],
+  "guardrails": [
+   "Preflight checks before trades"
+  ],
+  "kind": "broker",
+  "level": 4,
+  "levelStatus": "verified",
+  "levelWhy": "Listed in the Claude connector directory with portfolio, market data and trade preflight; execution not confirmed.",
+  "mcp": "remote",
+  "name": "Public",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "crypto-spot"
+  ],
+  "publicApi": true,
+  "slug": "public",
+  "website": "https://public.com"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "yes",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "yes",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "yes",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "yes",
+    "US": "yes",
+    "VN": "yes",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://alpaca.markets",
+    "https://docs.alpaca.markets"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "cursor",
+     "gemini-cli",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: alpacahq/alpaca-mcp-server",
+    "type": "github",
+    "url": "https://github.com/alpacahq/alpaca-mcp-server"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Official MCP server repository",
+    "status": "reported",
+    "url": "https://github.com/alpacahq/alpaca-mcp-server"
+   }
+  ],
+  "guardrails": [
+   "Paper trading by default",
+   "Toolset selection"
+  ],
+  "kind": "broker",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Official open-source local MCP server using API keys; paper trading by default.",
+  "mcp": "local",
+  "mcpUrl": "https://github.com/alpacahq/alpaca-mcp-server",
+  "name": "Alpaca",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "crypto-spot"
+  ],
+  "publicApi": true,
+  "slug": "alpaca",
+  "website": "https://alpaca.markets"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "agentScope": "Kite MCP works with Indian Zerodha accounts.",
+   "agentScopeStatus": "reported",
+   "open": {
+    "AE": "no",
+    "AU": "no",
+    "BR": "no",
+    "CA": "no",
+    "DE": "no",
+    "ES": "no",
+    "FR": "no",
+    "GB": "no",
+    "HK": "no",
+    "ID": "no",
+    "IN": "yes",
+    "IT": "no",
+    "JP": "no",
+    "KR": "no",
+    "MX": "no",
+    "MY": "no",
+    "NG": "no",
+    "NL": "no",
+    "PH": "no",
+    "SG": "no",
+    "TH": "no",
+    "TR": "no",
+    "US": "no",
+    "VN": "no",
+    "ZA": "no"
+   },
+   "sources": [
+    "https://support.zerodha.com",
+    "https://zerodha.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kite Connect Agent Setup Documentation",
+    "type": "agent-guide",
+    "url": "https://kite.trade/docs/connect/v3/agent-setup/"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "zerodha/kite-mcp-server",
+    "type": "github",
+    "url": "https://github.com/zerodha/kite-mcp-server"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kite Connect 3 API Docs",
+    "type": "api",
+    "url": "https://kite.trade/docs/connect/v3/"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Kite MCP server",
+    "status": "reported",
+    "url": "https://github.com/zerodha/kite-mcp-server"
+   }
+  ],
+  "guardrails": [
+   "Session-level authorisation"
+  ],
+  "kind": "broker",
+  "level": 4,
+  "levelStatus": "reported",
+  "levelWhy": "Hosted Kite MCP with Kite login, plus an open-source server.",
+  "mcp": "local+remote",
+  "mcpUrl": "https://mcp.kite.trade/mcp",
+  "name": "Zerodha",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures"
+  ],
+  "publicApi": true,
+  "slug": "zerodha",
+  "website": "https://zerodha.com"
+ },
+ {
+  "affiliateKey": "longbridge",
+  "auth": [
+   "oauth",
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "unknown",
+    "BR": "unknown",
+    "CA": "unknown",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "yes",
+    "ID": "yes",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "yes",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://longbridge.com",
+    "https://longbridge.com/en/support"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "status": "reported"
+   },
+   {
+    "client": "chatgpt",
+    "status": "reported"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "openclaw",
+     "zed",
+     "cherry-studio"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Longbridge Developer Portal & Documentation",
+    "type": "api",
+    "url": "https://open.longbridge.com"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "OpenAPI and MCP",
+    "status": "reported",
+    "url": "https://open.longbridge.com"
+   }
+  ],
+  "guardrails": [
+   "OAuth scopes"
+  ],
+  "kind": "broker",
+  "level": 4,
+  "levelStatus": "reported",
+  "levelWhy": "Reported hosted MCP with OAuth 2.1 and an open-source server.",
+  "mcp": "local+remote",
+  "name": "Longbridge",
+  "products": [
+   "stocks",
+   "options",
+   "etfs"
+  ],
+  "publicApi": true,
+  "slug": "longbridge",
+  "website": "https://longbridge.com"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "no",
+    "BR": "yes",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "yes",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "yes",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "yes",
+    "NL": "yes",
+    "PH": "yes",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "yes",
+    "US": "yes",
+    "VN": "yes",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://tradier.com",
+    "https://support.tradier.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tradier Developer Portal",
+    "type": "api",
+    "url": "https://docs.tradier.com/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tradier API documentation",
+    "type": "api",
+    "url": "https://documentation.tradier.com"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Tradier API",
+    "status": "reported",
+    "url": "https://documentation.tradier.com"
+   }
+  ],
+  "guardrails": [
+   "Sandbox environment"
+  ],
+  "kind": "broker",
+  "level": 4,
+  "levelStatus": "reported",
+  "levelWhy": "Reported hosted MCP with trading and a sandbox.",
+  "mcp": "remote",
+  "name": "Tradier",
+  "products": [
+   "stocks",
+   "options",
+   "etfs"
+  ],
+  "publicApi": true,
+  "slug": "tradier",
+  "website": "https://tradier.com"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "no",
+    "ID": "no",
+    "IN": "no",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "unknown",
+    "MX": "yes",
+    "MY": "no",
+    "NG": "no",
+    "NL": "yes",
+    "PH": "no",
+    "SG": "yes",
+    "TH": "no",
+    "TR": "no",
+    "US": "yes",
+    "VN": "no",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://www.etoro.com/customer-service/help/1281273772/what-countries-are-blocked-from-using-etoro/",
+    "https://www.etoro.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "perplexity"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "eToro Builders Portal",
+    "type": "agent-guide",
+    "url": "https://builders.etoro.com"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "cursor",
+     "gemini-cli",
+     "perplexity",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "eToro API Docs",
+    "type": "api",
+    "url": "https://api-portal.etoro.com"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "eToro public API",
+    "status": "reported",
+    "url": "https://api-portal.etoro.com"
+   }
+  ],
+  "guardrails": [
+   "Demo and live accounts separated"
+  ],
+  "kind": "broker",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Reported public API with an MCP endpoint and demo/live separation.",
+  "mcp": "remote",
+  "name": "eToro",
+  "products": [
+   "stocks",
+   "etfs",
+   "crypto-spot",
+   "forex",
+   "cfd"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "etoro",
+  "website": "https://www.etoro.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "no",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "yes",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "no",
+    "NL": "yes",
+    "PH": "yes",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "no",
+    "US": "yes",
+    "VN": "no",
+    "ZA": "no"
+   },
+   "sources": [
+    "https://support.tastytrade.com/support/s/solutions/articles/43000435355",
+    "https://tastytrade.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "zed"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "tastytrade/tastytrade-mcp",
+    "type": "github",
+    "url": "https://github.com/tastytrade/tastytrade-mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "tastytrade Developer Portal",
+    "type": "api",
+    "url": "https://developer.tastytrade.com"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "tastytrade Open API",
+    "status": "reported",
+    "url": "https://developer.tastytrade.com"
+   }
+  ],
+  "guardrails": [
+   "Dry-run before orders"
+  ],
+  "kind": "broker",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Reported official self-hosted MCP with dry-run checks.",
+  "mcp": "local",
+  "name": "tastytrade",
+  "products": [
+   "stocks",
+   "options",
+   "futures",
+   "crypto-spot",
+   "forex"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "tastytrade",
+  "website": "https://tastytrade.com"
+ },
+ {
+  "affiliateKey": "tiger",
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "agentScope": "TigerGPT for Singapore, Hong Kong, Australia and New Zealand; OpenAPI MCP for OpenAPI-enabled accounts.",
+   "agentScopeStatus": "reported",
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "unknown",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "yes",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "no",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.tigerbrokers.com.sg",
+    "https://www.tigerbrokers.com.au",
+    "https://www.tigerbrokers.com.hk",
+    "https://www.itiger.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [
+   {
+    "client": "openclaw",
+    "status": "reported"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "trae"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "tigerfintech/openapi-python-sdk",
+    "type": "github",
+    "url": "https://github.com/tigerfintech/openapi-python-sdk"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "kiro"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tiger OpenAPI introduction",
+    "type": "api",
+    "url": "https://quant.itigerup.com/openapi/en/python/overview/introduction.html"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tiger OpenAPI Documentation",
+    "type": "api",
+    "url": "https://docs-en.itigerup.com/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tiger Open Platform Home",
+    "type": "api",
+    "url": "https://www.tigerbrokers.com.sg/openapi"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Tiger OpenAPI",
+    "status": "reported",
+    "url": "https://quant.itigerup.com/openapi/en/python/overview/introduction.html"
+   }
+  ],
+  "guardrails": [
+   "Read-only switch (TIGERMCP_READONLY)"
+  ],
+  "kind": "broker",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Reported official tigermcp package and agent skill over OpenAPI keys.",
+  "mcp": "local",
+  "name": "Tiger Brokers",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures"
+  ],
+  "publicApi": true,
+  "slug": "tiger-brokers",
+  "website": "https://www.itiger.com"
+ },
+ {
+  "affiliateKey": "moomoo",
+  "auth": [
+   "local-gateway"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "yes",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "yes",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "yes",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.moomoo.com/",
+    "https://www.moomoo.com/sg",
+    "https://www.futuhk.com/",
+    "https://mcp.moomoo.com/mcp"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "openclaw",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Moomoo Agent Hub",
+    "type": "github",
+    "url": "https://github.com/MoomooOpen/moomoo-agent-hub"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "grok"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Moomoo Agent Plugin",
+    "type": "github",
+    "url": "https://github.com/MoomooOpen/moomoo-agent-plugin"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Futu Agent Hub",
+    "type": "github",
+    "url": "https://github.com/FutunnOpen/futu-agent-hub"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Moomoo CLI",
+    "type": "github",
+    "url": "https://github.com/MoomooOpen/moomoo-cli"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "moomoo OpenAPI",
+    "type": "api",
+    "url": "https://openapi.moomoo.com"
+   },
+   {
+    "agents": [
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Futu OpenAPI Documentation",
+    "type": "api",
+    "url": "https://openapi.futunn.com/futu-api-doc/"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Futu OpenAPI",
+    "status": "reported",
+    "url": "https://openapi.moomoo.com"
+   }
+  ],
+  "guardrails": [
+   "Paper trading available"
+  ],
+  "kind": "broker",
+  "level": 2,
+  "levelStatus": "reported",
+  "levelWhy": "OpenAPI through the local OpenD gateway; MCP only from the community.",
+  "mcp": "community",
+  "name": "moomoo / Futu",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures"
+  ],
+  "publicApi": true,
+  "slug": "moomoo",
+  "website": "https://www.moomoo.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "agentScope": "Agent pilots are for US retail clients; international accounts not stated.",
+   "agentScopeStatus": "reported",
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "no",
+    "GB": "yes",
+    "HK": "yes",
+    "ID": "unknown",
+    "IN": "yes",
+    "IT": "unknown",
+    "JP": "yes",
+    "KR": "unknown",
+    "MX": "yes",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.schwab.com/",
+    "https://international.schwab.com/",
+    "https://www.schwab.com.sg/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "note": "Schwab Advisor Services, professional use only",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Charles Schwab Developer Portal",
+    "type": "api",
+    "url": "https://developer.schwab.com"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "schwab-mcp (Community MCP Server)",
+    "type": "github",
+    "url": "https://github.com/sudowealth/schwab-mcp"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "Claude directory: Schwab Advisor Services, for professional use only",
+    "status": "verified",
+    "url": "https://claude.com/connectors"
+   }
+  ],
+  "guardrails": [],
+  "kind": "broker",
+  "level": 2,
+  "levelStatus": "verified",
+  "levelWhy": "Retail clients: Trader API plus community MCPs. The Claude directory listing is for advisors only.",
+  "mcp": "community",
+  "name": "Charles Schwab",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures",
+   "forex"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "charles-schwab",
+  "website": "https://www.schwab.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "no",
+    "ID": "no",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "yes",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "no"
+   },
+   "sources": [
+    "https://www.home.saxo/",
+    "https://www.help.saxo/"
+   ],
+   "status": "reported",
+   "verified": {
+    "HK": {
+     "checked": "2026-12-06",
+     "source": "https://www.home.saxo/en-hk/campaigns/closure"
+    }
+   }
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Saxo Developer Portal",
+    "type": "api",
+    "url": "https://developer.saxo"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "saxo-mcp (Community Read-Only MCP Server)",
+    "type": "github",
+    "url": "https://github.com/jgalea/saxo-mcp"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Saxo OpenAPI",
+    "status": "reported",
+    "url": "https://www.developer.saxo"
+   }
+  ],
+  "guardrails": [],
+  "kind": "broker",
+  "level": 1,
+  "levelStatus": "reported",
+  "levelWhy": "OpenAPI with OAuth; no MCP found.",
+  "mcp": "none",
+  "name": "Saxo",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures",
+   "forex",
+   "cfd"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "saxo",
+  "website": "https://www.home.saxo"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "yes",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "yes",
+    "SG": "unknown",
+    "TH": "yes",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.trading212.com/",
+    "https://helpcentre.trading212.com/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Trading 212 Public API Reference",
+    "type": "api",
+    "url": "https://t212public-api-docs.redoc.ly/"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Trading 212 API",
+    "status": "reported",
+    "url": "https://t212public-api-docs.redoc.ly"
+   }
+  ],
+  "guardrails": [
+   "Demo environment"
+  ],
+  "kind": "broker",
+  "level": 2,
+  "levelStatus": "reported",
+  "levelWhy": "Beta REST API; community MCP only.",
+  "mcp": "community",
+  "name": "Trading 212",
+  "products": [
+   "stocks",
+   "etfs",
+   "forex",
+   "cfd"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "trading-212",
+  "website": "https://www.trading212.com"
+ },
+ {
+  "auth": [],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "no",
+    "BR": "no",
+    "CA": "no",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "yes",
+    "ID": "unknown",
+    "IN": "yes",
+    "IT": "unknown",
+    "JP": "yes",
+    "KR": "yes",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.firstrade.com/",
+    "https://www.firstrade.com/en/international"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [],
+  "directories": [],
+  "docs": [],
+  "evidence": [
+   {
+    "claim": "No public API listed",
+    "status": "reported",
+    "url": "https://www.firstrade.com"
+   }
+  ],
+  "guardrails": [],
+  "kind": "broker",
+  "level": 0,
+  "levelStatus": "reported",
+  "levelWhy": "No official trading API found.",
+  "mcp": "none",
+  "name": "Firstrade",
+  "products": [
+   "stocks",
+   "options",
+   "etfs"
+  ],
+  "publicApi": false,
+  "slug": "firstrade",
+  "website": "https://www.firstrade.com"
+ },
+ {
+  "affiliateKey": "usmart",
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "unknown",
+    "BR": "unknown",
+    "CA": "unknown",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "yes",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "yes",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "unknown",
+    "US": "unknown",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.usmart.sg/",
+    "https://www.usmartglobal.com/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "uSMART Open API Documentation",
+    "type": "api",
+    "url": "https://api-doc.usmart.sg"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "uSmart Open API",
+    "type": "api",
+    "url": "https://sg.usmartsecurities.com/open-api"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "uSMART SG Open API offers quote and trading interfaces",
+    "status": "verified",
+    "url": "https://sg.usmartsecurities.com/open-api"
+   },
+   {
+    "checked": "2026-12-05",
+    "claim": "Holds a Capital Markets Services licence from MAS",
+    "status": "verified",
+    "url": "https://apps.apple.com/app/id1600023952"
+   }
+  ],
+  "guardrails": [],
+  "kind": "broker",
+  "level": 1,
+  "levelStatus": "reported",
+  "levelWhy": "Open API for quotes and trading (application required); no MCP found.",
+  "mcp": "none",
+  "name": "uSMART SG",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures"
+  ],
+  "publicApi": true,
+  "slug": "usmart",
+  "website": "https://sg.usmartsecurities.com"
+ },
+ {
+  "affiliateKey": "endowus",
+  "auth": [],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "unknown",
+    "BR": "unknown",
+    "CA": "unknown",
+    "DE": "no",
+    "ES": "no",
+    "FR": "no",
+    "GB": "no",
+    "HK": "yes",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "no",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "no",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://endowus.com/",
+    "https://endowus.com/hk",
+    "https://help.endowus.com/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [],
+  "directories": [],
+  "docs": [],
+  "evidence": [
+   {
+    "claim": "Singapore investment platform for cash, CPF and SRS portfolios",
+    "status": "reported",
+    "url": "https://endowus.com"
+   }
+  ],
+  "guardrails": [],
+  "kind": "broker",
+  "level": 0,
+  "levelStatus": "reported",
+  "levelWhy": "Managed portfolios for cash, CPF and SRS; no public trading API found.",
+  "mcp": "none",
+  "name": "Endowus",
+  "products": [
+   "etfs"
+  ],
+  "publicApi": false,
+  "slug": "endowus",
+  "website": "https://endowus.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "agentScope": "Agent features follow account region; reported to exclude US, UK, EEA and Singapore.",
+   "agentScopeStatus": "reported",
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "no",
+    "DE": "unknown",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "unknown",
+    "HK": "unknown",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "unknown",
+    "MX": "yes",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "no",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "yes",
+    "TR": "yes",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://www.binance.com/en/terms",
+    "https://www.binance.com/en/legal/licenses"
+   ],
+   "status": "reported",
+   "verified": {
+    "SG": {
+     "checked": "2026-12-06",
+     "source": "https://www.coindesk.com/business/2021/09/27/binance-to-restrict-offerings-in-singapore/"
+    },
+    "US": {
+     "checked": "2026-12-06",
+     "source": "https://www.binance.com/en/legal/list-of-prohibited-countries/"
+    }
+   }
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade-with-approval",
+   "transfer"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "chatgpt",
+     "vscode-copilot",
+     "grok"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Binance MCP Server",
+    "type": "mcp",
+    "url": "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "CCXT MCP Server",
+    "type": "github",
+    "url": "https://github.com/ccxt/ccxt"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "Agent trades inside a dedicated Agentic sub-account; withdrawal permission never opened; each trade confirmed",
+    "status": "verified",
+    "url": "https://developers.binance.com/zh-CN/docs/agent-native/mcp-server/agentic"
+   },
+   {
+    "checked": "2026-12-05",
+    "claim": "Launched together with Binance Agent OS on 20 August",
+    "status": "verified",
+    "url": "https://crypto.news/binance-launches-agent-os-and-mcp-trading-server/"
+   }
+  ],
+  "guardrails": [
+   "Dedicated Agentic sub-account",
+   "Withdrawals never enabled",
+   "Every trade or transfer is confirmed by the user first"
+  ],
+  "kind": "exchange",
+  "launched": "2026-08-20",
+  "level": 4,
+  "levelStatus": "verified",
+  "levelWhy": "Hosted MCP server with account authorisation into a dedicated Agentic sub-account; no directory listing confirmed.",
+  "mcp": "remote",
+  "mcpUrl": "https://agent.binance.com/mcp/agentic",
+  "name": "Binance",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives"
+  ],
+  "publicApi": true,
+  "slug": "binance",
+  "website": "https://www.binance.com",
+  "x402": true
+ },
+ {
+  "affiliateKey": "okx",
+  "auth": [
+   "api-key",
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "unknown",
+    "HK": "no",
+    "ID": "unknown",
+    "IN": "no",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "no",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "yes",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.okx.com/help/terms-of-service",
+    "https://web3.okx.com/onchainos"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "note": "OKX-Global-ATK-Simple",
+    "status": "verified"
+   },
+   {
+    "client": "openclaw",
+    "note": "Agent Trade Kit supports OpenClaw",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "openclaw",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OKX Agent Trade Kit",
+    "type": "agent-guide",
+    "url": "https://www.okx.com/learn/agent-trade-kit"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OKX Agent Trade Kit (okx-trade-mcp)",
+    "type": "github",
+    "url": "https://github.com/okx/agent-trade-kit"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "windsurf"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OKX Agent Skills",
+    "type": "github",
+    "url": "https://github.com/okx/agent-skills"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "Agent Trade Kit: open-source MCP (okx-trade-mcp) for Claude, OpenClaw, Cursor; credentials never exposed to the LLM",
+    "status": "verified",
+    "url": "https://www.okx.com/learn/agent-trade-kit"
+   },
+   {
+    "checked": "2026-12-05",
+    "claim": "Listed in the Claude connector directory",
+    "status": "verified",
+    "url": "https://claude.com/connectors"
+   }
+  ],
+  "guardrails": [
+   "Keys stay in a local config, never shown to the model",
+   "Order tools are not registered when the key lacks trade permission"
+  ],
+  "kind": "exchange",
+  "level": 4,
+  "levelStatus": "verified",
+  "levelWhy": "Claude directory connector for markets and account data; trading through the open-source local Agent Trade Kit.",
+  "mcp": "local+remote",
+  "mcpUrl": "https://www.okx.com/learn/agent-trade-kit",
+  "name": "OKX",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives",
+   "onchain"
+  ],
+  "publicApi": true,
+  "slug": "okx",
+  "website": "https://www.okx.com",
+  "x402": true
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "no",
+    "BR": "no",
+    "CA": "no",
+    "DE": "no",
+    "ES": "no",
+    "FR": "no",
+    "GB": "no",
+    "HK": "no",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "no",
+    "JP": "no",
+    "KR": "no",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "no",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.gemini.com/areas-of-availability",
+    "https://support.gemini.com/hc/en-us/articles/205823016-What-areas-are-supported-by-Gemini"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Gemini Developer Platform",
+    "type": "api",
+    "url": "https://developer.gemini.com"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "Claude directory: secure read-only plugin for markets and trading accounts",
+    "status": "verified",
+    "url": "https://claude.com/connectors"
+   }
+  ],
+  "guardrails": [
+   "Read-only plugin"
+  ],
+  "kind": "exchange",
+  "level": 4,
+  "levelStatus": "verified",
+  "levelWhy": "Claude directory connector to trading accounts, described as read-only.",
+  "mcp": "remote",
+  "name": "Gemini (exchange)",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives",
+   "prediction"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "gemini",
+  "website": "https://www.gemini.com"
+ },
+ {
+  "auth": [],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://crypto.com/licenses",
+    "https://help.crypto.com/en/articles/2500695-crypto-com-app-geo-restrictions"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Crypto.com Agent Trading Skills",
+    "type": "github",
+    "url": "https://github.com/crypto-com/crypto-agent-trading"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-05",
+    "claim": "Claude directory: real-time prices, orders, charts; no sign-in",
+    "status": "verified",
+    "url": "https://claude.com/connectors"
+   }
+  ],
+  "guardrails": [
+   "No account access"
+  ],
+  "kind": "exchange",
+  "level": 2,
+  "levelStatus": "verified",
+  "levelWhy": "Claude directory connector for public market data only; no account access.",
+  "mcp": "remote",
+  "name": "Crypto.com",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives",
+   "prediction"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "crypto-com",
+  "website": "https://crypto.com"
+ },
+ {
+  "auth": [
+   "oauth",
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "yes",
+    "JP": "unknown",
+    "KR": "yes",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "yes",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "yes",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.coinbase.com/global",
+    "https://www.coinbase.com/legal/user_agreement"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade",
+   "transfer"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Coinbase AgentKit",
+    "type": "github",
+    "url": "https://github.com/coinbase/agentkit"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "perplexity",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Coinbase Developer Platform Documentation",
+    "type": "api",
+    "url": "https://docs.cdp.coinbase.com"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "AgentKit and CDP",
+    "status": "reported",
+    "url": "https://docs.cdp.coinbase.com"
+   }
+  ],
+  "guardrails": [
+   "Spend limits on server wallets"
+  ],
+  "kind": "exchange",
+  "level": 4,
+  "levelStatus": "reported",
+  "levelWhy": "Reported hosted MCP plus AgentKit; Coinbase originated the x402 payment protocol.",
+  "mcp": "local+remote",
+  "name": "Coinbase",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives",
+   "onchain",
+   "futures",
+   "prediction"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "coinbase",
+  "website": "https://www.coinbase.com",
+  "x402": true
+ },
+ {
+  "auth": [
+   "oauth",
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "no",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "no",
+    "ES": "yes",
+    "FR": "no",
+    "GB": "yes",
+    "HK": "no",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "no",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "no",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.bitget.com/academy/terms-of-use",
+    "https://www.bitget.com/support"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitget AI Agent MCP Server (agent-mcp)",
+    "type": "github",
+    "url": "https://github.com/Bitget-AI/agent-mcp"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "openclaw",
+     "windsurf"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitget AI Agent Hub",
+    "type": "github",
+    "url": "https://github.com/Bitget-AI/agent_hub"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "openclaw",
+     "windsurf"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitget AI Agent CLI",
+    "type": "github",
+    "url": "https://github.com/Bitget-AI/agent-cli"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitget AI Agent SDK",
+    "type": "github",
+    "url": "https://github.com/Bitget-AI/agent-sdk"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Bitget Agent Hub",
+    "status": "reported",
+    "url": "https://www.bitget.com"
+   }
+  ],
+  "guardrails": [
+   "Read-only mode",
+   "Demo trading"
+  ],
+  "kind": "exchange",
+  "level": 4,
+  "levelStatus": "reported",
+  "levelWhy": "Reported hosted and local MCP (Agent Hub) with read-only mode.",
+  "mcp": "local+remote",
+  "name": "Bitget",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives",
+   "forex",
+   "cfd"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "bitget",
+  "website": "https://www.bitget.com"
+ },
+ {
+  "auth": [
+   "oauth",
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "no",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "no",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "unknown",
+    "TR": "yes",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.bybit.com/en/help-center/article/Service-Restricted-Countries",
+    "https://www.bybit.eu/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bybit Official Trading MCP Server",
+    "type": "github",
+    "url": "https://github.com/bybit-exchange/trading-mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bybit API docs",
+    "type": "api",
+    "url": "https://bybit-exchange.github.io/docs/"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Bybit API docs",
+    "status": "reported",
+    "url": "https://bybit-exchange.github.io/docs/"
+   }
+  ],
+  "guardrails": [
+   "AI sub-account",
+   "Testnet"
+  ],
+  "kind": "exchange",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Reported official local MCP with AI sub-account keys.",
+  "mcp": "local",
+  "name": "Bybit",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives",
+   "forex",
+   "cfd"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "bybit",
+  "website": "https://www.bybit.com"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "no",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.kraken.com/legal",
+    "https://support.kraken.com/hc/en-us/articles/360001368823-Where-can-I-use-Kraken"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kraken CLI & Built-in MCP Server (kraken-cli)",
+    "type": "github",
+    "url": "https://github.com/krakenfx/kraken-cli"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "perplexity",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kraken API docs",
+    "type": "api",
+    "url": "https://docs.kraken.com"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Kraken API",
+    "status": "reported",
+    "url": "https://docs.kraken.com"
+   }
+  ],
+  "guardrails": [
+   "Paper trading"
+  ],
+  "kind": "exchange",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Reported official CLI with a local MCP mode and paper trading.",
+  "mcp": "local",
+  "name": "Kraken",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives",
+   "futures"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "kraken",
+  "website": "https://www.kraken.com"
+ },
+ {
+  "auth": [
+   "oauth",
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "no",
+    "HK": "no",
+    "ID": "no",
+    "IN": "no",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "no",
+    "MX": "unknown",
+    "MY": "no",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "no",
+    "SG": "no",
+    "TH": "no",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "no",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.gate.com/user-agreement",
+    "https://www.gate.com/legal/licenses"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "openclaw",
+     "qoder",
+     "trae"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Gate MCP Server",
+    "type": "github",
+    "url": "https://github.com/gate/gate-mcp"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Gate AI Skills",
+    "type": "github",
+    "url": "https://github.com/gate/gate-skills"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Gate CLI",
+    "type": "github",
+    "url": "https://github.com/gate/gate-cli"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Gate for AI",
+    "status": "reported",
+    "url": "https://www.gate.com"
+   }
+  ],
+  "guardrails": [],
+  "kind": "exchange",
+  "level": 4,
+  "levelStatus": "reported",
+  "levelWhy": "Reported hosted MCP.",
+  "mcp": "remote",
+  "name": "Gate",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives"
+  ],
+  "publicApi": true,
+  "slug": "gate",
+  "website": "https://www.gate.com"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "no",
+    "HK": "no",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "no",
+    "NG": "unknown",
+    "NL": "no",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.mexc.com/terms",
+    "https://www.mexc.com/mexc-api"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MEXC Official API Documentation",
+    "type": "github",
+    "url": "https://github.com/mexcdevelop/apidocs"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "MEXC Agent Trading Skills (Community)",
+    "type": "github",
+    "url": "https://github.com/mncrftfrcnm/mexc-agent-trading-skills"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "MEXC MCP Server (Community)",
+    "type": "github",
+    "url": "https://github.com/RyanLisse/mexc-mcp-server"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "MEXC API",
+    "status": "reported",
+    "url": "https://www.mexc.com/api-docs"
+   }
+  ],
+  "guardrails": [
+   "Read-only mode",
+   "Interactive confirmation for writes"
+  ],
+  "kind": "exchange",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Reported official CLI usable as a local MCP, with read-only mode.",
+  "mcp": "local",
+  "name": "MEXC",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives"
+  ],
+  "publicApi": true,
+  "slug": "mexc",
+  "website": "https://www.mexc.com"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "unknown",
+    "BR": "unknown",
+    "CA": "unknown",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "no",
+    "GB": "unknown",
+    "HK": "no",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "no",
+    "NG": "unknown",
+    "NL": "no",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.kucoin.com/legal/terms-of-use",
+    "https://www.kucoin.com/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "KuCoin Skills Hub",
+    "type": "github",
+    "url": "https://github.com/Kucoin/kucoin-skills-hub"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "KuCoin Universal SDK",
+    "type": "github",
+    "url": "https://github.com/Kucoin/kucoin-universal-sdk"
+   },
+   {
+    "agents": [
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "KuCoin API docs",
+    "type": "api",
+    "url": "https://www.kucoin.com/docs"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "CCXT MCP Server (Community, includes KuCoin)",
+    "type": "github",
+    "url": "https://github.com/Nayshins/mcp-server-ccxt"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "KuCoin API",
+    "status": "reported",
+    "url": "https://www.kucoin.com/docs"
+   }
+  ],
+  "guardrails": [
+   "Read-only API keys",
+   "Withdrawal allow-list"
+  ],
+  "kind": "exchange",
+  "level": 2,
+  "levelStatus": "reported",
+  "levelWhy": "Public API; MCP only through community wrappers such as CCXT.",
+  "mcp": "community",
+  "name": "KuCoin",
+  "products": [
+   "crypto-spot",
+   "crypto-derivatives"
+  ],
+  "publicApi": true,
+  "slug": "kucoin",
+  "website": "https://www.kucoin.com"
+ },
+ {
+  "auth": [
+   "wallet-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "unknown",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "yes",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "yes",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "yes",
+    "NL": "yes",
+    "PH": "yes",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "yes",
+    "US": "no",
+    "VN": "yes",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://app.hyperliquid.xyz/terms"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Hyperliquid docs",
+    "type": "api",
+    "url": "https://hyperliquid.gitbook.io/hyperliquid-docs"
+   },
+   {
+    "agents": [
+     "claude",
+     "kiro"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "Hyperliquid MCP Server (edkdev/hyperliquid-mcp, Community)",
+    "type": "github",
+    "url": "https://github.com/edkdev/hyperliquid-mcp"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Hyperliquid API docs",
+    "status": "reported",
+    "url": "https://hyperliquid.gitbook.io/hyperliquid-docs"
+   }
+  ],
+  "guardrails": [
+   "API wallets cannot withdraw"
+  ],
+  "kind": "exchange",
+  "level": 2,
+  "levelStatus": "reported",
+  "levelWhy": "Public API with agent (API) wallets that cannot withdraw; MCP from the community.",
+  "mcp": "community",
+  "name": "Hyperliquid",
+  "products": [
+   "crypto-derivatives",
+   "crypto-spot",
+   "onchain"
+  ],
+  "publicApi": true,
+  "slug": "hyperliquid",
+  "website": "https://hyperliquid.xyz"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "yes",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "yes",
+    "MY": "unknown",
+    "NG": "yes",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "yes",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://www.bitstamp.net/terms-of-use/",
+    "https://www.bitstamp.net/licenses/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitstamp REST & WebSocket API Portal",
+    "type": "api",
+    "url": "https://www.bitstamp.net/api/"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "CCXT Library (Community, includes Bitstamp)",
+    "type": "github",
+    "url": "https://github.com/ccxt/ccxt"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Bitstamp API",
+    "status": "reported",
+    "url": "https://www.bitstamp.net/api/"
+   }
+  ],
+  "guardrails": [],
+  "kind": "exchange",
+  "level": 1,
+  "levelStatus": "reported",
+  "levelWhy": "Public API; no MCP found.",
+  "mcp": "none",
+  "name": "Bitstamp",
+  "products": [
+   "crypto-spot"
+  ],
+  "publicApi": true,
+  "slug": "bitstamp",
+  "website": "https://www.bitstamp.net"
+ },
+ {
+  "auth": [
+   "wallet-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "yes",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "yes",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "yes",
+    "NL": "yes",
+    "PH": "yes",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "yes",
+    "US": "yes",
+    "VN": "yes",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://consensys.io/terms-of-use",
+    "https://metamask.io/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "account-read",
+   "transfer"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "grok"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MetaMask Agent Skills",
+    "type": "github",
+    "url": "https://github.com/MetaMask/agent-skills"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MetaMask Client MCP Core",
+    "type": "github",
+    "url": "https://github.com/MetaMask/client-mcp-core"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MetaMask x402 MCP Server",
+    "type": "github",
+    "url": "https://github.com/MetaMask/mcp-x402"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "MetaMask Delegation Toolkit",
+    "status": "reported",
+    "url": "https://docs.metamask.io"
+   }
+  ],
+  "guardrails": [
+   "Spending caps",
+   "Time windows",
+   "Contract allow-lists"
+  ],
+  "kind": "wallet",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Reported Delegation Toolkit with scoped, limited permissions for agents and x402 support.",
+  "mcp": "local",
+  "name": "MetaMask",
+  "products": [
+   "onchain"
+  ],
+  "publicApi": true,
+  "slug": "metamask",
+  "website": "https://metamask.io",
+  "x402": true
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "yes",
+    "ID": "yes",
+    "IN": "yes",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "yes",
+    "MX": "yes",
+    "MY": "yes",
+    "NG": "yes",
+    "NL": "yes",
+    "PH": "yes",
+    "SG": "yes",
+    "TH": "yes",
+    "TR": "yes",
+    "US": "yes",
+    "VN": "yes",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://phantom.com/terms",
+    "https://phantom.com/learn/developers"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "account-read",
+   "trade",
+   "transfer"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Phantom Agent Kit (MCP Server, Skills, Rules & Subagents)",
+    "type": "github",
+    "url": "https://github.com/phantom/phantom-agent-kit"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Phantom developer docs",
+    "type": "api",
+    "url": "https://docs.phantom.com"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Phantom developer docs",
+    "status": "reported",
+    "url": "https://docs.phantom.com"
+   }
+  ],
+  "guardrails": [
+   "Scoped session keys",
+   "Spend limits"
+  ],
+  "kind": "wallet",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Reported official local MCP server with scoped session keys.",
+  "mcp": "local",
+  "name": "Phantom",
+  "products": [
+   "onchain"
+  ],
+  "publicApi": true,
+  "slug": "phantom",
+  "website": "https://phantom.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "agentScope": "The MCP is offered to IG Australia accounts, read-only.",
+   "agentScopeStatus": "verified",
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "unknown",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://www.ig.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read"
+  ],
+  "cfd": true,
+  "directories": [
+   {
+    "client": "chatgpt",
+    "note": "IG Australia accounts",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "IG AI assistant (MCP)",
+    "type": "agent-guide",
+    "url": "https://www.ig.com/au/trading-platforms/ai-assistant"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "IG Labs REST trading API",
+    "type": "api",
+    "url": "https://labs.ig.com/"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "GitHub: kea0811/ig-trading-mcp",
+    "type": "github",
+    "url": "https://github.com/kea0811/ig-trading-mcp"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-06",
+    "claim": "Read-only MCP over OAuth; ChatGPT now, Claude coming soon",
+    "status": "verified",
+    "url": "https://www.ig.com/au/trading-platforms/ai-assistant"
+   },
+   {
+    "checked": "2026-12-06",
+    "claim": "IG Australia launched its MCP server for ChatGPT",
+    "status": "verified",
+    "url": "https://www.financemagnates.com/forex/ig-australia-launches-mcp-server-opens-its-trading-platform-to-chatgpt/"
+   },
+   {
+    "claim": "IG REST trading API",
+    "status": "reported",
+    "url": "https://labs.ig.com/"
+   }
+  ],
+  "guardrails": [
+   "Read-only access"
+  ],
+  "kind": "broker",
+  "launched": "2026-05-28",
+  "level": 4,
+  "levelStatus": "verified",
+  "levelWhy": "Official MCP with OAuth, read-only: positions, prices, orders and account data. Available in ChatGPT for IG Australia; Claude support announced as coming soon.",
+  "mcp": "remote",
+  "name": "IG",
+  "products": [
+   "forex",
+   "cfd",
+   "stocks",
+   "etfs",
+   "options",
+   "futures",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "ig",
+  "website": "https://www.ig.com"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "yes",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.oanda.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "cfd": true,
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OANDA developer portal (v20 API)",
+    "type": "api",
+    "url": "https://developer.oanda.com/"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "OANDA provides an official v20 REST and streaming API with Personal Access Token authentication for pricing, account read, and order execution across live and fxTrade Practice accounts.",
+    "status": "reported",
+    "url": "https://developer.oanda.com/"
+   },
+   {
+    "claim": "Community-built MCP servers such as BJLG-92/oanda-mcp-server wrap the OANDA v20 REST API for AI agents; no official OANDA MCP server exists.",
+    "status": "reported",
+    "url": "https://github.com/BJLG-92/oanda-mcp-server"
+   }
+  ],
+  "guardrails": [
+   "Practice (demo) accounts"
+  ],
+  "kind": "broker",
+  "level": 2,
+  "levelStatus": "reported",
+  "levelWhy": "v20 REST and streaming API for live and practice accounts; MCP only from the community.",
+  "mcp": "community",
+  "name": "OANDA",
+  "products": [
+   "forex",
+   "cfd",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "oanda",
+  "website": "https://www.oanda.com"
+ },
+ {
+  "auth": [
+   "api-key",
+   "credentials"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "yes",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.forex.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "cfd": true,
+  "directories": [],
+  "docs": [],
+  "evidence": [
+   {
+    "claim": "FOREX.com offers a REST trading API (requiring an AppKey requested via support) and an institutional FIX API for automated market data retrieval, account access, and order execution.",
+    "status": "reported",
+    "url": "https://www.forex.com"
+   }
+  ],
+  "guardrails": [
+   "Demo account"
+  ],
+  "kind": "broker",
+  "level": 1,
+  "levelStatus": "reported",
+  "levelWhy": "Offers official REST and institutional FIX trading APIs upon account and AppKey approval, with no official or dedicated FOREX.com MCP server.",
+  "mcp": "none",
+  "name": "FOREX.com",
+  "products": [
+   "forex",
+   "cfd",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "forex-com",
+  "website": "https://www.forex.com"
+ },
+ {
+  "auth": [
+   "api-key",
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "no",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "unknown",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://pepperstone.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "cfd": true,
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "cTrader AI Agent Connect (Spotware, for cTrader accounts)",
+    "type": "agent-guide",
+    "url": "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Pepperstone supports algorithmic and API trading through cTrader Automate, FIX API, and MetaTrader 4/5.",
+    "status": "reported",
+    "url": "https://pepperstone.com"
+   },
+   {
+    "claim": "Spotware provides cTrader AI Agent Connect and ctrader-agent-plugin MCP servers that can bridge cTrader broker accounts to AI agents, though Pepperstone does not publish its own official MCP server.",
+    "status": "reported",
+    "url": "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   }
+  ],
+  "guardrails": [
+   "Demo account"
+  ],
+  "kind": "broker",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "No Pepperstone MCP. On a cTrader account you can use cTrader AI Agent Connect, the official MCP servers from Spotware.",
+  "mcp": "local+remote",
+  "name": "Pepperstone",
+  "products": [
+   "forex",
+   "cfd",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "pepperstone",
+  "website": "https://pepperstone.com"
+ },
+ {
+  "auth": [
+   "api-key",
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "unknown",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.icmarkets.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "cfd": true,
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "cTrader AI Agent Connect (Spotware, for cTrader accounts)",
+    "type": "agent-guide",
+    "url": "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "cTrader Open API",
+    "type": "api",
+    "url": "https://help.ctrader.com/open-api/"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "IC Markets supports programmatic trading via cTrader FIX 4.4 API, cTrader Open API, and MetaTrader 4/5 platforms.",
+    "status": "reported",
+    "url": "https://www.icmarkets.com"
+   },
+   {
+    "claim": "No official IC Markets MCP server is published; cTrader accounts can connect to AI agents through Spotware's third-party cTrader MCP server.",
+    "status": "reported",
+    "url": "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   }
+  ],
+  "guardrails": [
+   "Demo account"
+  ],
+  "kind": "broker",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "No IC Markets MCP. On a cTrader account you can use cTrader AI Agent Connect, the official MCP servers from Spotware.",
+  "mcp": "local+remote",
+  "name": "IC Markets",
+  "products": [
+   "forex",
+   "cfd",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "ic-markets",
+  "website": "https://www.icmarkets.com"
+ },
+ {
+  "auth": [
+   "platform-login"
+  ],
+  "availability": {
+   "agentScope": "cTrader is software; who can open an account depends on the broker you use it with.",
+   "agentScopeStatus": "verified",
+   "open": {
+    "AE": "unknown",
+    "AU": "unknown",
+    "BR": "unknown",
+    "CA": "unknown",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "unknown",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "unknown",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://ctrader.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "cfd": true,
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "cTrader AI Agent Connect",
+    "type": "agent-guide",
+    "url": "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "cTrader MCP server for trading",
+    "type": "mcp",
+    "url": "https://ctrader.com/mcp-ai-agent-connect"
+   },
+   {
+    "agents": [
+     "claude",
+     "gemini-cli",
+     "grok",
+     "vscode-copilot",
+     "kiro"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: spotware/ctrader-agent-plugin",
+    "type": "github",
+    "url": "https://github.com/spotware/ctrader-agent-plugin"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-06",
+    "claim": "Local and remote MCP servers; supported AI apps include Claude Code",
+    "status": "verified",
+    "url": "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   },
+   {
+    "checked": "2026-12-06",
+    "claim": "Agent plugin repo",
+    "status": "verified",
+    "url": "https://github.com/spotware/ctrader-agent-plugin"
+   }
+  ],
+  "guardrails": [
+   "Local server needs cTrader Windows; remote server needs cTrader Web"
+  ],
+  "kind": "platform",
+  "level": 4,
+  "levelStatus": "reported",
+  "levelWhy": "cTrader AI Agent Connect: official local and remote MCP servers from Spotware. Works with any broker that gives you a cTrader account.",
+  "mcp": "local+remote",
+  "name": "cTrader (Spotware)",
+  "products": [
+   "forex",
+   "cfd"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "ctrader",
+  "website": "https://ctrader.com"
+ },
+ {
+  "auth": [],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "unknown",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.cmcmarkets.com",
+    "https://www.cmcmarkets.com/en-gb/"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [],
+  "cfd": true,
+  "directories": [],
+  "docs": [],
+  "evidence": [
+   {
+    "claim": "CMC Markets provides FIX API connectivity primarily through its institutional CMC Connect division rather than a public retail API.",
+    "status": "reported",
+    "url": "https://www.cmcmarkets.com"
+   },
+   {
+    "claim": "CMC Markets offers spread betting, CFDs on forex/indices/shares/commodities/crypto, and physical share dealing via CMC Invest.",
+    "status": "reported",
+    "url": "https://www.cmcmarkets.com/en-gb/"
+   }
+  ],
+  "guardrails": [
+   "Demo account",
+   "Negative balance protection"
+  ],
+  "kind": "broker",
+  "level": 0,
+  "levelStatus": "reported",
+  "levelWhy": "No public retail trading API or official MCP server; FIX API is limited to institutional CMC Connect clients.",
+  "mcp": "none",
+  "name": "CMC Markets",
+  "products": [
+   "stocks",
+   "etfs",
+   "forex",
+   "cfd",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": false,
+  "slug": "cmc-markets",
+  "website": "https://www.cmcmarkets.com"
+ },
+ {
+  "auth": [],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "yes",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://www.plus500.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [],
+  "cfd": true,
+  "directories": [],
+  "docs": [],
+  "evidence": [
+   {
+    "claim": "Plus500's retail CFD WebTrader platform is a closed proprietary system with no public retail API or official MCP server.",
+    "status": "reported",
+    "url": "https://www.plus500.com"
+   },
+   {
+    "claim": "Plus500 operates regulated entities across UK, AU, SG, JP, AE, CA, EU, ZA, and offers futures trading in the US.",
+    "status": "reported",
+    "url": "https://www.plus500.com"
+   }
+  ],
+  "guardrails": [
+   "Demo account"
+  ],
+  "kind": "broker",
+  "level": 0,
+  "levelStatus": "reported",
+  "levelWhy": "Retail CFD WebTrader offers no public trading API or MCP server; APIs exist only for institutional/US futures infrastructure.",
+  "mcp": "none",
+  "name": "Plus500",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures",
+   "forex",
+   "cfd",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": false,
+  "slug": "plus500",
+  "website": "https://www.plus500.com"
+ },
+ {
+  "auth": [],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "no",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "yes",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.xtb.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [],
+  "cfd": true,
+  "directories": [],
+  "docs": [],
+  "evidence": [
+   {
+    "claim": "XTB permanently shut down its retail xAPI service on March 14, 2025 and no longer provides public retail API access.",
+    "status": "reported",
+    "url": "https://www.xtb.com"
+   },
+   {
+    "claim": "XTB offers real stocks, ETFs, and CFDs on forex, indices, commodities, and cryptocurrencies via xStation.",
+    "status": "reported",
+    "url": "https://www.xtb.com"
+   }
+  ],
+  "guardrails": [
+   "Demo account"
+  ],
+  "kind": "broker",
+  "level": 0,
+  "levelStatus": "reported",
+  "levelWhy": "XTB officially discontinued its retail xAPI on March 14, 2025, leaving no public retail API or working official MCP server.",
+  "mcp": "none",
+  "name": "XTB",
+  "products": [
+   "stocks",
+   "etfs",
+   "forex",
+   "cfd",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": false,
+  "slug": "xtb",
+  "website": "https://www.xtb.com"
+ },
+ {
+  "auth": [
+   "api-key",
+   "session-token"
+  ],
+  "availability": {
+   "open": {
+    "AE": "yes",
+    "AU": "yes",
+    "BR": "yes",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "no",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "no",
+    "IN": "no",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "unknown",
+    "MX": "yes",
+    "MY": "no",
+    "NG": "yes",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "yes",
+    "TH": "unknown",
+    "TR": "no",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "no"
+   },
+   "sources": [
+    "https://capital.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "cfd": true,
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "windsurf"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: capital-com-sv/capital-mcp",
+    "type": "github",
+    "url": "https://github.com/capital-com-sv/capital-mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Capital.com public API",
+    "type": "api",
+    "url": "https://open-api.capital.com"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Capital.com maintains an official open-source local MCP server (capital-com-sv/capital-mcp) supporting Claude Desktop, Cursor, and Windsurf.",
+    "status": "reported",
+    "url": "https://github.com/capital-com-sv/capital-mcp"
+   },
+   {
+    "claim": "Capital.com provides a public REST and WebSocket Open API with separate production and demo endpoints.",
+    "status": "reported",
+    "url": "https://capital.com/en-int/api"
+   }
+  ],
+  "guardrails": [
+   "Demo account",
+   "Trading disabled by default",
+   "Two-phase preview and confirm",
+   "Symbol allowlists",
+   "Order size caps",
+   "Daily order limits"
+  ],
+  "kind": "broker",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "Provides a public REST/WebSocket trading API and an official local MCP server (capital-mcp) authenticated with API keys.",
+  "mcp": "local",
+  "mcpUrl": "https://github.com/capital-com-sv/capital-mcp",
+  "name": "Capital.com",
+  "products": [
+   "forex",
+   "cfd",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "capital-com",
+  "website": "https://capital.com"
+ },
+ {
+  "auth": [
+   "api-key",
+   "credentials"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "yes",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "no",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "yes"
+   },
+   "sources": [
+    "https://www.fxcm.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "cfd": true,
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: fxcm/ForexConnectAPI",
+    "type": "github",
+    "url": "https://github.com/fxcm/ForexConnectAPI"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "FXCM provides official trading APIs including ForexConnect, FIX API, Java API, and REST API for algorithmic trading.",
+    "status": "reported",
+    "url": "https://www.fxcm.com/markets/insights/api-trading/"
+   },
+   {
+    "claim": "FXCM publishes official API repositories for ForexConnectAPI, FIXAPI, and JavaAPI on GitHub.",
+    "status": "reported",
+    "url": "https://github.com/fxcm"
+   }
+  ],
+  "guardrails": [
+   "Demo account"
+  ],
+  "kind": "broker",
+  "level": 1,
+  "levelStatus": "reported",
+  "levelWhy": "Provides official trading APIs (ForexConnect SDK, FIX API, Java API, and REST API) but no official MCP server.",
+  "mcp": "none",
+  "name": "FXCM",
+  "products": [
+   "forex",
+   "cfd",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "fxcm",
+  "website": "https://www.fxcm.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "agentScope": "MCP is in beta and runs on Demo accounts only; live access comes later.",
+   "agentScopeStatus": "verified",
+   "open": {
+    "AE": "unknown",
+    "AU": "unknown",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "unknown",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "unknown",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://ninjatrader.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Connect your AI agent (NinjaTrader MCP)",
+    "type": "mcp",
+    "url": "https://docs.ninjatrader.com/mcp/connect"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: NT-NinjaTrader/mcp-skills",
+    "type": "github",
+    "url": "https://github.com/NT-NinjaTrader/mcp-skills"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-06",
+    "claim": "Remote MCP server, OAuth, nothing to install; beta runs on Demo only",
+    "status": "verified",
+    "url": "https://docs.ninjatrader.com/mcp"
+   },
+   {
+    "checked": "2026-12-06",
+    "claim": "Setup for AI clients",
+    "status": "verified",
+    "url": "https://docs.ninjatrader.com/mcp/connect"
+   },
+   {
+    "checked": "2026-12-06",
+    "claim": "Launched with the NinjaTrader Innovation Lab",
+    "status": "verified",
+    "url": "https://ninjatrader.com/news/ninjatrader-launches-ninjatrader-innovation-lab-to-power-dedicated-futures-focused-ai-tools-for-retail-traders/"
+   }
+  ],
+  "guardrails": [
+   "Beta runs on Demo (simulated money) only",
+   "Permissions granted by capability",
+   "Account risk limits"
+  ],
+  "kind": "broker",
+  "launched": "2026-09-09",
+  "level": 4,
+  "levelStatus": "verified",
+  "levelWhy": "Official hosted MCP server with OAuth that can search contracts, read quotes and place orders. In beta: Demo accounts only for now.",
+  "mcp": "remote",
+  "mcpUrl": "https://mcp-live.tradovateapi.com/mcp",
+  "name": "NinjaTrader",
+  "products": [
+   "futures"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "ninjatrader",
+  "website": "https://ninjatrader.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "no",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "yes",
+    "ES": "yes",
+    "FR": "yes",
+    "GB": "yes",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "yes",
+    "JP": "no",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "yes",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.tradestation.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read"
+  ],
+  "directories": [
+   {
+    "client": "claude",
+    "note": "Requires Claude Pro",
+    "status": "reported"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "TradeStation MCP",
+    "type": "mcp",
+    "url": "https://tradestation.com/platforms-and-tools/mcp/"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MCP brings AI to brokerage accounts",
+    "type": "mcp",
+    "url": "https://www.tradestation.com/insights/2026/02/17/mcp-ai-brokerage-accounts/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "TradeStation API",
+    "type": "api",
+    "url": "https://developer.tradestation.com"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-06",
+    "claim": "TradeStation MCP connector in Claude (Claude Pro required)",
+    "status": "verified",
+    "url": "https://tradestation.com/platforms-and-tools/mcp/"
+   },
+   {
+    "checked": "2026-12-06",
+    "claim": "MCP brings AI to brokerage accounts",
+    "status": "verified",
+    "url": "https://www.tradestation.com/insights/2026/02/17/mcp-ai-brokerage-accounts/"
+   },
+   {
+    "claim": "TradeStation API",
+    "status": "reported",
+    "url": "https://developer.tradestation.com"
+   }
+  ],
+  "guardrails": [
+   "Simulator (SIM) account",
+   "Explicit human-in-the-loop order confirmation",
+   "Account permission and risk controls"
+  ],
+  "kind": "broker",
+  "level": 4,
+  "levelStatus": "verified",
+  "levelWhy": "Official TradeStation MCP connector for Claude and ChatGPT. Whether agents can place orders through it is not confirmed here.",
+  "mcp": "remote",
+  "name": "TradeStation",
+  "products": [
+   "stocks",
+   "options",
+   "etfs",
+   "futures"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "tradestation",
+  "website": "https://www.tradestation.com"
+ },
+ {
+  "auth": [
+   "oauth",
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "unknown",
+    "BR": "unknown",
+    "CA": "unknown",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "unknown",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://www.tradovate.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tradovate API",
+    "type": "api",
+    "url": "https://api.tradovate.com/"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Tradovate provides official REST and WebSocket APIs and shares NinjaTrader's hosted remote MCP servers with OAuth.",
+    "status": "reported",
+    "url": "https://api.tradovate.com/"
+   },
+   {
+    "claim": "Community open-source Tradovate MCP servers such as 0xjmp/mcp-tradovate also exist on GitHub.",
+    "status": "reported",
+    "url": "https://github.com/0xjmp/mcp-tradovate"
+   }
+  ],
+  "guardrails": [
+   "Demo account (mcp-demo.tradovateapi.com)",
+   "OAuth permission scopes",
+   "API user agreement"
+  ],
+  "kind": "broker",
+  "level": 2,
+  "levelStatus": "reported",
+  "levelWhy": "Public API with community MCPs. Tradovate is part of NinjaTrader; whether the NinjaTrader MCP covers Tradovate accounts is not confirmed.",
+  "mcp": "community",
+  "name": "Tradovate",
+  "products": [
+   "futures"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "tradovate",
+  "website": "https://www.tradovate.com"
+ },
+ {
+  "auth": [
+   "api-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "unknown",
+    "BR": "unknown",
+    "CA": "yes",
+    "DE": "unknown",
+    "ES": "unknown",
+    "FR": "unknown",
+    "GB": "unknown",
+    "HK": "unknown",
+    "ID": "yes",
+    "IN": "unknown",
+    "IT": "unknown",
+    "JP": "unknown",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "yes",
+    "NG": "no",
+    "NL": "unknown",
+    "PH": "yes",
+    "SG": "unknown",
+    "TH": "unknown",
+    "TR": "yes",
+    "US": "yes",
+    "VN": "no",
+    "ZA": "no"
+   },
+   "sources": [
+    "https://www.ampfutures.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [],
+  "evidence": [
+   {
+    "claim": "AMP Futures provides programmatic futures execution via Rithmic R|API+ and CQG Web API/FIX gateways rather than an official MCP server.",
+    "status": "reported",
+    "url": "https://www.ampfutures.com"
+   },
+   {
+    "claim": "CQG Web API developer infrastructure is used for programmatic order routing with AMP Futures accounts.",
+    "status": "reported",
+    "url": "https://partners.cqg.com"
+   }
+  ],
+  "guardrails": [
+   "Paper/demo trading environment",
+   "API conformance testing"
+  ],
+  "kind": "broker",
+  "level": 1,
+  "levelStatus": "reported",
+  "levelWhy": "No official MCP server or proprietary REST API; programmatic futures trading is supported through third-party Rithmic (R|API+/FIX) and CQG (Web API/FIX) routing APIs.",
+  "mcp": "none",
+  "name": "AMP Futures",
+  "products": [
+   "futures"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "amp-futures",
+  "website": "https://www.ampfutures.com"
+ },
+ {
+  "auth": [
+   "oauth"
+  ],
+  "availability": {
+   "open": {
+    "AE": "no",
+    "AU": "no",
+    "BR": "unknown",
+    "CA": "no",
+    "DE": "no",
+    "ES": "unknown",
+    "FR": "no",
+    "GB": "no",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "no",
+    "IT": "no",
+    "JP": "no",
+    "KR": "unknown",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "unknown",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "unknown",
+    "TR": "unknown",
+    "US": "yes",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://kalshi.com"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read"
+  ],
+  "directories": [
+   {
+    "client": "chatgpt",
+    "note": "Kalshi plugin in ChatGPT",
+    "status": "verified"
+   }
+  ],
+  "docs": [
+   {
+    "agents": [
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kalshi MCP connector",
+    "type": "mcp",
+    "url": "https://docs.kalshi.com/getting_started/mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kalshi API docs",
+    "type": "api",
+    "url": "https://docs.kalshi.com"
+   }
+  ],
+  "evidence": [
+   {
+    "checked": "2026-12-06",
+    "claim": "Hosted MCP at api.elections.kalshi.com/mcp; OAuth scopes read portfolio and manage alerts; does not place or cancel orders",
+    "status": "verified",
+    "url": "https://docs.kalshi.com/getting_started/mcp"
+   }
+  ],
+  "guardrails": [
+   "Does not place or cancel orders",
+   "You submit orders on Kalshi"
+  ],
+  "kind": "prediction",
+  "level": 4,
+  "levelStatus": "verified",
+  "levelWhy": "Official hosted connector: markets, prices and order books without sign-in; OAuth to read your portfolio and manage price alerts. It does not place orders.",
+  "mcp": "remote",
+  "mcpUrl": "https://api.elections.kalshi.com/mcp",
+  "name": "Kalshi",
+  "products": [
+   "prediction",
+   "crypto-derivatives"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "kalshi",
+  "website": "https://kalshi.com"
+ },
+ {
+  "auth": [
+   "wallet-key"
+  ],
+  "availability": {
+   "open": {
+    "AE": "unknown",
+    "AU": "no",
+    "BR": "no",
+    "CA": "no",
+    "DE": "no",
+    "ES": "unknown",
+    "FR": "no",
+    "GB": "no",
+    "HK": "unknown",
+    "ID": "unknown",
+    "IN": "unknown",
+    "IT": "no",
+    "JP": "no",
+    "KR": "no",
+    "MX": "unknown",
+    "MY": "unknown",
+    "NG": "unknown",
+    "NL": "no",
+    "PH": "unknown",
+    "SG": "no",
+    "TH": "no",
+    "TR": "unknown",
+    "US": "no",
+    "VN": "unknown",
+    "ZA": "unknown"
+   },
+   "sources": [
+    "https://docs.polymarket.com/api-reference/perps/geographic-restrictions"
+   ],
+   "status": "reported"
+  },
+  "capabilities": [
+   "market-data",
+   "account-read",
+   "trade"
+  ],
+  "directories": [],
+  "docs": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: Polymarket/agents",
+    "type": "github",
+    "url": "https://github.com/Polymarket/agents"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Polymarket docs",
+    "type": "api",
+    "url": "https://docs.polymarket.com/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "GitHub: IQAIcom/mcp-polymarket",
+    "type": "github",
+    "url": "https://github.com/IQAIcom/mcp-polymarket"
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "Polymarket maintains an official open-source AI agents framework on GitHub for building autonomous trading agents.",
+    "status": "reported",
+    "url": "https://github.com/Polymarket/agents"
+   },
+   {
+    "claim": "Polymarket provides official CLOB and Gamma APIs and Python CLOB client SDK; MCP servers are community-maintained.",
+    "status": "reported",
+    "url": "https://docs.polymarket.com/"
+   }
+  ],
+  "guardrails": [
+   "Public read-only Gamma/Data APIs",
+   "Explicit wallet signature and L2 API key required for CLOB trading"
+  ],
+  "kind": "prediction",
+  "level": 3,
+  "levelStatus": "reported",
+  "levelWhy": "No official MCP. Official open-source agent framework (Polymarket/agents) and CLOB client; MCP servers come from the community.",
+  "mcp": "community",
+  "name": "Polymarket",
+  "products": [
+   "prediction",
+   "onchain"
+  ],
+  "productsStatus": "reported",
+  "publicApi": true,
+  "slug": "polymarket",
+  "website": "https://polymarket.com"
+ }
+]

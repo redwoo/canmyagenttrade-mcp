@@ -1,0 +1,44 @@
+name: Data correction
+description: Something about a platform or agent is wrong or out of date
+title: "[correction] "
+labels: ["data", "correction"]
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Platform or agent
+      description: Name or slug, e.g. robinhood, interactive-brokers, claude
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: What is wrong
+      options:
+        - Integration level
+        - MCP / API details
+        - Supported agent clients
+        - Country availability
+        - Guardrails or permissions
+        - Products or markets
+        - Setup doc link
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What it says now and what it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: An official page that shows the correct fact. Required for a change to be marked verified.
+  - type: checkboxes
+    id: affiliation
+    attributes:
+      label: Disclosure
+      options:
+        - label: I work for or am paid by this platform

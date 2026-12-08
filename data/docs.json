@@ -1,0 +1,1208 @@
+{
+ "docs": {
+  "alpaca": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "cursor",
+     "gemini-cli",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: alpacahq/alpaca-mcp-server",
+    "type": "github",
+    "url": "https://github.com/alpacahq/alpaca-mcp-server"
+   }
+  ],
+  "binance": [
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "chatgpt",
+     "vscode-copilot",
+     "grok"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Binance MCP Server",
+    "type": "mcp",
+    "url": "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "CCXT MCP Server",
+    "type": "github",
+    "url": "https://github.com/ccxt/ccxt"
+   }
+  ],
+  "bitget": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitget AI Agent MCP Server (agent-mcp)",
+    "type": "github",
+    "url": "https://github.com/Bitget-AI/agent-mcp"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "openclaw",
+     "windsurf"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitget AI Agent Hub",
+    "type": "github",
+    "url": "https://github.com/Bitget-AI/agent_hub"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "openclaw",
+     "windsurf"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitget AI Agent CLI",
+    "type": "github",
+    "url": "https://github.com/Bitget-AI/agent-cli"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitget AI Agent SDK",
+    "type": "github",
+    "url": "https://github.com/Bitget-AI/agent-sdk"
+   }
+  ],
+  "bitstamp": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bitstamp REST & WebSocket API Portal",
+    "type": "api",
+    "url": "https://www.bitstamp.net/api/"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "CCXT Library (Community, includes Bitstamp)",
+    "type": "github",
+    "url": "https://github.com/ccxt/ccxt"
+   }
+  ],
+  "bybit": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bybit Official Trading MCP Server",
+    "type": "github",
+    "url": "https://github.com/bybit-exchange/trading-mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Bybit API docs",
+    "type": "api",
+    "url": "https://bybit-exchange.github.io/docs/"
+   }
+  ],
+  "capital-com": [
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "windsurf"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: capital-com-sv/capital-mcp",
+    "type": "github",
+    "url": "https://github.com/capital-com-sv/capital-mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Capital.com public API",
+    "type": "api",
+    "url": "https://open-api.capital.com"
+   }
+  ],
+  "charles-schwab": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Charles Schwab Developer Portal",
+    "type": "api",
+    "url": "https://developer.schwab.com"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "schwab-mcp (Community MCP Server)",
+    "type": "github",
+    "url": "https://github.com/sudowealth/schwab-mcp"
+   }
+  ],
+  "coinbase": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Coinbase AgentKit",
+    "type": "github",
+    "url": "https://github.com/coinbase/agentkit"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "perplexity",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Coinbase Developer Platform Documentation",
+    "type": "api",
+    "url": "https://docs.cdp.coinbase.com"
+   }
+  ],
+  "crypto-com": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Crypto.com Agent Trading Skills",
+    "type": "github",
+    "url": "https://github.com/crypto-com/crypto-agent-trading"
+   }
+  ],
+  "ctrader": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "cTrader AI Agent Connect",
+    "type": "agent-guide",
+    "url": "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "cTrader MCP server for trading",
+    "type": "mcp",
+    "url": "https://ctrader.com/mcp-ai-agent-connect"
+   },
+   {
+    "agents": [
+     "claude",
+     "gemini-cli",
+     "grok",
+     "vscode-copilot",
+     "kiro"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: spotware/ctrader-agent-plugin",
+    "type": "github",
+    "url": "https://github.com/spotware/ctrader-agent-plugin"
+   }
+  ],
+  "etoro": [
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "perplexity"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "eToro Builders Portal",
+    "type": "agent-guide",
+    "url": "https://builders.etoro.com"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "cursor",
+     "gemini-cli",
+     "perplexity",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "eToro API Docs",
+    "type": "api",
+    "url": "https://api-portal.etoro.com"
+   }
+  ],
+  "fxcm": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: fxcm/ForexConnectAPI",
+    "type": "github",
+    "url": "https://github.com/fxcm/ForexConnectAPI"
+   }
+  ],
+  "gate": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "openclaw",
+     "qoder",
+     "trae"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Gate MCP Server",
+    "type": "github",
+    "url": "https://github.com/gate/gate-mcp"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Gate AI Skills",
+    "type": "github",
+    "url": "https://github.com/gate/gate-skills"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Gate CLI",
+    "type": "github",
+    "url": "https://github.com/gate/gate-cli"
+   }
+  ],
+  "gemini": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Gemini Developer Platform",
+    "type": "api",
+    "url": "https://developer.gemini.com"
+   }
+  ],
+  "hyperliquid": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Hyperliquid docs",
+    "type": "api",
+    "url": "https://hyperliquid.gitbook.io/hyperliquid-docs"
+   },
+   {
+    "agents": [
+     "claude",
+     "kiro"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "Hyperliquid MCP Server (edkdev/hyperliquid-mcp, Community)",
+    "type": "github",
+    "url": "https://github.com/edkdev/hyperliquid-mcp"
+   }
+  ],
+  "ic-markets": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "cTrader AI Agent Connect (Spotware, for cTrader accounts)",
+    "type": "agent-guide",
+    "url": "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "cTrader Open API",
+    "type": "api",
+    "url": "https://help.ctrader.com/open-api/"
+   }
+  ],
+  "ig": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "IG AI assistant (MCP)",
+    "type": "agent-guide",
+    "url": "https://www.ig.com/au/trading-platforms/ai-assistant"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "IG Labs REST trading API",
+    "type": "api",
+    "url": "https://labs.ig.com/"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "GitHub: kea0811/ig-trading-mcp",
+    "type": "github",
+    "url": "https://github.com/kea0811/ig-trading-mcp"
+   }
+  ],
+  "interactive-brokers": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "perplexity",
+     "grok"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "IBKR AI Integration (MCP)",
+    "type": "agent-guide",
+    "url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php"
+   }
+  ],
+  "kalshi": [
+   {
+    "agents": [
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kalshi MCP connector",
+    "type": "mcp",
+    "url": "https://docs.kalshi.com/getting_started/mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kalshi API docs",
+    "type": "api",
+    "url": "https://docs.kalshi.com"
+   }
+  ],
+  "kraken": [
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kraken CLI & Built-in MCP Server (kraken-cli)",
+    "type": "github",
+    "url": "https://github.com/krakenfx/kraken-cli"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "perplexity",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kraken API docs",
+    "type": "api",
+    "url": "https://docs.kraken.com"
+   }
+  ],
+  "kucoin": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "KuCoin Skills Hub",
+    "type": "github",
+    "url": "https://github.com/Kucoin/kucoin-skills-hub"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "KuCoin Universal SDK",
+    "type": "github",
+    "url": "https://github.com/Kucoin/kucoin-universal-sdk"
+   },
+   {
+    "agents": [
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "KuCoin API docs",
+    "type": "api",
+    "url": "https://www.kucoin.com/docs"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "CCXT MCP Server (Community, includes KuCoin)",
+    "type": "github",
+    "url": "https://github.com/Nayshins/mcp-server-ccxt"
+   }
+  ],
+  "longbridge": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "openclaw",
+     "zed",
+     "cherry-studio"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Longbridge Developer Portal & Documentation",
+    "type": "api",
+    "url": "https://open.longbridge.com"
+   }
+  ],
+  "metamask": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "grok"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MetaMask Agent Skills",
+    "type": "github",
+    "url": "https://github.com/MetaMask/agent-skills"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MetaMask Client MCP Core",
+    "type": "github",
+    "url": "https://github.com/MetaMask/client-mcp-core"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MetaMask x402 MCP Server",
+    "type": "github",
+    "url": "https://github.com/MetaMask/mcp-x402"
+   }
+  ],
+  "mexc": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MEXC Official API Documentation",
+    "type": "github",
+    "url": "https://github.com/mexcdevelop/apidocs"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "MEXC Agent Trading Skills (Community)",
+    "type": "github",
+    "url": "https://github.com/mncrftfrcnm/mexc-agent-trading-skills"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "MEXC MCP Server (Community)",
+    "type": "github",
+    "url": "https://github.com/RyanLisse/mexc-mcp-server"
+   }
+  ],
+  "moomoo": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "openclaw",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Moomoo Agent Hub",
+    "type": "github",
+    "url": "https://github.com/MoomooOpen/moomoo-agent-hub"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "grok"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Moomoo Agent Plugin",
+    "type": "github",
+    "url": "https://github.com/MoomooOpen/moomoo-agent-plugin"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Futu Agent Hub",
+    "type": "github",
+    "url": "https://github.com/FutunnOpen/futu-agent-hub"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Moomoo CLI",
+    "type": "github",
+    "url": "https://github.com/MoomooOpen/moomoo-cli"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "moomoo OpenAPI",
+    "type": "api",
+    "url": "https://openapi.moomoo.com"
+   },
+   {
+    "agents": [
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Futu OpenAPI Documentation",
+    "type": "api",
+    "url": "https://openapi.futunn.com/futu-api-doc/"
+   }
+  ],
+  "ninjatrader": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Connect your AI agent (NinjaTrader MCP)",
+    "type": "mcp",
+    "url": "https://docs.ninjatrader.com/mcp/connect"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: NT-NinjaTrader/mcp-skills",
+    "type": "github",
+    "url": "https://github.com/NT-NinjaTrader/mcp-skills"
+   }
+  ],
+  "oanda": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OANDA developer portal (v20 API)",
+    "type": "api",
+    "url": "https://developer.oanda.com/"
+   }
+  ],
+  "okx": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "openclaw",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OKX Agent Trade Kit",
+    "type": "agent-guide",
+    "url": "https://www.okx.com/learn/agent-trade-kit"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OKX Agent Trade Kit (okx-trade-mcp)",
+    "type": "github",
+    "url": "https://github.com/okx/agent-trade-kit"
+   },
+   {
+    "agents": [
+     "claude",
+     "codex",
+     "cursor",
+     "windsurf"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OKX Agent Skills",
+    "type": "github",
+    "url": "https://github.com/okx/agent-skills"
+   }
+  ],
+  "pepperstone": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "windsurf",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "cTrader AI Agent Connect (Spotware, for cTrader accounts)",
+    "type": "agent-guide",
+    "url": "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   }
+  ],
+  "phantom": [
+   {
+    "agents": [
+     "claude",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Phantom Agent Kit (MCP Server, Skills, Rules & Subagents)",
+    "type": "github",
+    "url": "https://github.com/phantom/phantom-agent-kit"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "vscode-copilot"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Phantom developer docs",
+    "type": "api",
+    "url": "https://docs.phantom.com"
+   }
+  ],
+  "polymarket": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: Polymarket/agents",
+    "type": "github",
+    "url": "https://github.com/Polymarket/agents"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Polymarket docs",
+    "type": "api",
+    "url": "https://docs.polymarket.com/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "GitHub: IQAIcom/mcp-polymarket",
+    "type": "github",
+    "url": "https://github.com/IQAIcom/mcp-polymarket"
+   }
+  ],
+  "public": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "perplexity"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Public hosted MCP server",
+    "type": "mcp",
+    "url": "https://public.com/api/docs/templates/hosted-mcp"
+   },
+   {
+    "agents": [
+     "perplexity"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Perplexity Agent Skill",
+    "type": "skill",
+    "url": "https://public.com/api/docs/templates/perplexity-agent-skill"
+   },
+   {
+    "agents": [
+     "openclaw"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "OpenClaw Agent Skill",
+    "type": "skill",
+    "url": "https://public.com/api/docs/templates/openclaw-agent-skill"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "PublicDotCom/publicdotcom-mcp-server",
+    "type": "github",
+    "url": "https://github.com/PublicDotCom/publicdotcom-mcp-server"
+   }
+  ],
+  "questrade": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "cursor",
+     "vscode-copilot",
+     "codex",
+     "goose",
+     "zed",
+     "gemini-cli",
+     "hermes",
+     "opencode"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Questrade MCP technical reference",
+    "type": "mcp",
+    "url": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
+   }
+  ],
+  "robinhood": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "perplexity",
+     "grok",
+     "openclaw",
+     "replit"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Onboarding an external agent",
+    "type": "agent-guide",
+    "url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt",
+     "codex",
+     "cursor",
+     "perplexity",
+     "grok",
+     "openclaw",
+     "replit"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Agentic Trading overview",
+    "type": "agent-guide",
+    "url": "https://robinhood.com/us/en/support/articles/agentic-trading-overview/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Robinhood Crypto Trading API Docs",
+    "type": "api",
+    "url": "https://docs.robinhood.com/crypto/trading/"
+   }
+  ],
+  "saxo": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Saxo Developer Portal",
+    "type": "api",
+    "url": "https://developer.saxo"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": false,
+    "title": "saxo-mcp (Community Read-Only MCP Server)",
+    "type": "github",
+    "url": "https://github.com/jgalea/saxo-mcp"
+   }
+  ],
+  "tastytrade": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "zed"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "tastytrade/tastytrade-mcp",
+    "type": "github",
+    "url": "https://github.com/tastytrade/tastytrade-mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "tastytrade Developer Portal",
+    "type": "api",
+    "url": "https://developer.tastytrade.com"
+   }
+  ],
+  "tiger-brokers": [
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "trae"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "tigerfintech/openapi-python-sdk",
+    "type": "github",
+    "url": "https://github.com/tigerfintech/openapi-python-sdk"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "kiro"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tiger OpenAPI introduction",
+    "type": "api",
+    "url": "https://quant.itigerup.com/openapi/en/python/overview/introduction.html"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tiger OpenAPI Documentation",
+    "type": "api",
+    "url": "https://docs-en.itigerup.com/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tiger Open Platform Home",
+    "type": "api",
+    "url": "https://www.tigerbrokers.com.sg/openapi"
+   }
+  ],
+  "tradestation": [
+   {
+    "agents": [
+     "claude",
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "TradeStation MCP",
+    "type": "mcp",
+    "url": "https://tradestation.com/platforms-and-tools/mcp/"
+   },
+   {
+    "agents": [
+     "claude",
+     "chatgpt"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "MCP brings AI to brokerage accounts",
+    "type": "mcp",
+    "url": "https://www.tradestation.com/insights/2026/02/17/mcp-ai-brokerage-accounts/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "TradeStation API",
+    "type": "api",
+    "url": "https://developer.tradestation.com"
+   }
+  ],
+  "tradier": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tradier Developer Portal",
+    "type": "api",
+    "url": "https://docs.tradier.com/"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tradier API documentation",
+    "type": "api",
+    "url": "https://documentation.tradier.com"
+   }
+  ],
+  "trading-212": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Trading 212 Public API Reference",
+    "type": "api",
+    "url": "https://t212public-api-docs.redoc.ly/"
+   }
+  ],
+  "tradovate": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Tradovate API",
+    "type": "api",
+    "url": "https://api.tradovate.com/"
+   }
+  ],
+  "usmart": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "uSMART Open API Documentation",
+    "type": "api",
+    "url": "https://api-doc.usmart.sg"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "uSmart Open API",
+    "type": "api",
+    "url": "https://sg.usmartsecurities.com/open-api"
+   }
+  ],
+  "webull": [
+   {
+    "agents": [
+     "codex",
+     "cursor",
+     "grok",
+     "zed",
+     "kiro",
+     "cherry-studio"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Webull OpenAPI MCP",
+    "type": "mcp",
+    "url": "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/"
+   },
+   {
+    "agents": [
+     "claude",
+     "cursor",
+     "kiro"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "GitHub: webull-inc/webull-openapi-mcp",
+    "type": "github",
+    "url": "https://github.com/webull-inc/webull-openapi-mcp"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Webull OpenAPI Python SDK",
+    "type": "github",
+    "url": "https://github.com/webull-inc/openapi-python-sdk"
+   }
+  ],
+  "zerodha": [
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kite Connect Agent Setup Documentation",
+    "type": "agent-guide",
+    "url": "https://kite.trade/docs/connect/v3/agent-setup/"
+   },
+   {
+    "agents": [
+     "claude"
+    ],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "zerodha/kite-mcp-server",
+    "type": "github",
+    "url": "https://github.com/zerodha/kite-mcp-server"
+   },
+   {
+    "agents": [],
+    "checked": "2026-12-06",
+    "official": true,
+    "title": "Kite Connect 3 API Docs",
+    "type": "api",
+    "url": "https://kite.trade/docs/connect/v3/"
+   }
+  ]
+ },
+ "updated": "2026-12-06"
+}

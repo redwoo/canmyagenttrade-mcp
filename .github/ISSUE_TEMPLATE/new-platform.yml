@@ -1,0 +1,30 @@
+name: Add a platform
+description: A broker, exchange, wallet or prediction market that should be listed
+title: "[platform] "
+labels: ["data", "new-platform"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Platform name and website
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Link to its API, MCP or agent docs
+  - type: textarea
+    id: agents
+    attributes:
+      label: Which agent clients can use it, and how
+      description: e.g. hosted MCP URL, local MCP repo, OAuth or API keys
+  - type: input
+    id: countries
+    attributes:
+      label: Countries where you know it accepts or refuses residents
+  - type: checkboxes
+    id: affiliation
+    attributes:
+      label: Disclosure
+      options:
+        - label: I work for or am paid by this platform

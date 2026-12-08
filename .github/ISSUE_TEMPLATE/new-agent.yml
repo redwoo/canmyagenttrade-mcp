@@ -1,0 +1,33 @@
+name: Add an agent client
+description: An AI agent, IDE or chat app that can connect to MCP servers
+title: "[agent] "
+labels: ["data", "new-agent"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Client name and website
+    validations:
+      required: true
+  - type: dropdown
+    id: mcp
+    attributes:
+      label: MCP support
+      multiple: true
+      options:
+        - Remote MCP by URL (Streamable HTTP)
+        - Remote MCP with OAuth
+        - Local MCP (stdio)
+        - Not sure
+  - type: input
+    id: docs
+    attributes:
+      label: Link to its MCP docs
+  - type: dropdown
+    id: oss
+    attributes:
+      label: Open source
+      options:
+        - "Yes"
+        - "No"
+        - Not sure

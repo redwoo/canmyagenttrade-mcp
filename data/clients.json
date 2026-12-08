@@ -1,0 +1,4930 @@
+{
+ "clients": [
+  {
+   "category": "chat",
+   "directory": "Claude connector directory",
+   "evidence": [
+    {
+     "checked": "2026-12-05",
+     "claim": "Robinhood documents Claude Desktop custom connectors and Claude Code MCP setup",
+     "status": "verified",
+     "url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/"
+    }
+   ],
+   "localMcp": true,
+   "name": "Claude",
+   "note": "Remote connectors in claude.ai and Claude Desktop; local servers in Claude Desktop and Claude Code.",
+   "remoteMcp": true,
+   "slug": "claude",
+   "status": "verified",
+   "vendor": "Anthropic"
+  },
+  {
+   "category": "chat",
+   "directory": "ChatGPT Apps",
+   "evidence": [
+    {
+     "checked": "2026-12-05",
+     "claim": "Robinhood: turn on Developer Mode, then add the MCP link",
+     "status": "verified",
+     "url": "https://robinhood.com/support/articles/onboarding-an-external-agent/"
+    }
+   ],
+   "localMcp": false,
+   "name": "ChatGPT",
+   "note": "Custom MCP links need Developer Mode.",
+   "remoteMcp": true,
+   "slug": "chatgpt",
+   "status": "verified",
+   "vendor": "OpenAI"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "checked": "2026-12-05",
+     "claim": "codex mcp add ... --url",
+     "status": "verified",
+     "url": "https://robinhood.com/support/articles/onboarding-an-external-agent/"
+    }
+   ],
+   "localMcp": true,
+   "name": "Codex",
+   "openSource": true,
+   "remoteMcp": true,
+   "slug": "codex",
+   "status": "verified",
+   "vendor": "OpenAI"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "checked": "2026-12-05",
+     "claim": "Cursor custom connector setup",
+     "status": "verified",
+     "url": "https://robinhood.com/support/articles/onboarding-an-external-agent/"
+    }
+   ],
+   "localMcp": true,
+   "name": "Cursor",
+   "remoteMcp": true,
+   "slug": "cursor",
+   "status": "verified",
+   "vendor": "Anysphere"
+  },
+  {
+   "category": "chat",
+   "evidence": [
+    {
+     "claim": "Add connector, then Custom",
+     "status": "reported",
+     "url": "https://www.kucoin.com/news/flash/robinhood-launches-agentic-trading-with-ai-agents-via-model-context-protocol"
+    }
+   ],
+   "localMcp": false,
+   "name": "Grok",
+   "remoteMcp": true,
+   "slug": "grok",
+   "status": "reported",
+   "vendor": "xAI"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "claim": "Gemini CLI MCP servers",
+     "status": "reported",
+     "url": "https://geminicli.com"
+    }
+   ],
+   "localMcp": true,
+   "name": "Gemini CLI / Antigravity",
+   "note": "Gemini CLI is open source; Antigravity is not.",
+   "openSource": true,
+   "remoteMcp": true,
+   "slug": "gemini-cli",
+   "status": "reported",
+   "vendor": "Google"
+  },
+  {
+   "category": "chat",
+   "directory": "Perplexity connectors",
+   "evidence": [
+    {
+     "claim": "Perplexity connectors",
+     "status": "reported",
+     "url": "https://www.perplexity.ai"
+    }
+   ],
+   "localMcp": true,
+   "name": "Perplexity",
+   "remoteMcp": true,
+   "slug": "perplexity",
+   "status": "reported",
+   "vendor": "Perplexity"
+  },
+  {
+   "category": "agent",
+   "directory": "ClawHub",
+   "evidence": [
+    {
+     "checked": "2026-12-05",
+     "claim": "OKX Agent Trade Kit connects OpenClaw and other MCP clients",
+     "status": "verified",
+     "url": "https://www.okx.com/learn/agent-trade-kit"
+    }
+   ],
+   "localMcp": true,
+   "name": "OpenClaw",
+   "openSource": true,
+   "remoteMcp": true,
+   "slug": "openclaw",
+   "status": "verified",
+   "vendor": "OpenClaw"
+  },
+  {
+   "category": "coding",
+   "directory": "Qoder MCP marketplace",
+   "evidence": [
+    {
+     "claim": "Qoder MCP",
+     "status": "reported",
+     "url": "https://qoder.com"
+    }
+   ],
+   "localMcp": true,
+   "name": "Qoder",
+   "remoteMcp": true,
+   "slug": "qoder",
+   "status": "reported",
+   "vendor": "Alibaba"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "claim": "dsh supports local and remote MCP through plugins",
+     "status": "reported",
+     "url": "https://www.deepseek.com"
+    }
+   ],
+   "localMcp": true,
+   "name": "DeepSeek Harness",
+   "note": "Community harness around DeepSeek models.",
+   "remoteMcp": true,
+   "slug": "deepseek-harness",
+   "status": "reported",
+   "vendor": "Community"
+  },
+  {
+   "category": "agent",
+   "directory": "Manus connectors",
+   "evidence": [
+    {
+     "claim": "Manus connectors",
+     "status": "reported",
+     "url": "https://manus.im"
+    }
+   ],
+   "localMcp": true,
+   "name": "Manus",
+   "remoteMcp": true,
+   "slug": "manus",
+   "status": "reported",
+   "vendor": "Manus"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "checked": "2026-12-06",
+     "claim": "Questrade's setup table covers VS Code (GitHub Copilot Chat); Binance documents VS Code setup",
+     "status": "verified",
+     "url": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
+    }
+   ],
+   "localMcp": true,
+   "name": "VS Code / GitHub Copilot",
+   "note": "MCP servers in VS Code agent mode with GitHub Copilot Chat.",
+   "remoteMcp": true,
+   "slug": "vscode-copilot",
+   "status": "verified",
+   "vendor": "Microsoft / GitHub"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "claim": "Named as a supported client in Bitget's and OKX's agent repos",
+     "status": "reported",
+     "url": "https://github.com/okx/agent-trade-kit"
+    }
+   ],
+   "localMcp": true,
+   "name": "Windsurf",
+   "remoteMcp": true,
+   "slug": "windsurf",
+   "status": "reported",
+   "vendor": "Cognition"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "claim": "Webull and Longbridge MCP docs include Zed",
+     "status": "reported",
+     "url": "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/"
+    }
+   ],
+   "localMcp": true,
+   "name": "Zed",
+   "note": "Local MCP servers (context servers). Remote support not confirmed here.",
+   "openSource": true,
+   "remoteMcp": false,
+   "slug": "zed",
+   "status": "reported",
+   "vendor": "Zed Industries"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "claim": "Webull MCP docs include Kiro",
+     "status": "reported",
+     "url": "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/"
+    }
+   ],
+   "localMcp": true,
+   "name": "Kiro",
+   "remoteMcp": true,
+   "slug": "kiro",
+   "status": "reported",
+   "vendor": "AWS"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "claim": "Gate MCP repo includes Trae",
+     "status": "reported",
+     "url": "https://github.com/gate/gate-mcp"
+    }
+   ],
+   "localMcp": true,
+   "name": "Trae",
+   "remoteMcp": false,
+   "slug": "trae",
+   "status": "reported",
+   "vendor": "ByteDance"
+  },
+  {
+   "category": "agent",
+   "evidence": [
+    {
+     "claim": "Longbridge and Webull docs include Cherry Studio",
+     "status": "reported",
+     "url": "https://open.longbridge.com"
+    }
+   ],
+   "localMcp": true,
+   "name": "Cherry Studio",
+   "openSource": true,
+   "remoteMcp": true,
+   "slug": "cherry-studio",
+   "status": "reported",
+   "vendor": "CherryHQ"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "checked": "2026-12-06",
+     "claim": "Robinhood lists Replit among agents that connect to its Trading MCP",
+     "status": "verified",
+     "url": "https://robinhood.com/us/en/support/articles/agentic-trading-overview/"
+    }
+   ],
+   "localMcp": false,
+   "name": "Replit Agent",
+   "remoteMcp": true,
+   "slug": "replit",
+   "status": "reported",
+   "vendor": "Replit"
+  },
+  {
+   "category": "agent",
+   "evidence": [
+    {
+     "checked": "2026-12-06",
+     "claim": "Listed as compatible in Questrade's MCP technical reference",
+     "status": "verified",
+     "url": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
+    }
+   ],
+   "localMcp": true,
+   "name": "Goose",
+   "openSource": true,
+   "remoteMcp": true,
+   "slug": "goose",
+   "status": "reported",
+   "vendor": "Block"
+  },
+  {
+   "category": "agent",
+   "evidence": [
+    {
+     "checked": "2026-12-06",
+     "claim": "Listed as compatible in Questrade's MCP technical reference",
+     "status": "verified",
+     "url": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
+    }
+   ],
+   "localMcp": true,
+   "name": "Hermes Agent",
+   "openSource": true,
+   "remoteMcp": true,
+   "slug": "hermes",
+   "status": "reported",
+   "vendor": "Nous Research"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "checked": "2026-12-06",
+     "claim": "Listed as compatible in Questrade's MCP technical reference",
+     "status": "verified",
+     "url": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
+    },
+    {
+     "checked": "2026-12-06",
+     "claim": "opencode.json remote MCP config example",
+     "status": "verified",
+     "url": "https://github.com/different-ai/openwork"
+    }
+   ],
+   "localMcp": true,
+   "name": "OpenCode",
+   "note": "Remote MCP via opencode.json with type \"remote\"; local servers too.",
+   "openSource": true,
+   "remoteMcp": true,
+   "slug": "opencode",
+   "status": "verified",
+   "vendor": "SST / Anomaly"
+  },
+  {
+   "category": "agent",
+   "evidence": [
+    {
+     "checked": "2026-12-06",
+     "claim": "Open-source desktop app built on OpenCode (MIT outside ee/)",
+     "status": "verified",
+     "url": "https://github.com/different-ai/openwork"
+    }
+   ],
+   "localMcp": true,
+   "name": "OpenWork",
+   "note": "Desktop workbench built on OpenCode; uses OpenCode's MCP support. No broker or exchange doc names it yet.",
+   "openSource": true,
+   "remoteMcp": true,
+   "slug": "openwork",
+   "status": "reported",
+   "vendor": "Different AI"
+  }
+ ],
+ "fit": {
+  "chatgpt": {
+   "alpaca": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "code",
+    "status": "verified"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "hyperliquid": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kalshi": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "kraken": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "listed",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "oanda": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "cherry-studio": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "claude": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "interactive-brokers": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "listed",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "questrade": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "listed",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "codex": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "verified"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "cursor": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "verified"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "deepseek-harness": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "gemini-cli": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "goose": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "grok": {
+   "alpaca": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "hermes": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "kiro": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "manus": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "openclaw": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "verified"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "listed",
+    "status": "verified"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "listed",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "opencode": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "verified"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "openwork": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "perplexity": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "qoder": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "replit": {
+   "alpaca": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "trae": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "local",
+    "status": "reported"
+   }
+  },
+  "vscode-copilot": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "verified"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "windsurf": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "zed": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bitget": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "ctrader": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "interactive-brokers": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "kalshi": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "pepperstone": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "questrade": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "robinhood": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tradier": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "local",
+    "status": "reported"
+   }
+  }
+ }
+}
