@@ -13,9 +13,27 @@
    ],
    "localMcp": true,
    "name": "Claude",
-   "note": "Remote connectors in claude.ai and Claude Desktop; local servers in Claude Desktop and Claude Code.",
+   "note": "Remote connectors in claude.ai, Claude Desktop and mobile; local servers in Claude Desktop.",
    "remoteMcp": true,
    "slug": "claude",
+   "status": "verified",
+   "vendor": "Anthropic"
+  },
+  {
+   "category": "coding",
+   "evidence": [
+    {
+     "checked": "2026-12-05",
+     "claim": "Robinhood documents Claude Desktop custom connectors and Claude Code MCP setup",
+     "status": "verified",
+     "url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/"
+    }
+   ],
+   "localMcp": true,
+   "name": "Claude Code",
+   "note": "Terminal coding agent. Adds local or remote MCP servers with `claude mcp add`; does not use the claude.ai connector directory.",
+   "remoteMcp": true,
+   "slug": "claude-code",
    "status": "verified",
    "vendor": "Anthropic"
   },
@@ -1001,6 +1019,212 @@
    },
    "webull": {
     "fit": "listed",
+    "status": "verified"
+   },
+   "xtb": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "zerodha": {
+    "fit": "url",
+    "status": "reported"
+   }
+  },
+  "claude-code": {
+   "alpaca": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "amp-futures": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "binance": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "bitget": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "bitstamp": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "bybit": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "capital-com": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "charles-schwab": {
+    "fit": "local",
+    "status": "verified"
+   },
+   "cmc-markets": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "coinbase": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "crypto-com": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "ctrader": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "endowus": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "etoro": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "firstrade": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "forex-com": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fxcm": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "gate": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "gemini": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "hyperliquid": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ic-markets": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "ig": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "interactive-brokers": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kalshi": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "kraken": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "kucoin": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "longbridge": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "metamask": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "mexc": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "moomoo": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "ninjatrader": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "oanda": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "okx": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "pepperstone": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "phantom": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "plus500": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "polymarket": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "public": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "questrade": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "robinhood": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "saxo": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "tastytrade": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradestation": {
+    "fit": "url",
+    "status": "verified"
+   },
+   "tradier": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "trading-212": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "tradovate": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "usmart": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "webull": {
+    "fit": "url",
     "status": "verified"
    },
    "xtb": {

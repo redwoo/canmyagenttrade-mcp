@@ -53,6 +53,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -157,6 +158,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "cursor",
      "vscode-copilot",
@@ -276,6 +278,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor",
      "kiro"
     ],
@@ -391,6 +394,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -408,6 +412,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -526,6 +531,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "perplexity"
     ],
@@ -557,7 +563,8 @@
    },
    {
     "agents": [
-     "claude"
+     "claude",
+     "claude-code"
     ],
     "checked": "2026-12-06",
     "official": true,
@@ -641,6 +648,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "cursor",
      "gemini-cli",
@@ -737,7 +745,8 @@
    },
    {
     "agents": [
-     "claude"
+     "claude",
+     "claude-code"
     ],
     "checked": "2026-12-06",
     "official": true,
@@ -1014,6 +1023,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor",
      "gemini-cli",
@@ -1118,6 +1128,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor",
      "zed"
     ],
@@ -1222,6 +1233,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor",
      "trae"
     ],
@@ -1340,6 +1352,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor",
      "openclaw",
      "vscode-copilot"
@@ -1353,6 +1366,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor",
      "grok"
@@ -1366,6 +1380,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor",
      "vscode-copilot"
     ],
@@ -1496,7 +1511,8 @@
    },
    {
     "agents": [
-     "claude"
+     "claude",
+     "claude-code"
     ],
     "checked": "2026-12-06",
     "official": false,
@@ -1593,7 +1609,8 @@
    },
    {
     "agents": [
-     "claude"
+     "claude",
+     "claude-code"
     ],
     "checked": "2026-12-06",
     "official": false,
@@ -1988,6 +2005,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "chatgpt",
      "vscode-copilot",
@@ -2002,6 +2020,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor",
      "windsurf",
@@ -2111,6 +2130,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor",
      "openclaw",
      "vscode-copilot"
@@ -2124,6 +2144,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor",
      "windsurf",
      "vscode-copilot"
@@ -2137,6 +2158,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor",
      "windsurf"
@@ -2317,6 +2339,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor",
      "openclaw"
     ],
@@ -2501,6 +2524,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -2516,6 +2540,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -2531,6 +2556,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -2629,6 +2655,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor",
      "vscode-copilot"
     ],
@@ -2723,6 +2750,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor",
      "gemini-cli",
@@ -2824,6 +2852,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -2840,6 +2869,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor",
      "openclaw"
@@ -2853,6 +2883,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor"
     ],
@@ -2941,6 +2972,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex"
     ],
     "checked": "2026-12-06",
@@ -3056,7 +3088,8 @@
    },
    {
     "agents": [
-     "claude"
+     "claude",
+     "claude-code"
     ],
     "checked": "2026-12-06",
     "official": false,
@@ -3145,6 +3178,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "kiro"
     ],
     "checked": "2026-12-06",
@@ -3235,6 +3269,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor",
      "windsurf",
@@ -3315,6 +3350,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -3418,6 +3454,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor"
     ],
     "checked": "2026-12-06",
@@ -3518,6 +3555,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt"
     ],
     "checked": "2026-12-06",
@@ -3537,6 +3575,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "cursor"
     ],
     "checked": "2026-12-06",
@@ -3795,6 +3834,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -3889,6 +3929,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -3995,6 +4036,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor",
@@ -4011,6 +4053,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor",
      "gemini-cli",
@@ -4026,6 +4069,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "gemini-cli",
      "grok",
      "vscode-copilot",
@@ -4339,6 +4383,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "codex",
      "cursor",
      "windsurf"
@@ -4530,6 +4575,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor"
@@ -4543,6 +4589,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt",
      "codex",
      "cursor"
@@ -4647,6 +4694,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt"
     ],
     "checked": "2026-12-06",
@@ -4658,6 +4706,7 @@
    {
     "agents": [
      "claude",
+     "claude-code",
      "chatgpt"
     ],
     "checked": "2026-12-06",
