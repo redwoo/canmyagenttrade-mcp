@@ -70,3 +70,8 @@ The server logs the tool name, the arguments your agent sends, the country from 
 - Data in `data/` and returned by the server: [CC BY-NC 4.0](LICENSE-DATA). Non-commercial use with attribution to canmyagenttrade.com. Commercial use needs written permission: corrections@canmyagenttrade.com.
 
 Some platform links on the website may be referral links; the MCP server never returns referral links.
+
+## Listings
+
+- **Official MCP Registry:** `com.canmyagenttrade/mcp` (`server.json`)
+- **Glama:** [Can My Agent Trade? connector](https://glama.ai/mcp/connectors/com.canmyagenttrade/can-my-agent-trade) — browse the tools, quality score and health status, or test it in [MCP Inspector](https://glama.ai/mcp/inspector)
