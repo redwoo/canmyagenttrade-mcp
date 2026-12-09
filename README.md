@@ -3,6 +3,7 @@
 Ask your AI agent which brokers, crypto exchanges and prediction markets it can connect to, how deep the integration goes, and whether you can open an account from your country.
 
 - **Server URL:** `https://canmyagenttrade.com/mcp` (MCP Streamable HTTP, no sign-in, read-only)
+- **MCP Registry:** `com.canmyagenttrade/mcp` — [`server.json`](server.json), domain-verified namespace
 - **Website:** https://canmyagenttrade.com
 - **Data in this repo:** [`data/`](data/) — a snapshot of the site's public JSON, refreshed after each data update
 

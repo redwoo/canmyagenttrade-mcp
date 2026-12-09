@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.canmyagenttrade/mcp",
+  "title": "Can My Agent Trade?",
+  "description": "Check if AI agents like Claude or Cursor can trade on a broker, exchange or prediction market.",
+  "repository": {
+    "url": "https://github.com/redwoo/canmyagenttrade-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://canmyagenttrade.com/mcp"
+    }
+  ]
+}
