@@ -413,12 +413,24 @@
  ],
  "fit": {
   "chatgpt": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "code",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -461,6 +473,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "code",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -469,12 +493,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -488,6 +524,10 @@
    "gemini": {
     "fit": "url",
     "status": "verified"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
+    "status": "reported"
    },
    "hyperliquid": {
     "fit": "code",
@@ -529,6 +569,10 @@
     "fit": "code",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "code",
     "status": "reported"
@@ -536,6 +580,10 @@
    "ninjatrader": {
     "fit": "url",
     "status": "verified"
+   },
+   "nordnet": {
+    "fit": "code",
+    "status": "reported"
    },
    "oanda": {
     "fit": "code",
@@ -551,6 +599,10 @@
    },
    "phantom": {
     "fit": "code",
+    "status": "reported"
+   },
+   "phillip-nova": {
+    "fit": "none",
     "status": "reported"
    },
    "plus500": {
@@ -569,6 +621,14 @@
     "fit": "url",
     "status": "verified"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "verified"
@@ -577,12 +637,40 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "code",
     "status": "reported"
    },
    "tiger-brokers": {
     "fit": "code",
+    "status": "reported"
+   },
+   "trade-republic": {
+    "fit": "none",
     "status": "reported"
    },
    "tradestation": {
@@ -619,12 +707,24 @@
    }
   },
   "cherry-studio": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -667,6 +767,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -675,12 +787,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -693,6 +817,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -735,12 +863,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -759,6 +895,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -775,6 +915,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -783,11 +931,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -825,12 +1001,24 @@
    }
   },
   "claude": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -873,6 +1061,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -881,12 +1081,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -900,6 +1112,10 @@
    "gemini": {
     "fit": "listed",
     "status": "verified"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
+    "status": "reported"
    },
    "hyperliquid": {
     "fit": "local",
@@ -941,6 +1157,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
@@ -948,6 +1168,10 @@
    "ninjatrader": {
     "fit": "url",
     "status": "verified"
+   },
+   "nordnet": {
+    "fit": "local",
+    "status": "reported"
    },
    "oanda": {
     "fit": "local",
@@ -963,6 +1187,10 @@
    },
    "phantom": {
     "fit": "local",
+    "status": "reported"
+   },
+   "phillip-nova": {
+    "fit": "none",
     "status": "reported"
    },
    "plus500": {
@@ -981,6 +1209,14 @@
     "fit": "listed",
     "status": "verified"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "verified"
@@ -989,11 +1225,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -1031,12 +1295,24 @@
    }
   },
   "claude-code": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -1079,6 +1355,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -1087,12 +1375,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -1106,6 +1406,10 @@
    "gemini": {
     "fit": "url",
     "status": "verified"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
+    "status": "reported"
    },
    "hyperliquid": {
     "fit": "local",
@@ -1147,6 +1451,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
@@ -1154,6 +1462,10 @@
    "ninjatrader": {
     "fit": "url",
     "status": "verified"
+   },
+   "nordnet": {
+    "fit": "local",
+    "status": "reported"
    },
    "oanda": {
     "fit": "local",
@@ -1169,6 +1481,10 @@
    },
    "phantom": {
     "fit": "local",
+    "status": "reported"
+   },
+   "phillip-nova": {
+    "fit": "none",
     "status": "reported"
    },
    "plus500": {
@@ -1187,6 +1503,14 @@
     "fit": "url",
     "status": "verified"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "verified"
@@ -1195,11 +1519,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -1237,12 +1589,24 @@
    }
   },
   "codex": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -1285,6 +1649,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -1293,12 +1669,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -1312,6 +1700,10 @@
    "gemini": {
     "fit": "url",
     "status": "verified"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
+    "status": "reported"
    },
    "hyperliquid": {
     "fit": "local",
@@ -1353,6 +1745,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
@@ -1360,6 +1756,10 @@
    "ninjatrader": {
     "fit": "url",
     "status": "verified"
+   },
+   "nordnet": {
+    "fit": "local",
+    "status": "reported"
    },
    "oanda": {
     "fit": "local",
@@ -1375,6 +1775,10 @@
    },
    "phantom": {
     "fit": "local",
+    "status": "reported"
+   },
+   "phillip-nova": {
+    "fit": "none",
     "status": "reported"
    },
    "plus500": {
@@ -1393,6 +1797,14 @@
     "fit": "url",
     "status": "verified"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "verified"
@@ -1401,11 +1813,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -1443,12 +1883,24 @@
    }
   },
   "cursor": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -1491,6 +1943,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -1499,12 +1963,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -1518,6 +1994,10 @@
    "gemini": {
     "fit": "url",
     "status": "verified"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
+    "status": "reported"
    },
    "hyperliquid": {
     "fit": "local",
@@ -1559,6 +2039,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
@@ -1566,6 +2050,10 @@
    "ninjatrader": {
     "fit": "url",
     "status": "verified"
+   },
+   "nordnet": {
+    "fit": "local",
+    "status": "reported"
    },
    "oanda": {
     "fit": "local",
@@ -1581,6 +2069,10 @@
    },
    "phantom": {
     "fit": "local",
+    "status": "reported"
+   },
+   "phillip-nova": {
+    "fit": "none",
     "status": "reported"
    },
    "plus500": {
@@ -1599,6 +2091,14 @@
     "fit": "url",
     "status": "verified"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "verified"
@@ -1607,11 +2107,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -1649,12 +2177,24 @@
    }
   },
   "deepseek-harness": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -1697,6 +2237,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -1705,12 +2257,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -1723,6 +2287,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -1765,12 +2333,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -1789,6 +2365,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -1805,6 +2385,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -1813,11 +2401,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -1855,12 +2471,24 @@
    }
   },
   "gemini-cli": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -1903,6 +2531,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -1911,12 +2551,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -1929,6 +2581,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -1971,12 +2627,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -1995,6 +2659,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -2011,6 +2679,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -2019,11 +2695,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -2061,12 +2765,24 @@
    }
   },
   "goose": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -2109,6 +2825,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -2117,12 +2845,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -2135,6 +2875,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -2177,12 +2921,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -2201,6 +2953,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -2217,6 +2973,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -2225,11 +2989,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -2267,12 +3059,24 @@
    }
   },
   "grok": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "code",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -2315,6 +3119,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "code",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -2323,12 +3139,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -2341,6 +3169,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -2383,12 +3215,20 @@
     "fit": "code",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "code",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "code",
     "status": "reported"
    },
    "oanda": {
@@ -2407,6 +3247,10 @@
     "fit": "code",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -2423,6 +3267,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -2431,12 +3283,40 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "code",
     "status": "reported"
    },
    "tiger-brokers": {
     "fit": "code",
+    "status": "reported"
+   },
+   "trade-republic": {
+    "fit": "none",
     "status": "reported"
    },
    "tradestation": {
@@ -2473,12 +3353,24 @@
    }
   },
   "hermes": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -2521,6 +3413,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -2529,12 +3433,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -2547,6 +3463,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -2589,12 +3509,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -2613,6 +3541,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -2629,6 +3561,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -2637,11 +3577,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -2679,12 +3647,24 @@
    }
   },
   "kiro": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -2727,6 +3707,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -2735,12 +3727,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -2753,6 +3757,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -2795,12 +3803,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -2819,6 +3835,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -2835,6 +3855,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -2843,11 +3871,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -2885,12 +3941,24 @@
    }
   },
   "manus": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -2933,6 +4001,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -2941,12 +4021,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -2959,6 +4051,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -3001,12 +4097,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -3025,6 +4129,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -3041,6 +4149,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -3049,11 +4165,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -3091,12 +4235,24 @@
    }
   },
   "openclaw": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -3139,6 +4295,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -3147,12 +4315,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -3166,6 +4346,10 @@
    "gemini": {
     "fit": "url",
     "status": "verified"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
+    "status": "reported"
    },
    "hyperliquid": {
     "fit": "local",
@@ -3207,6 +4391,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
@@ -3214,6 +4402,10 @@
    "ninjatrader": {
     "fit": "url",
     "status": "verified"
+   },
+   "nordnet": {
+    "fit": "local",
+    "status": "reported"
    },
    "oanda": {
     "fit": "local",
@@ -3229,6 +4421,10 @@
    },
    "phantom": {
     "fit": "local",
+    "status": "reported"
+   },
+   "phillip-nova": {
+    "fit": "none",
     "status": "reported"
    },
    "plus500": {
@@ -3247,6 +4443,14 @@
     "fit": "url",
     "status": "verified"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "verified"
@@ -3255,12 +4459,40 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
     "fit": "listed",
+    "status": "reported"
+   },
+   "trade-republic": {
+    "fit": "local",
     "status": "reported"
    },
    "tradestation": {
@@ -3297,12 +4529,24 @@
    }
   },
   "opencode": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -3345,6 +4589,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -3353,12 +4609,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -3372,6 +4640,10 @@
    "gemini": {
     "fit": "url",
     "status": "verified"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
+    "status": "reported"
    },
    "hyperliquid": {
     "fit": "local",
@@ -3413,6 +4685,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
@@ -3420,6 +4696,10 @@
    "ninjatrader": {
     "fit": "url",
     "status": "verified"
+   },
+   "nordnet": {
+    "fit": "local",
+    "status": "reported"
    },
    "oanda": {
     "fit": "local",
@@ -3435,6 +4715,10 @@
    },
    "phantom": {
     "fit": "local",
+    "status": "reported"
+   },
+   "phillip-nova": {
+    "fit": "none",
     "status": "reported"
    },
    "plus500": {
@@ -3453,6 +4737,14 @@
     "fit": "url",
     "status": "verified"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "verified"
@@ -3461,11 +4753,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -3503,12 +4823,24 @@
    }
   },
   "openwork": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -3551,6 +4883,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -3559,12 +4903,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -3577,6 +4933,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -3619,12 +4979,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -3643,6 +5011,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -3659,6 +5031,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -3667,11 +5047,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -3709,12 +5117,24 @@
    }
   },
   "perplexity": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -3757,6 +5177,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -3765,12 +5197,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -3783,6 +5227,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -3825,12 +5273,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -3849,6 +5305,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -3865,6 +5325,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -3873,11 +5341,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -3915,12 +5411,24 @@
    }
   },
   "qoder": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -3963,6 +5471,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -3971,12 +5491,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -3989,6 +5521,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -4031,12 +5567,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -4055,6 +5599,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -4071,6 +5619,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -4079,11 +5635,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -4121,12 +5705,24 @@
    }
   },
   "replit": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "code",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -4169,6 +5765,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "code",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -4177,12 +5785,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -4195,6 +5815,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -4237,12 +5861,20 @@
     "fit": "code",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "code",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "code",
     "status": "reported"
    },
    "oanda": {
@@ -4261,6 +5893,10 @@
     "fit": "code",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -4277,6 +5913,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -4285,12 +5929,40 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "code",
     "status": "reported"
    },
    "tiger-brokers": {
     "fit": "code",
+    "status": "reported"
+   },
+   "trade-republic": {
+    "fit": "none",
     "status": "reported"
    },
    "tradestation": {
@@ -4327,12 +5999,24 @@
    }
   },
   "trae": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -4375,6 +6059,18 @@
     "fit": "local",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -4383,12 +6079,24 @@
     "fit": "code",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -4401,6 +6109,10 @@
    },
    "gemini": {
     "fit": "code",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -4443,12 +6155,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "code",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -4467,6 +6187,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -4483,6 +6207,14 @@
     "fit": "code",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "code",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "none",
     "status": "reported"
@@ -4491,11 +6223,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -4533,12 +6293,24 @@
    }
   },
   "vscode-copilot": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -4581,6 +6353,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -4589,12 +6373,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -4608,6 +6404,10 @@
    "gemini": {
     "fit": "url",
     "status": "verified"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
+    "status": "reported"
    },
    "hyperliquid": {
     "fit": "local",
@@ -4649,6 +6449,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
@@ -4656,6 +6460,10 @@
    "ninjatrader": {
     "fit": "url",
     "status": "verified"
+   },
+   "nordnet": {
+    "fit": "local",
+    "status": "reported"
    },
    "oanda": {
     "fit": "local",
@@ -4671,6 +6479,10 @@
    },
    "phantom": {
     "fit": "local",
+    "status": "reported"
+   },
+   "phillip-nova": {
+    "fit": "none",
     "status": "reported"
    },
    "plus500": {
@@ -4689,6 +6501,14 @@
     "fit": "url",
     "status": "verified"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "verified"
@@ -4697,11 +6517,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -4739,12 +6587,24 @@
    }
   },
   "windsurf": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -4787,6 +6647,18 @@
     "fit": "url",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -4795,12 +6667,24 @@
     "fit": "url",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -4813,6 +6697,10 @@
    },
    "gemini": {
     "fit": "url",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -4855,12 +6743,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "url",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -4879,6 +6775,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -4895,6 +6795,14 @@
     "fit": "url",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "url",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "url",
     "status": "reported"
@@ -4903,11 +6811,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "url",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
@@ -4945,12 +6881,24 @@
    }
   },
   "zed": {
+   "admirals": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "ally-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
    "alpaca": {
     "fit": "local",
     "status": "reported"
    },
    "amp-futures": {
     "fit": "code",
+    "status": "reported"
+   },
+   "avatrade": {
+    "fit": "none",
     "status": "reported"
    },
    "binance": {
@@ -4993,6 +6941,18 @@
     "fit": "local",
     "status": "reported"
    },
+   "dbs-vickers": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "degiro": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "e-trade": {
+    "fit": "local",
+    "status": "reported"
+   },
    "endowus": {
     "fit": "none",
     "status": "reported"
@@ -5001,12 +6961,24 @@
     "fit": "code",
     "status": "reported"
    },
+   "exness": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "fidelity": {
+    "fit": "none",
+    "status": "reported"
+   },
    "firstrade": {
     "fit": "none",
     "status": "reported"
    },
    "forex-com": {
     "fit": "code",
+    "status": "reported"
+   },
+   "fp-markets": {
+    "fit": "none",
     "status": "reported"
    },
    "fxcm": {
@@ -5019,6 +6991,10 @@
    },
    "gemini": {
     "fit": "code",
+    "status": "reported"
+   },
+   "hargreaves-lansdown": {
+    "fit": "none",
     "status": "reported"
    },
    "hyperliquid": {
@@ -5061,12 +7037,20 @@
     "fit": "local",
     "status": "reported"
    },
+   "monex": {
+    "fit": "none",
+    "status": "reported"
+   },
    "moomoo": {
     "fit": "local",
     "status": "reported"
    },
    "ninjatrader": {
     "fit": "code",
+    "status": "reported"
+   },
+   "nordnet": {
+    "fit": "local",
     "status": "reported"
    },
    "oanda": {
@@ -5085,6 +7069,10 @@
     "fit": "local",
     "status": "reported"
    },
+   "phillip-nova": {
+    "fit": "none",
+    "status": "reported"
+   },
    "plus500": {
     "fit": "none",
     "status": "reported"
@@ -5101,6 +7089,14 @@
     "fit": "code",
     "status": "reported"
    },
+   "rakuten-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "revolut": {
+    "fit": "code",
+    "status": "reported"
+   },
    "robinhood": {
     "fit": "none",
     "status": "reported"
@@ -5109,11 +7105,39 @@
     "fit": "code",
     "status": "reported"
    },
+   "sbi-securities": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "scalable-capital": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "sofi-invest": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "stake": {
+    "fit": "none",
+    "status": "reported"
+   },
+   "swissquote": {
+    "fit": "code",
+    "status": "reported"
+   },
+   "syfe": {
+    "fit": "none",
+    "status": "reported"
+   },
    "tastytrade": {
     "fit": "local",
     "status": "reported"
    },
    "tiger-brokers": {
+    "fit": "local",
+    "status": "reported"
+   },
+   "trade-republic": {
     "fit": "local",
     "status": "reported"
    },
