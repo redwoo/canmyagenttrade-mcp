@@ -12,6 +12,10 @@ import { integrationDocs } from "./data/docs.ts";
 import { MARKETS, MARKET_BY_KEY, inMarket } from "./markets.ts";
 // @ts-ignore -- same explicit-extension exception.
 import { canTradeLabel, capabilitySentence, firstDocUrl, verdictFor } from "./fit.ts";
+// @ts-ignore -- same explicit-extension exception.
+import { hasLocalGateway, hasPaperTrading, platformAgentPrompt, platformGotchas, requiresApproval } from "./traits.ts";
+// @ts-ignore -- same explicit-extension exception.
+import { insertQuestion, searchPublishedQuestions, type QaSearchHit } from "./qa.ts";
 
 export const MCP_PATH = "/mcp";
 export const SERVER_NAME = "canmyagenttrade";
@@ -27,7 +31,7 @@ export const ISSUE_REPO = "https://github.com/redwoo/canmyagenttrade-mcp";
 export const INSTRUCTIONS = [
   "Can My Agent Trade? answers: can a given AI agent client (Claude, ChatGPT, Codex, Cursor, ...) use a given broker, crypto exchange, wallet or prediction market?",
   "Every fact keeps its status. verified means a person opened the source on the checked date; reported means first-pass research that has not yet been checked. Country availability follows each platform's own terms; a missing cell is unknown, not a yes.",
-  "All tools are read-only except report_issue, which stores a correction request. Output never contains referral or affiliate links: links use the platform's own website and our page URL.",
+  "All tools are read-only except report_issue, which stores a correction request, and ask_question, which queues a question for human review. Output never contains referral or affiliate links: links use the platform's own website and our page URL.",
   "Informational only, not investment advice. Trading and crypto assets involve risk. Check the platform's own terms before connecting an agent.",
 ].join(" ");
 
@@ -98,6 +102,8 @@ export interface McpContext {
   now?: string;
   onLog?: (entry: McpLogEntry) => void;
   insertFeedback?: (row: FeedbackInput) => Promise<number>;
+  /** Shared D1 binding. ask_question and search_answers fail soft when it is missing. */
+  db?: D1Database;
 }
 
 export interface JsonSchema {
@@ -137,6 +143,14 @@ export const MCP_TOOLS: McpTool[] = [
         can_place_orders: {
           type: "boolean",
           description: "When true, only platforms whose agent can place orders; when false, only platforms that cannot.",
+        },
+        paper_trading: {
+          type: "boolean",
+          description: "When true, only platforms with documented paper, demo, sandbox or testnet trading.",
+        },
+        requires_approval: {
+          type: "boolean",
+          description: "When true, only platforms whose agent places orders with user approval.",
         },
         include_unconfirmed_country: {
           type: "boolean",
@@ -222,7 +236,7 @@ export const MCP_TOOLS: McpTool[] = [
   {
     name: "list_countries",
     title: "List countries",
-    description: "The 25 countries on the site with counts of confirmed, unknown and unavailable platforms.",
+    description: "The 45 countries on the site with counts of confirmed, unknown and unavailable platforms.",
     inputSchema: { type: "object", properties: {}, additionalProperties: false },
     annotations: READ_ONLY,
   },
@@ -255,6 +269,61 @@ export const MCP_TOOLS: McpTool[] = [
     },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
   },
+  {
+    name: "ask_question",
+    title: "Ask a question",
+    description:
+      "Queue a question for human review. A maintainer publishes reviewed answers; there is no guaranteed reply. Do not include a URL, an email address or personal data. The tool stores the question text and the platform/agent/country/market you name.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        question: {
+          type: "string",
+          minLength: 10,
+          maxLength: 500,
+          description: "The question, 10-500 characters. No URLs or email addresses.",
+        },
+        platform: {
+          type: "string",
+          description: "Optional platform slug or name. Unknown values are stored as null.",
+        },
+        agent: {
+          type: "string",
+          description: "Optional agent client slug or name. Unknown values are stored as null.",
+        },
+        country: {
+          type: "string",
+          description: "Optional ISO-2 country code, e.g. SG. Unknown codes are stored as null.",
+        },
+        market: {
+          type: "string",
+          description:
+            "Optional market group: stocks, options, futures, forex, cfd, crypto or prediction. Unknown values are stored as null.",
+        },
+      },
+      required: ["question"],
+      additionalProperties: false,
+    },
+    annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
+  },
+  {
+    name: "search_answers",
+    title: "Search reviewed answers",
+    description:
+      "Search answers that a human reviewed and published. Returns only published rows; never the raw submitted question, client, country or unreviewed rows. Matching is a lower-cased word search over the public title and answer.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        query: { type: "string", minLength: 2, maxLength: 200, description: "Words to find (2-200 characters)." },
+        platform: { type: "string", description: "Optional platform slug or name; exact filter." },
+        agent: { type: "string", description: "Optional agent client slug or name; exact filter." },
+        limit: { type: "integer", minimum: 1, maximum: 20, default: 5, description: "Answers to return (1-20)." },
+      },
+      required: ["query"],
+      additionalProperties: false,
+    },
+    annotations: READ_ONLY,
+  },
 ];
 
 export const MCP_TOOL_EXAMPLES: Record<string, string> = {
@@ -266,6 +335,8 @@ export const MCP_TOOL_EXAMPLES: Record<string, string> = {
   list_countries: "Which countries are covered?",
   list_markets: "What market groups do you have?",
   report_issue: "Interactive Brokers' product list is wrong.",
+  ask_question: "Can my agent trade on Kalshi from Singapore?",
+  search_answers: "What have you answered about Claude and Robinhood?",
 };
 
 const TOOL_BY_NAME = Object.fromEntries(MCP_TOOLS.map((tool) => [tool.name, tool])) as Record<string, McpTool>;
@@ -445,6 +516,7 @@ async function callToolRpc(
 function argsForLog(args: Record<string, unknown>): string {
   const copy: Record<string, unknown> = { ...args };
   if (typeof copy.details === "string") copy.details = copy.details.slice(0, 300);
+  if (typeof copy.question === "string") copy.question = copy.question.slice(0, 300);
   const json = JSON.stringify(copy);
   return json.length > 1000 ? json.slice(0, 1000) : json;
 }
@@ -461,9 +533,12 @@ function resultCountOf(name: string, payload: Record<string, unknown>): number {
       return Array.isArray(payload.countries) ? payload.countries.length : 0;
     case "list_markets":
       return Array.isArray(payload.markets) ? payload.markets.length : 0;
+    case "search_answers":
+      return Array.isArray(payload.answers) ? payload.answers.length : 0;
     case "get_platform":
     case "check_fit":
     case "report_issue":
+    case "ask_question":
       return 1;
     default:
       return 0;
@@ -548,8 +623,10 @@ const PLATFORM_ALIASES: Record<string, string> = {
 };
 
 const CLIENT_ALIASES: Record<string, string> = {
-  cc: "claude",
-  "claude-code": "claude",
+  cc: "claude-code",
+  claudecode: "claude-code",
+  "claude-code": "claude-code",
+  "claude-ai": "claude",
   "claude-desktop": "claude",
   anthropic: "claude",
   "chat-gpt": "chatgpt",
@@ -781,6 +858,12 @@ const rank = (a: Platform, b: Platform): number =>
 
 const pageUrl = (platform: Platform): string => `${SOURCE}/platforms/${platform.slug}`;
 
+/** First official setup doc for a platform, independent of an agent client. */
+const platformDocUrl = (platform: Platform): string | null => {
+  const url = integrationDocs[platform.slug]?.find((doc) => doc.official)?.url ?? null;
+  return url && !url.includes("/go/") ? url : null;
+};
+
 const levelChecked = (platform: Platform): string =>
   latestDate(platform.evidence.map((evidence) => evidence.checked));
 
@@ -828,6 +911,10 @@ async function callTool(
       return listMarkets();
     case "report_issue":
       return reportIssue(args, ctx);
+    case "ask_question":
+      return askQuestion(args, ctx);
+    case "search_answers":
+      return searchAnswers(args, ctx);
     default:
       throw new ToolError(`Unknown tool: ${name}`);
   }
@@ -849,12 +936,22 @@ function findPlatforms(args: Record<string, unknown>): Record<string, unknown> {
     args.can_place_orders === undefined || args.can_place_orders === null
       ? null
       : argBoolean(args, "can_place_orders", false);
+  const paperOnly =
+    args.paper_trading === undefined || args.paper_trading === null
+      ? null
+      : argBoolean(args, "paper_trading", false);
+  const approvalOnly =
+    args.requires_approval === undefined || args.requires_approval === null
+      ? null
+      : argBoolean(args, "requires_approval", false);
   const includeUnknown = argBoolean(args, "include_unconfirmed_country", false);
   const limit = argInteger(args, "limit", 10, 1, 25);
 
   let rows = platforms.filter((platform) => platform.level >= minLevel);
   if (market) rows = rows.filter((platform) => inMarket(platform, market));
   if (canPlace !== null) rows = rows.filter((platform) => canPlaceOrders(platform) === canPlace);
+  if (paperOnly !== null) rows = rows.filter((platform) => hasPaperTrading(platform) === paperOnly);
+  if (approvalOnly !== null) rows = rows.filter((platform) => requiresApproval(platform) === approvalOnly);
   if (country) {
     rows = rows.filter((platform) => {
       const open = openFor(platform.slug, country);
@@ -876,6 +973,9 @@ function findPlatforms(args: Record<string, unknown>): Record<string, unknown> {
       level_checked: levelChecked(platform),
       mcp: platform.mcp,
       can_trade: canTradeLabel(platform),
+      paper_trading: hasPaperTrading(platform),
+      requires_approval: requiresApproval(platform),
+      has_local_gateway: hasLocalGateway(platform),
       page_url: pageUrl(platform),
     };
     if (agent) {
@@ -937,6 +1037,11 @@ function getPlatform(args: Record<string, unknown>): Record<string, unknown> {
     auth: platform.auth,
     capabilities: platform.capabilities,
     guardrails: platform.guardrails,
+    paper_trading: hasPaperTrading(platform),
+    requires_approval: requiresApproval(platform),
+    has_local_gateway: hasLocalGateway(platform),
+    operational_gotchas: platformGotchas(platform),
+    agent_setup_prompt: platformAgentPrompt(platform, platformDocUrl(platform)),
     directories: platform.directories.map((directory) => ({
       client: directory.client,
       status: directory.status,
@@ -1026,6 +1131,8 @@ function comparePlatforms(args: Record<string, unknown>): Record<string, unknown
     { field: "level_name", values: resolved.map((platform) => LEVELS[platform.level].name) },
     { field: "level_checked", values: resolved.map((platform) => levelChecked(platform)) },
     { field: "can_trade", values: resolved.map((platform) => canTradeLabel(platform)) },
+    { field: "paper_trading", values: resolved.map((platform) => hasPaperTrading(platform)) },
+    { field: "requires_approval", values: resolved.map((platform) => requiresApproval(platform)) },
     { field: "mcp", values: resolved.map((platform) => platform.mcp) },
     { field: "mcp_url", values: resolved.map((platform) => platform.mcpUrl ?? null) },
     { field: "auth", values: resolved.map((platform) => platform.auth) },
@@ -1087,6 +1194,142 @@ function listMarkets(): Record<string, unknown> {
       count: platforms.filter((platform) => inMarket(platform, market)).length,
     })),
   };
+}
+
+const QUESTION_URL = /(?:https?:\/\/|www\.)/i;
+const QUESTION_EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
+
+function optionalPlatformSlug(args: Record<string, unknown>): string | null {
+  const value = argString(args, "platform");
+  return value ? matchPlatform(value)?.slug ?? null : null;
+}
+
+function optionalClientSlug(args: Record<string, unknown>): string | null {
+  const value = argString(args, "agent");
+  return value ? matchClient(value)?.slug ?? null : null;
+}
+
+function optionalCountryCode(args: Record<string, unknown>): string | null {
+  const value = argString(args, "country");
+  if (!value || !/^[A-Za-z]{2}$/.test(value)) return null;
+  const code = value.toUpperCase();
+  return countries.some((country) => country.code === code) ? code : null;
+}
+
+function optionalMarketKey(args: Record<string, unknown>): string | null {
+  const value = argString(args, "market");
+  return value ? MARKET_BY_KEY[value.toLowerCase()]?.key ?? null : null;
+}
+
+function askTryTools(
+  platform: string | null,
+  agent: string | null,
+  country: string | null,
+  market: string | null
+): Array<{ tool: string; arguments: Record<string, unknown> }> {
+  const calls: Array<{ tool: string; arguments: Record<string, unknown> }> = [];
+  if (platform && agent) calls.push({ tool: "check_fit", arguments: { agent, platform } });
+  else if (platform) calls.push({ tool: "get_platform", arguments: { platform } });
+  else if (agent) calls.push({ tool: "find_platforms", arguments: { agent, limit: 10 } });
+
+  if (country) {
+    calls.push({
+      tool: "find_platforms",
+      arguments: { country, ...(market ? { market } : {}), limit: 10 },
+    });
+  } else if (market) {
+    calls.push({ tool: "find_platforms", arguments: { market, limit: 10 } });
+  }
+  if (!calls.length) calls.push({ tool: "find_platforms", arguments: { limit: 10 } });
+  return calls.slice(0, 3);
+}
+
+async function askQuestion(
+  args: Record<string, unknown>,
+  ctx: McpContext
+): Promise<Record<string, unknown>> {
+  const question = argString(args, "question", true) as string;
+  if (question.length < 10 || question.length > 500) {
+    throw new ToolError("Argument question must be between 10 and 500 characters.");
+  }
+  if (QUESTION_URL.test(question)) {
+    throw new ToolError("Questions must not contain a URL. Remove the link and ask again.");
+  }
+  if (QUESTION_EMAIL.test(question)) {
+    throw new ToolError("Questions must not contain an email address.");
+  }
+
+  const platform = optionalPlatformSlug(args);
+  const agent = optionalClientSlug(args);
+  const country = optionalCountryCode(args);
+  const market = optionalMarketKey(args);
+  const ts = ctx.now ?? new Date().toISOString();
+
+  let id: number | null = null;
+  let saved = false;
+  try {
+    id = await insertQuestion(ctx.db, {
+      ts,
+      question,
+      platform,
+      agent,
+      country,
+      market,
+      client: ctx.client ?? null,
+    });
+    saved = true;
+  } catch (error) {
+    // Fail open like writeMcpLog: the agent still gets a useful, explicit answer.
+    console.error("ask_question: could not save the question; continuing", error);
+  }
+
+  let related: QaSearchHit[] = [];
+  if (ctx.db) {
+    related = await searchPublishedQuestions(ctx.db, question.slice(0, 200), platform, agent, 3);
+  }
+  const tryTools = askTryTools(platform, agent, country, market);
+
+  if (!saved) {
+    return {
+      received: true,
+      saved: false,
+      status: "not_saved",
+      note: "The question could not be saved right now. Please try again later.",
+      related,
+      try_tools: tryTools,
+    };
+  }
+  return {
+    received: true,
+    saved: true,
+    id,
+    status: "queued_for_review",
+    note: "A human reviews questions; answers are not guaranteed.",
+    related,
+    try_tools: tryTools,
+  };
+}
+
+async function searchAnswers(
+  args: Record<string, unknown>,
+  ctx: McpContext
+): Promise<Record<string, unknown>> {
+  const query = argString(args, "query", true) as string;
+  if (query.length < 2 || query.length > 200) {
+    throw new ToolError("Argument query must be between 2 and 200 characters.");
+  }
+  const platformValue = argString(args, "platform");
+  const agentValue = argString(args, "agent");
+  const platform = platformValue
+    ? (matchPlatform(platformValue)?.slug ?? normalizeName(platformValue)) || null
+    : null;
+  const agent = agentValue
+    ? (matchClient(agentValue)?.slug ?? normalizeName(agentValue)) || null
+    : null;
+  const limit = argInteger(args, "limit", 5, 1, 20);
+
+  const answers = await searchPublishedQuestions(ctx.db, query, platform, agent, limit);
+  return { count: answers.length, answers };
 }
 
 const REPORT_TOPICS = ["wrong_data", "missing_platform", "missing_agent", "other"];
