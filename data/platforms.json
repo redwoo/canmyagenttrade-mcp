@@ -950,12 +950,64 @@
    ],
    "tools": {
     "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
+    "checked": "2026-12-10",
+    "count": 51,
+    "names": [
+     "check_setup",
+     "get_accounts",
+     "get_portfolio",
+     "get_orders",
+     "get_order",
+     "search_orders",
+     "get_history",
+     "get_quotes",
+     "get_price_history",
+     "get_instrument",
+     "get_all_instruments",
+     "search_bonds",
+     "get_bond_details",
+     "get_option_expirations",
+     "get_option_chain",
+     "get_option_greeks",
+     "get_option_greek",
+     "get_tax_lots",
+     "get_tax_lots_for_symbol",
+     "get_tax_lots_csv",
+     "get_strategy_quote",
+     "get_event_categories",
+     "get_event_summary",
+     "get_event_details",
+     "get_event_contract_bars",
+     "get_current_event",
+     "wait_for_settlement",
+     "preflight_order",
+     "preflight_multileg_order",
+     "preflight_short_order",
+     "preflight_call_credit_spread",
+     "preflight_call_debit_spread",
+     "preflight_put_credit_spread",
+     "preflight_put_debit_spread",
+     "preflight_buy_event_contract",
+     "place_order",
+     "place_multileg_order",
+     "place_call_credit_spread",
+     "place_call_debit_spread",
+     "place_put_credit_spread",
+     "place_put_debit_spread",
+     "place_short_order",
+     "buy_event_contract",
+     "flatten_and_go_short",
+     "cancel_order",
+     "cancel_and_replace_order",
+     "order_type",
+     "order_class",
+     "take_profit_limit_price",
+     "stop_loss_stop_price",
+     "stop_loss_limit_price"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
+    "source": "https://github.com/PublicDotCom/publicdotcom-mcp-server",
+    "status": "aggregated"
    }
   },
   "products": [
@@ -1076,8 +1128,8 @@
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://alpaca.markets"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
@@ -1091,6 +1143,7 @@
    },
    "setup_url": "https://github.com/alpacahq/alpaca-mcp-server",
    "sources": [
+    "https://github.com/alpacahq/alpaca-mcp-server",
     "https://github.com/alpacahq/alpaca-mcp-server"
    ],
    "tools": {
@@ -1105,10 +1158,6 @@
      "get_account_activities",
      "get_account_activities_by_type",
      "get_orders",
-     "get_order_by_id",
-     "get_order_by_client_id",
-     "replace_order_by_id",
-     "cancel_order_by_id",
      "cancel_all_orders",
      "place_stock_order",
      "place_crypto_order",
@@ -1121,11 +1170,6 @@
      "do_not_exercise_options_position",
      "create_watchlist",
      "get_watchlists",
-     "get_watchlist_by_id",
-     "update_watchlist_by_id",
-     "delete_watchlist_by_id",
-     "add_asset_to_watchlist_by_id",
-     "remove_asset_from_watchlist_by_id",
      "get_all_assets",
      "get_asset",
      "get_option_contracts",
@@ -1157,7 +1201,16 @@
      "get_option_latest_quote",
      "get_option_snapshot",
      "get_option_chain",
-     "get_option_exchange_codes"
+     "get_option_exchange_codes",
+     "get_corporate_actions",
+     "get_news",
+     "get_fixed_income_latest_quotes",
+     "get_locates",
+     "create_locate",
+     "get_locate",
+     "get_locate_quotes",
+     "search_alpaca_docs",
+     "fetch_alpaca_doc"
     ],
     "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/alpacahq/alpaca-mcp-server",
@@ -2542,7 +2595,8 @@
    },
    "setup_url": "https://github.com/sudowealth/schwab-mcp",
    "sources": [
-    "https://github.com/sudowealth/schwab-mcp"
+    "https://github.com/sudowealth/schwab-mcp",
+    "https://developer.schwab.com"
    ],
    "tools": {
     "access": "local",
@@ -5909,7 +5963,8 @@
    },
    "setup_url": "https://github.com/kea0811/ig-trading-mcp",
    "sources": [
-    "https://github.com/kea0811/ig-trading-mcp"
+    "https://github.com/kea0811/ig-trading-mcp",
+    "https://www.ig.com/au/trading-platforms/ai-assistant"
    ],
    "tools": {
     "access": "oauth",
@@ -6076,7 +6131,6 @@
    },
    "setup_url": "https://developer.oanda.com/",
    "sources": [
-    "github:BJLG-92/oanda-mcp-server:HTTPError",
     "https://developer.oanda.com/"
    ],
    "tools": {
@@ -7248,12 +7302,20 @@
    ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "checked": "2026-12-10",
+    "count": 7,
+    "names": [
+     "market_scan",
+     "trade_proposal",
+     "execute_trade",
+     "position_review",
+     "live_price_monitor",
+     "real_time_alerts",
+     "live_portfolio_monitor"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/capital-com-sv/capital-mcp",
-    "status": "unknown"
+    "status": "aggregated"
    }
   },
   "products": [
@@ -7889,12 +7951,31 @@
    ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "checked": "2026-12-10",
+    "count": 18,
+    "names": [
+     "get_accounts",
+     "get_positions",
+     "get_risk_limits",
+     "set_risk_limits",
+     "day_max_loss",
+     "max_drawdown",
+     "max_position_qty",
+     "trailing_stop",
+     "place_order",
+     "order_type",
+     "time_in_force",
+     "cancel_order",
+     "get_fills",
+     "get_contracts",
+     "get_market_data",
+     "get_historical_data",
+     "start_time",
+     "end_time"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/0xjmp/mcp-tradovate",
-    "status": "unknown"
+    "status": "aggregated"
    }
   },
   "products": [
@@ -8483,12 +8564,35 @@
    ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "checked": "2026-12-10",
+    "count": 22,
+    "names": [
+     "get_account_balance",
+     "list_transactions",
+     "get_transaction_details",
+     "view_portfolio",
+     "calculate_risk_parameters",
+     "validate_order_risk",
+     "get_daily_risk_status",
+     "record_actual_loss",
+     "create_watch_list",
+     "get_watch_lists",
+     "update_watch_list",
+     "delete_watch_list",
+     "get_option_chains",
+     "get_option_expire_dates",
+     "get_quotes",
+     "lookup_product",
+     "list_alerts",
+     "delete_alerts",
+     "get_alert_details",
+     "order_value",
+     "risk_amount",
+     "risk_percentage"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/davdunc/mcp_etrade",
-    "status": "unknown"
+    "status": "aggregated"
    }
   },
   "products": [
@@ -8729,12 +8833,20 @@
    ],
    "tools": {
     "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
+    "checked": "2026-12-10",
+    "count": 7,
+    "names": [
+     "fidelity_list_accounts",
+     "fidelity_get_account_balance",
+     "fidelity_get_positions",
+     "fidelity_get_tax_lots",
+     "fidelity_get_performance",
+     "fidelity_get_balance_history",
+     "fidelity_get_monthly_funding"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
+    "source": "https://github.com/jaketuring999/fidelity-mcp",
+    "status": "aggregated"
    }
   },
   "products": [
@@ -9846,12 +9958,21 @@
    ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "checked": "2026-12-10",
+    "count": 8,
+    "names": [
+     "get_portfolio",
+     "get_account_summary",
+     "get_transactions",
+     "get_cash_movements",
+     "get_open_orders",
+     "get_order_history",
+     "get_upcoming_payments",
+     "search_products"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/ivanrad07/degiro-mcp",
-    "status": "unknown"
+    "status": "aggregated"
    }
   },
   "products": [
@@ -10644,12 +10765,29 @@
    ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "checked": "2026-12-10",
+    "count": 16,
+    "names": [
+     "list_accounts",
+     "get_account_info",
+     "get_positions",
+     "get_trades",
+     "get_ledgers",
+     "get_orders",
+     "get_daily_transactions",
+     "get_instrument",
+     "lookup_instrument",
+     "search_stocks",
+     "check_suitability",
+     "get_countries",
+     "get_instrument_types",
+     "get_search_attributes",
+     "nordnet_auth",
+     "nordnet_login_poll"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/hpasic/nordnet-mcp",
-    "status": "unknown"
+    "status": "aggregated"
    }
   },
   "products": [
