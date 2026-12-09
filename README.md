@@ -67,7 +67,7 @@ The server logs the tool name, the arguments your agent sends, the country from 
 ## Licence
 
 - Code: [MIT](LICENSE)
-- Data in `data/` and returned by the server: [CC BY-NC 4.0](LICENSE-DATA). Non-commercial use with attribution to canmyagenttrade.com. Commercial use needs written permission: corrections@canmyagenttrade.com.
+- Data in `data/` and returned by the server: [CC BY-NC 4.0](LICENSE-DATA). Non-commercial use with attribution to canmyagenttrade.com. Commercial use needs written permission: canmyagenttrade@gmail.com.
 
 Some platform links on the website may be referral links; the MCP server never returns referral links.
 
