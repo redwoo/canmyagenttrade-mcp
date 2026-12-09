@@ -202,12 +202,13 @@
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.interactivebrokers.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://www.interactivebrokers.com/en/pricing/research-news-services.php?menu=B"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -215,12 +216,17 @@
     "status": "verified"
    },
    "setup_url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
+   "sources": [
+    "https://www.interactivebrokers.com/en/trading/ai-integrations.php"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -360,7 +366,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -368,12 +375,17 @@
     "status": "verified"
    },
    "setup_url": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference",
+   "sources": [
+    "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -541,29 +553,36 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/webull-inc/webull-openapi-mcp/releases/tag/1.2.10",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.webull.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://www.webull.co.jp/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": "https://api.webull.com/mcp"
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "verified"
    },
-   "setup_url": "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/",
+   "setup_url": "https://github.com/webull-inc/webull-openapi-mcp",
+   "sources": [
+    "https://github.com/webull-inc/webull-openapi-mcp",
+    "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/"
+   ],
    "tools": {
     "access": "oauth",
     "checked": "2026-12-10",
     "count": null,
     "names": [],
-    "note": "HTTP 401: authentication required before tools/list."
+    "note": "HTTP 401: authentication required before tools/list.",
+    "source": "https://api.webull.com/mcp",
+    "status": "verified"
    }
   },
   "products": [
@@ -733,7 +752,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": "https://agent.robinhood.com/mcp/trading"
    },
    "sandbox": {
     "documented": false,
@@ -741,12 +761,17 @@
     "status": "verified"
    },
    "setup_url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/",
+   "sources": [
+    "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/"
+   ],
    "tools": {
     "access": "oauth",
     "checked": "2026-12-10",
     "count": null,
     "names": [],
-    "note": "HTTP 401: authentication required before tools/list."
+    "note": "HTTP 401: authentication required before tools/list.",
+    "source": "https://agent.robinhood.com/mcp/trading",
+    "status": "verified"
    }
   },
   "products": [
@@ -901,7 +926,7 @@
     "oauth"
    ],
    "can_place_orders": false,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/PublicDotCom/publicdotcom-mcp-server/releases/tag/v0.11.0",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -910,20 +935,27 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "verified"
    },
-   "setup_url": "https://public.com/api/docs/templates/hosted-mcp",
+   "setup_url": "https://github.com/PublicDotCom/publicdotcom-mcp-server",
+   "sources": [
+    "https://github.com/PublicDotCom/publicdotcom-mcp-server",
+    "https://public.com/api/docs/templates/hosted-mcp"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -1040,7 +1072,7 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.com/alpacahq/alpaca-mcp-server/releases",
+   "changelog_url": "https://github.com/alpacahq/alpaca-mcp-server/releases/tag/v2.4.1",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -1049,7 +1081,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -1057,12 +1090,78 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/alpacahq/alpaca-mcp-server",
+   "sources": [
+    "https://github.com/alpacahq/alpaca-mcp-server"
+   ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "checked": "2026-12-10",
+    "count": 60,
+    "names": [
+     "get_account_info",
+     "get_account_config",
+     "update_account_config",
+     "get_portfolio_history",
+     "get_account_activities",
+     "get_account_activities_by_type",
+     "get_orders",
+     "get_order_by_id",
+     "get_order_by_client_id",
+     "replace_order_by_id",
+     "cancel_order_by_id",
+     "cancel_all_orders",
+     "place_stock_order",
+     "place_crypto_order",
+     "place_option_order",
+     "get_all_positions",
+     "get_open_position",
+     "close_position",
+     "close_all_positions",
+     "exercise_options_position",
+     "do_not_exercise_options_position",
+     "create_watchlist",
+     "get_watchlists",
+     "get_watchlist_by_id",
+     "update_watchlist_by_id",
+     "delete_watchlist_by_id",
+     "add_asset_to_watchlist_by_id",
+     "remove_asset_from_watchlist_by_id",
+     "get_all_assets",
+     "get_asset",
+     "get_option_contracts",
+     "get_option_contract",
+     "get_calendar",
+     "get_clock",
+     "get_corporate_action_announcements",
+     "get_corporate_action_announcement",
+     "get_stock_bars",
+     "get_stock_quotes",
+     "get_stock_trades",
+     "get_stock_latest_bar",
+     "get_stock_latest_quote",
+     "get_stock_latest_trade",
+     "get_stock_snapshot",
+     "get_most_active_stocks",
+     "get_market_movers",
+     "get_crypto_bars",
+     "get_crypto_quotes",
+     "get_crypto_trades",
+     "get_crypto_latest_bar",
+     "get_crypto_latest_quote",
+     "get_crypto_latest_trade",
+     "get_crypto_snapshot",
+     "get_crypto_latest_orderbook",
+     "get_option_bars",
+     "get_option_trades",
+     "get_option_latest_trade",
+     "get_option_latest_quote",
+     "get_option_snapshot",
+     "get_option_chain",
+     "get_option_exchange_codes"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
+    "source": "https://github.com/alpacahq/alpaca-mcp-server",
+    "status": "aggregated"
    }
   },
   "products": [
@@ -1191,7 +1290,7 @@
     "oauth"
    ],
    "can_place_orders": false,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/zerodha/kite-mcp-server/releases/tag/v0.4.0-dev37",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -1200,20 +1299,27 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": "https://mcp.kite.trade/mcp"
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": "https://kite.trade/docs/connect/v3/agent-setup/",
+   "setup_url": "https://github.com/zerodha/kite-mcp-server",
+   "sources": [
+    "https://github.com/zerodha/kite-mcp-server",
+    "https://kite.trade/docs/connect/v3/agent-setup/"
+   ],
    "tools": {
     "access": "oauth",
     "checked": "2026-12-10",
     "count": null,
     "names": [],
-    "note": "HTTP 401: bearer token required before tools/list."
+    "note": "HTTP 401: bearer token required before tools/list.",
+    "source": "https://mcp.kite.trade/mcp",
+    "status": "verified"
    }
   },
   "products": [
@@ -1341,16 +1447,17 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://open.longbridge.com/docs/changelog",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://longbridge.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://open.longbridge.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://open.longbridge.com"
    },
    "sandbox": {
     "documented": false,
@@ -1358,12 +1465,17 @@
     "status": "reported"
    },
    "setup_url": "https://open.longbridge.com",
+   "sources": [
+    "https://open.longbridge.com"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -1566,7 +1678,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -1574,12 +1687,17 @@
     "status": "reported"
    },
    "setup_url": "https://docs.tradier.com/",
+   "sources": [
+    "https://docs.tradier.com/"
+   ],
    "tools": {
     "access": "not-public",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No public tool list found."
+    "note": "No public tool list found.",
+    "source": "https://docs.tradier.com/",
+    "status": "unknown"
    }
   },
   "products": [
@@ -1709,7 +1827,7 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://api-portal.etoro.com/changelog",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -1718,7 +1836,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://builders.etoro.com"
    },
    "sandbox": {
     "documented": true,
@@ -1726,12 +1845,17 @@
     "status": "reported"
    },
    "setup_url": "https://builders.etoro.com",
+   "sources": [
+    "https://builders.etoro.com"
+   ],
    "tools": {
     "access": "not-public",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No public tool list found."
+    "note": "No public tool list found.",
+    "source": "https://builders.etoro.com",
+    "status": "unknown"
    }
   },
   "products": [
@@ -1854,16 +1978,17 @@
     "oauth"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/tastytrade/tastytrade-mcp/releases/tag/v1.1.1",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://tastytrade.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/tastytrade/tastytrade-mcp"
    },
    "sandbox": {
     "documented": false,
@@ -1871,12 +1996,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/tastytrade/tastytrade-mcp",
+   "sources": [
+    "https://github.com/tastytrade/tastytrade-mcp",
+    "https://github.com/tastytrade/tastytrade-mcp"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/tastytrade/tastytrade-mcp",
+    "status": "unknown"
    }
   },
   "products": [
@@ -2032,16 +2163,17 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/tigerfintech/openapi-python-sdk/releases/tag/v3.9.5",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.itiger.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -2049,12 +2181,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/tigerfintech/openapi-python-sdk",
+   "sources": [
+    "https://github.com/tigerfintech/openapi-python-sdk",
+    "https://github.com/tigerfintech/openapi-python-sdk"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/tigerfintech/openapi-python-sdk",
+    "status": "unknown"
    }
   },
   "products": [
@@ -2229,16 +2367,17 @@
     "local-gateway"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.moomoo.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/MoomooOpen/moomoo-agent-hub"
    },
    "sandbox": {
     "documented": true,
@@ -2246,12 +2385,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/MoomooOpen/moomoo-agent-hub",
+   "sources": [
+    "https://github.com/MoomooOpen/moomoo-agent-hub",
+    "https://github.com/MoomooOpen/moomoo-agent-hub"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/MoomooOpen/moomoo-agent-hub",
+    "status": "unknown"
    }
   },
   "products": [
@@ -2387,20 +2532,46 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "verified"
    },
-   "setup_url": "https://developer.schwab.com",
+   "setup_url": "https://github.com/sudowealth/schwab-mcp",
+   "sources": [
+    "https://github.com/sudowealth/schwab-mcp"
+   ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "checked": "2026-12-10",
+    "count": 19,
+    "names": [
+     "getAccounts",
+     "getAccountNumbers",
+     "getOrder",
+     "getOrders",
+     "getOrdersByAccountNumber",
+     "cancelOrder",
+     "placeOrder",
+     "replaceOrder",
+     "getQuotes",
+     "getQuoteBySymbolId",
+     "getTransactions",
+     "getUserPreference",
+     "searchInstruments",
+     "getPriceHistory",
+     "getMarketHours",
+     "getMarketHoursByMarketId",
+     "getMovers",
+     "getOptionChain",
+     "getOptionExpirationChain"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
+    "source": "https://github.com/sudowealth/schwab-mcp",
+    "status": "aggregated"
    }
   },
   "products": [
@@ -2534,20 +2705,27 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": "https://developer.saxo",
+   "setup_url": "https://github.com/jgalea/saxo-mcp",
+   "sources": [
+    "https://github.com/jgalea/saxo-mcp",
+    "https://developer.saxo"
+   ],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -2749,7 +2927,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -2757,12 +2936,17 @@
     "status": "reported"
    },
    "setup_url": "https://t212public-api-docs.redoc.ly/",
+   "sources": [
+    "https://t212public-api-docs.redoc.ly/"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://t212public-api-docs.redoc.ly/",
+    "status": "unknown"
    }
   },
   "products": [
@@ -2861,7 +3045,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -2869,12 +3054,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -3004,7 +3192,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -3012,12 +3201,17 @@
     "status": "reported"
    },
    "setup_url": "https://api-doc.usmart.sg",
+   "sources": [
+    "https://api-doc.usmart.sg"
+   ],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -3117,7 +3311,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -3125,12 +3320,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -3281,7 +3479,7 @@
     "oauth"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/ccxt/ccxt/releases/tag/v4.5.97",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -3290,20 +3488,27 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/ccxt/ccxt"
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "verified"
    },
-   "setup_url": "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic",
+   "setup_url": "https://github.com/ccxt/ccxt",
+   "sources": [
+    "https://github.com/ccxt/ccxt",
+    "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic"
+   ],
    "tools": {
     "access": "oauth",
     "checked": "2026-12-10",
     "count": null,
     "names": [],
-    "note": "HTTP 401: authentication required before tools/list."
+    "note": "HTTP 401: authentication required before tools/list.",
+    "source": "https://agent.binance.com/mcp/agentic",
+    "status": "verified"
    }
   },
   "products": [
@@ -3471,25 +3676,32 @@
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.okx.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://www.okx.com/en-sg/trade-convert#from-page=navigation&amp;from-action=web_header"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/okx/agent-trade-kit"
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "verified"
    },
-   "setup_url": "https://www.okx.com/learn/agent-trade-kit",
+   "setup_url": "https://github.com/okx/agent-trade-kit",
+   "sources": [
+    "https://github.com/okx/agent-trade-kit",
+    "https://www.okx.com/learn/agent-trade-kit"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -3602,7 +3814,7 @@
     "oauth"
    ],
    "can_place_orders": false,
-   "changelog_url": null,
+   "changelog_url": "https://developer.gemini.com/changelog/revision-history",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -3611,7 +3823,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://developer.gemini.com"
    },
    "sandbox": {
     "documented": false,
@@ -3619,12 +3832,17 @@
     "status": "verified"
    },
    "setup_url": "https://developer.gemini.com",
+   "sources": [
+    "https://developer.gemini.com"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -3737,16 +3955,17 @@
   "p0": {
    "auth": [],
    "can_place_orders": false,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://crypto.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/crypto-com/crypto-agent-trading"
    },
    "sandbox": {
     "documented": false,
@@ -3754,12 +3973,18 @@
     "status": "verified"
    },
    "setup_url": "https://github.com/crypto-com/crypto-agent-trading",
+   "sources": [
+    "https://github.com/crypto-com/crypto-agent-trading",
+    "https://github.com/crypto-com/crypto-agent-trading"
+   ],
    "tools": {
     "access": "not-public",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No public tool list found."
+    "note": "No public tool list found.",
+    "source": "https://github.com/crypto-com/crypto-agent-trading",
+    "status": "unknown"
    }
   },
   "products": [
@@ -3883,16 +4108,17 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/coinbase/agentkit/releases/tag/nightly-20250311",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.coinbase.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -3900,12 +4126,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/coinbase/agentkit",
+   "sources": [
+    "https://github.com/coinbase/agentkit",
+    "https://github.com/coinbase/agentkit"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -4067,16 +4299,17 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.bitget.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/Bitget-AI/agent-mcp"
    },
    "sandbox": {
     "documented": true,
@@ -4084,12 +4317,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/Bitget-AI/agent-mcp",
+   "sources": [
+    "https://github.com/Bitget-AI/agent-mcp",
+    "https://github.com/Bitget-AI/agent-mcp"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -4214,16 +4453,17 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/bybit-exchange/trading-mcp/releases/tag/2.2.1",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.bybit.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/bybit-exchange/trading-mcp"
    },
    "sandbox": {
     "documented": true,
@@ -4231,12 +4471,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/bybit-exchange/trading-mcp",
+   "sources": [
+    "https://github.com/bybit-exchange/trading-mcp",
+    "https://github.com/bybit-exchange/trading-mcp"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/bybit-exchange/trading-mcp",
+    "status": "unknown"
    }
   },
   "products": [
@@ -4366,16 +4612,17 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/krakenfx/kraken-cli/releases/tag/v0.5.1",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.kraken.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/krakenfx/kraken-cli"
    },
    "sandbox": {
     "documented": true,
@@ -4383,12 +4630,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/krakenfx/kraken-cli",
+   "sources": [
+    "https://github.com/krakenfx/kraken-cli",
+    "https://github.com/krakenfx/kraken-cli"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/krakenfx/kraken-cli",
+    "status": "unknown"
    }
   },
   "products": [
@@ -4532,16 +4785,17 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.gate.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -4549,12 +4803,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/gate/gate-mcp",
+   "sources": [
+    "https://github.com/gate/gate-mcp",
+    "https://github.com/gate/gate-mcp"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -4681,16 +4941,17 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.mexc.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -4698,12 +4959,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/mexcdevelop/apidocs",
+   "sources": [
+    "https://github.com/mexcdevelop/apidocs",
+    "https://github.com/mexcdevelop/apidocs"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/mexcdevelop/apidocs",
+    "status": "unknown"
    }
   },
   "products": [
@@ -4839,16 +5106,17 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.kucoin.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -4856,12 +5124,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/Kucoin/kucoin-skills-hub",
+   "sources": [
+    "https://github.com/Kucoin/kucoin-skills-hub",
+    "https://github.com/Kucoin/kucoin-skills-hub"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/Kucoin/kucoin-skills-hub",
+    "status": "unknown"
    }
   },
   "products": [
@@ -4987,20 +5261,27 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": "https://hyperliquid.gitbook.io/hyperliquid-docs",
+   "setup_url": "https://github.com/edkdev/hyperliquid-mcp",
+   "sources": [
+    "https://github.com/edkdev/hyperliquid-mcp",
+    "https://hyperliquid.gitbook.io/hyperliquid-docs"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/edkdev/hyperliquid-mcp",
+    "status": "unknown"
    }
   },
   "products": [
@@ -5120,29 +5401,36 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/ccxt/ccxt/releases/tag/v4.5.97",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.bitstamp.net"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://www.bitstamp.net/api/#tag/Fees"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/ccxt/ccxt"
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": "https://www.bitstamp.net/api/",
+   "setup_url": "https://github.com/ccxt/ccxt",
+   "sources": [
+    "https://github.com/ccxt/ccxt",
+    "https://www.bitstamp.net/api/"
+   ],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -5272,16 +5560,17 @@
     "wallet-key"
    ],
    "can_place_orders": false,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://metamask.io"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -5289,12 +5578,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/MetaMask/agent-skills",
+   "sources": [
+    "https://github.com/MetaMask/agent-skills",
+    "https://github.com/MetaMask/agent-skills"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/MetaMask/agent-skills",
+    "status": "unknown"
    }
   },
   "products": [
@@ -5417,16 +5712,17 @@
     "oauth"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://phantom.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -5434,12 +5730,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/phantom/phantom-agent-kit",
+   "sources": [
+    "https://github.com/phantom/phantom-agent-kit",
+    "https://github.com/phantom/phantom-agent-kit"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/phantom/phantom-agent-kit",
+    "status": "unknown"
    }
   },
   "products": [
@@ -5597,20 +5899,48 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/kea0811/ig-trading-mcp"
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "verified"
    },
-   "setup_url": "https://www.ig.com/au/trading-platforms/ai-assistant",
+   "setup_url": "https://github.com/kea0811/ig-trading-mcp",
+   "sources": [
+    "https://github.com/kea0811/ig-trading-mcp"
+   ],
    "tools": {
     "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "checked": "2026-12-10",
+    "count": 21,
+    "names": [
+     "ig_login",
+     "ig_logout",
+     "ig_get_accounts",
+     "ig_switch_account",
+     "ig_get_account_activity",
+     "ig_get_positions",
+     "ig_create_position",
+     "ig_update_position",
+     "ig_close_position",
+     "ig_close_all_positions",
+     "ig_get_working_orders",
+     "ig_create_working_order",
+     "ig_delete_working_order",
+     "ig_search_markets",
+     "ig_get_market_details",
+     "ig_get_historical_prices",
+     "ig_get_client_sentiment",
+     "ig_get_watchlists",
+     "ig_get_watchlist",
+     "ig_create_watchlist",
+     "ig_add_to_watchlist"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
+    "source": "https://github.com/kea0811/ig-trading-mcp",
+    "status": "aggregated"
    }
   },
   "products": [
@@ -5736,7 +6066,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -5744,12 +6075,18 @@
     "status": "reported"
    },
    "setup_url": "https://developer.oanda.com/",
+   "sources": [
+    "github:BJLG-92/oanda-mcp-server:HTTPError",
+    "https://developer.oanda.com/"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://developer.oanda.com/",
+    "status": "unknown"
    }
   },
   "products": [
@@ -5859,7 +6196,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -5867,12 +6205,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -6005,7 +6346,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -6013,12 +6355,17 @@
     "status": "reported"
    },
    "setup_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
+   "sources": [
+    "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -6162,7 +6509,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -6170,12 +6518,17 @@
     "status": "reported"
    },
    "setup_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
+   "sources": [
+    "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -6341,20 +6694,27 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
+   "setup_url": "https://github.com/spotware/ctrader-agent-plugin",
+   "sources": [
+    "https://github.com/spotware/ctrader-agent-plugin",
+    "https://help.ctrader.com/ctrader-ai-agent-connect/"
+   ],
    "tools": {
     "access": "not-public",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No public tool list found."
+    "note": "No public tool list found.",
+    "source": "https://github.com/spotware/ctrader-agent-plugin",
+    "status": "unknown"
    }
   },
   "products": [
@@ -6460,7 +6820,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -6468,12 +6829,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -6580,7 +6944,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -6588,12 +6953,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -6702,7 +7070,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -6710,12 +7079,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -6852,16 +7224,17 @@
     "session-token"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.com/capital-com-sv/capital-mcp/releases",
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://capital.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/capital-com-sv/capital-mcp"
    },
    "sandbox": {
     "documented": true,
@@ -6869,12 +7242,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/capital-com-sv/capital-mcp",
+   "sources": [
+    "https://github.com/capital-com-sv/capital-mcp",
+    "https://github.com/capital-com-sv/capital-mcp"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/capital-com-sv/capital-mcp",
+    "status": "unknown"
    }
   },
   "products": [
@@ -6989,16 +7368,17 @@
     "credentials"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.fxcm.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -7006,12 +7386,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/fxcm/ForexConnectAPI",
+   "sources": [
+    "https://github.com/fxcm/ForexConnectAPI",
+    "https://github.com/fxcm/ForexConnectAPI"
+   ],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -7157,7 +7543,7 @@
     "oauth"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/NT-NinjaTrader/mcp-skills/releases/tag/v0.2.0",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -7166,20 +7552,27 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/NT-NinjaTrader/mcp-skills"
    },
    "sandbox": {
     "documented": true,
     "note": "A paper, demo, sandbox or testnet mode is documented.",
     "status": "verified"
    },
-   "setup_url": "https://docs.ninjatrader.com/mcp/connect",
+   "setup_url": "https://github.com/NT-NinjaTrader/mcp-skills",
+   "sources": [
+    "https://github.com/NT-NinjaTrader/mcp-skills",
+    "https://docs.ninjatrader.com/mcp/connect"
+   ],
    "tools": {
     "access": "oauth",
     "checked": "2026-12-10",
     "count": null,
     "names": [],
-    "note": "HTTP 401: invalid or missing bearer token."
+    "note": "HTTP 401: invalid or missing bearer token.",
+    "source": "https://mcp-live.tradovateapi.com/mcp",
+    "status": "verified"
    }
   },
   "products": [
@@ -7336,7 +7729,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -7344,12 +7738,17 @@
     "status": "verified"
    },
    "setup_url": "https://tradestation.com/platforms-and-tools/mcp/",
+   "sources": [
+    "https://tradestation.com/platforms-and-tools/mcp/"
+   ],
    "tools": {
     "access": "oauth",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -7466,7 +7865,7 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/0xjmp/mcp-tradovate/releases/tag/v0.0.10",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -7475,20 +7874,27 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/0xjmp/mcp-tradovate"
    },
    "sandbox": {
     "documented": true,
     "note": "A paper, demo, sandbox or testnet mode is documented.",
     "status": "reported"
    },
-   "setup_url": "https://api.tradovate.com/",
+   "setup_url": "https://github.com/0xjmp/mcp-tradovate",
+   "sources": [
+    "https://github.com/0xjmp/mcp-tradovate",
+    "https://api.tradovate.com/"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/0xjmp/mcp-tradovate",
+    "status": "unknown"
    }
   },
   "products": [
@@ -7599,7 +8005,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": true,
@@ -7607,12 +8014,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -7735,7 +8145,7 @@
     "oauth"
    ],
    "can_place_orders": false,
-   "changelog_url": null,
+   "changelog_url": "https://docs.kalshi.com/changelog",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -7744,7 +8154,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": "https://api.elections.kalshi.com/mcp"
    },
    "sandbox": {
     "documented": false,
@@ -7752,6 +8163,9 @@
     "status": "verified"
    },
    "setup_url": "https://docs.kalshi.com/getting_started/mcp",
+   "sources": [
+    "https://docs.kalshi.com/getting_started/mcp"
+   ],
    "tools": {
     "access": "open",
     "checked": "2026-12-10",
@@ -7781,7 +8195,9 @@
      "search_perps_markets",
      "submit_feedback"
     ],
-    "note": "Tool names returned by tools/list without authentication."
+    "note": "Tool names returned by tools/list without authentication.",
+    "source": "https://api.elections.kalshi.com/mcp",
+    "status": "verified"
    }
   },
   "products": [
@@ -7909,16 +8325,17 @@
     "wallet-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.blog/changelog/",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://polymarket.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "url": "https://github.com/pricing"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -7926,12 +8343,18 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/Polymarket/agents",
+   "sources": [
+    "https://github.com/Polymarket/agents",
+    "https://github.com/Polymarket/agents"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/Polymarket/agents",
+    "status": "unknown"
    }
   },
   "products": [
@@ -8046,20 +8469,26 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": null,
+   "setup_url": "https://github.com/davdunc/mcp_etrade",
+   "sources": [
+    "https://github.com/davdunc/mcp_etrade"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/davdunc/mcp_etrade",
+    "status": "unknown"
    }
   },
   "products": [
@@ -8165,7 +8594,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -8173,12 +8603,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -8273,7 +8706,7 @@
   "p0": {
    "auth": [],
    "can_place_orders": false,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/jaketuring999/fidelity-mcp/releases/tag/v0.0.1",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -8282,20 +8715,26 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": null,
+   "setup_url": "https://github.com/jaketuring999/fidelity-mcp",
+   "sources": [
+    "https://github.com/jaketuring999/fidelity-mcp"
+   ],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -8399,7 +8838,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -8407,12 +8847,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -8518,7 +8961,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -8526,12 +8970,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -8634,7 +9081,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -8642,12 +9090,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -8754,7 +9205,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -8762,12 +9214,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -8874,7 +9329,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -8882,12 +9338,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -8995,7 +9454,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -9003,12 +9463,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -9112,7 +9575,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -9120,12 +9584,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -9229,7 +9696,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -9237,12 +9705,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -9361,20 +9832,26 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": null,
+   "setup_url": "https://github.com/ivanrad07/degiro-mcp",
+   "sources": [
+    "https://github.com/ivanrad07/degiro-mcp"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/ivanrad07/degiro-mcp",
+    "status": "unknown"
    }
   },
   "products": [
@@ -9492,20 +9969,26 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": null,
+   "setup_url": "https://github.com/visusnet/trade-republic-mcp-server",
+   "sources": [
+    "https://github.com/visusnet/trade-republic-mcp-server"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/visusnet/trade-republic-mcp-server",
+    "status": "unknown"
    }
   },
   "products": [
@@ -9623,7 +10106,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": "https://mcp.scalable.capital/mcp"
    },
    "sandbox": {
     "documented": false,
@@ -9631,12 +10115,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "oauth",
     "checked": "2026-12-10",
     "count": null,
     "names": [],
-    "note": "HTTP 401: bearer access token required."
+    "note": "HTTP 401: bearer access token required.",
+    "source": "https://mcp.scalable.capital/mcp",
+    "status": "verified"
    }
   },
   "products": [
@@ -9753,7 +10240,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": "https://mcp.revolut.com/revolut-x"
    },
    "sandbox": {
     "documented": false,
@@ -9761,12 +10249,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "oauth",
     "checked": "2026-12-10",
     "count": null,
     "names": [],
-    "note": "HTTP 401: authentication required before tools/list."
+    "note": "HTTP 401: authentication required before tools/list.",
+    "source": "https://mcp.revolut.com/revolut-x",
+    "status": "verified"
    }
   },
   "products": [
@@ -9871,7 +10362,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -9879,12 +10371,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -9998,7 +10493,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -10006,12 +10502,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -10122,7 +10621,7 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": null,
+   "changelog_url": "https://github.com/hpasic/nordnet-mcp/releases/tag/latest",
    "checked": "2026-12-10",
    "fees": {
     "documented": false,
@@ -10131,20 +10630,26 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
     "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
     "status": "reported"
    },
-   "setup_url": null,
+   "setup_url": "https://github.com/hpasic/nordnet-mcp",
+   "sources": [
+    "https://github.com/hpasic/nordnet-mcp"
+   ],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs."
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "source": "https://github.com/hpasic/nordnet-mcp",
+    "status": "unknown"
    }
   },
   "products": [
@@ -10251,7 +10756,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -10259,12 +10765,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -10369,7 +10878,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -10377,12 +10887,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -10495,7 +11008,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -10503,12 +11017,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
@@ -10612,7 +11129,8 @@
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
+    "source": null
    },
    "sandbox": {
     "documented": false,
@@ -10620,12 +11138,15 @@
     "status": "reported"
    },
    "setup_url": null,
+   "sources": [],
    "tools": {
     "access": "none",
     "checked": null,
     "count": null,
     "names": [],
-    "note": "No MCP server is documented for this platform."
+    "note": "No MCP server is documented for this platform.",
+    "source": null,
+    "status": "unknown"
    }
   },
   "products": [
