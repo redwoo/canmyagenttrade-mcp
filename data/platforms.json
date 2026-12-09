@@ -201,9 +201,21 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://www.interactivebrokers.com/en/pricing/research-news-services.php?menu=B"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 10 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://www.interactivebrokers.com/en/pricing/commissions-home.php"
+     }
+    ],
+    "url": "https://www.interactivebrokers.com/en/pricing/commissions-home.php"
    },
    "rate_limits": {
     "documented": false,
@@ -360,8 +372,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.questrade.com"
    },
    "rate_limits": {
@@ -556,9 +572,21 @@
    "changelog_url": "https://github.com/webull-inc/webull-openapi-mcp/releases/tag/1.2.10",
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://www.webull.co.jp/pricing"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "US"
+    ],
+    "documented": true,
+    "note": "Recorded 3 fee line(s) from 1 source(s); markets: US.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "url": "https://www.webull.com/pricing"
+     }
+    ],
+    "url": "https://www.webull.com/pricing"
    },
    "rate_limits": {
     "documented": false,
@@ -573,7 +601,8 @@
    "setup_url": "https://github.com/webull-inc/webull-openapi-mcp",
    "sources": [
     "https://github.com/webull-inc/webull-openapi-mcp",
-    "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/"
+    "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/",
+    "https://github.com/webull-inc/webull-openapi-mcp"
    ],
    "tools": {
     "access": "oauth",
@@ -746,9 +775,21 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://robinhood.com"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "US"
+    ],
+    "documented": true,
+    "note": "Recorded 10 fee line(s) from 1 source(s); markets: US.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "url": "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/"
+     }
+    ],
+    "url": "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/"
    },
    "rate_limits": {
     "documented": false,
@@ -762,7 +803,8 @@
    },
    "setup_url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/",
    "sources": [
-    "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/"
+    "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/",
+    "https://robinhood.com/us/en/support/articles/agentic-trading-overview/"
    ],
    "tools": {
     "access": "oauth",
@@ -929,8 +971,12 @@
    "changelog_url": "https://github.com/PublicDotCom/publicdotcom-mcp-server/releases/tag/v0.11.0",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://public.com"
    },
    "rate_limits": {
@@ -946,12 +992,13 @@
    "setup_url": "https://github.com/PublicDotCom/publicdotcom-mcp-server",
    "sources": [
     "https://github.com/PublicDotCom/publicdotcom-mcp-server",
-    "https://public.com/api/docs/templates/hosted-mcp"
+    "https://public.com/api/docs/templates/hosted-mcp",
+    "https://public.com/api/docs/templates/perplexity-agent-skill"
    ],
    "tools": {
     "access": "oauth",
     "checked": "2026-12-10",
-    "count": 51,
+    "count": 38,
     "names": [
      "check_setup",
      "get_accounts",
@@ -980,14 +1027,6 @@
      "get_event_contract_bars",
      "get_current_event",
      "wait_for_settlement",
-     "preflight_order",
-     "preflight_multileg_order",
-     "preflight_short_order",
-     "preflight_call_credit_spread",
-     "preflight_call_debit_spread",
-     "preflight_put_credit_spread",
-     "preflight_put_debit_spread",
-     "preflight_buy_event_contract",
      "place_order",
      "place_multileg_order",
      "place_call_credit_spread",
@@ -995,13 +1034,8 @@
      "place_put_credit_spread",
      "place_put_debit_spread",
      "place_short_order",
-     "buy_event_contract",
-     "flatten_and_go_short",
      "cancel_order",
      "cancel_and_replace_order",
-     "order_type",
-     "order_class",
-     "take_profit_limit_price",
      "stop_loss_stop_price",
      "stop_loss_limit_price"
     ],
@@ -1127,9 +1161,13 @@
    "changelog_url": "https://github.com/alpacahq/alpaca-mcp-server/releases/tag/v2.4.1",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://alpaca.markets"
    },
    "rate_limits": {
     "documented": false,
@@ -1166,8 +1204,6 @@
      "get_open_position",
      "close_position",
      "close_all_positions",
-     "exercise_options_position",
-     "do_not_exercise_options_position",
      "create_watchlist",
      "get_watchlists",
      "get_all_assets",
@@ -1210,7 +1246,9 @@
      "get_locate",
      "get_locate_quotes",
      "search_alpaca_docs",
-     "fetch_alpaca_doc"
+     "fetch_alpaca_doc",
+     "search_alpaca_api_specs",
+     "list_alpaca_api_endpoints"
     ],
     "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/alpacahq/alpaca-mcp-server",
@@ -1346,9 +1384,21 @@
    "changelog_url": "https://github.com/zerodha/kite-mcp-server/releases/tag/v0.4.0-dev37",
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://zerodha.com"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "IN"
+    ],
+    "documented": true,
+    "note": "Recorded 10 fee line(s) from 1 source(s); markets: IN.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "IN",
+      "url": "https://zerodha.com/charges/"
+     }
+    ],
+    "url": "https://zerodha.com/charges/"
    },
    "rate_limits": {
     "documented": false,
@@ -1363,7 +1413,8 @@
    "setup_url": "https://github.com/zerodha/kite-mcp-server",
    "sources": [
     "https://github.com/zerodha/kite-mcp-server",
-    "https://kite.trade/docs/connect/v3/agent-setup/"
+    "https://kite.trade/docs/connect/v3/agent-setup/",
+    "https://github.com/zerodha/kite-mcp-server"
    ],
    "tools": {
     "access": "oauth",
@@ -1503,8 +1554,12 @@
    "changelog_url": "https://open.longbridge.com/docs/changelog",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "An official pricing or fee page is linked from the source docs.",
+    "sources": [],
     "url": "https://open.longbridge.com/pricing"
    },
    "rate_limits": {
@@ -1725,8 +1780,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://tradier.com"
    },
    "rate_limits": {
@@ -1741,7 +1800,8 @@
    },
    "setup_url": "https://docs.tradier.com/",
    "sources": [
-    "https://docs.tradier.com/"
+    "https://docs.tradier.com/",
+    "https://documentation.tradier.com"
    ],
    "tools": {
     "access": "not-public",
@@ -1883,8 +1943,12 @@
    "changelog_url": "https://api-portal.etoro.com/changelog",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.etoro.com"
    },
    "rate_limits": {
@@ -1899,7 +1963,8 @@
    },
    "setup_url": "https://builders.etoro.com",
    "sources": [
-    "https://builders.etoro.com"
+    "https://builders.etoro.com",
+    "https://api-portal.etoro.com"
    ],
    "tools": {
     "access": "not-public",
@@ -2034,9 +2099,21 @@
    "changelog_url": "https://github.com/tastytrade/tastytrade-mcp/releases/tag/v1.1.1",
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "US"
+    ],
+    "documented": true,
+    "note": "Recorded 1 fee line(s) from 1 source(s); markets: US.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "url": "https://tastytrade.com/pricing/"
+     }
+    ],
+    "url": "https://tastytrade.com/pricing/"
    },
    "rate_limits": {
     "documented": false,
@@ -2051,16 +2128,42 @@
    "setup_url": "https://github.com/tastytrade/tastytrade-mcp",
    "sources": [
     "https://github.com/tastytrade/tastytrade-mcp",
-    "https://github.com/tastytrade/tastytrade-mcp"
+    "https://github.com/tastytrade/tastytrade-mcp",
+    "https://developer.tastytrade.com"
    ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "checked": "2026-12-10",
+    "count": 24,
+    "names": [
+     "tastytrade_get_quote",
+     "tastytrade_get_quote_snapshot",
+     "tastytrade_get_market_metrics",
+     "tastytrade_get_historical_dividends",
+     "tastytrade_get_earnings_reports",
+     "tastytrade_get_net_liq_history",
+     "tastytrade_place_order",
+     "tastytrade_edit_order",
+     "tastytrade_replace_order",
+     "tastytrade_place_complex_order",
+     "tastytrade_edit_complex_order",
+     "tastytrade_cancel_order",
+     "tastytrade_cancel_complex_order",
+     "tastytrade_delete_quote_alert",
+     "tastytrade_update_watchlist",
+     "tastytrade_delete_watchlist",
+     "tastytrade_add_watchlist_symbol",
+     "tastytrade_remove_watchlist_symbol",
+     "tastytrade_get_accounts",
+     "tastytrade_get_balances",
+     "tastytrade_get_positions",
+     "tastytrade_get_option_chain_compact",
+     "tastytrade_get_live_orders",
+     "tastytrade_dry_run_order"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/tastytrade/tastytrade-mcp",
-    "status": "unknown"
+    "status": "aggregated"
    }
   },
   "products": [
@@ -2219,9 +2322,21 @@
    "changelog_url": "https://github.com/tigerfintech/openapi-python-sdk/releases/tag/v3.9.5",
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "SG"
+    ],
+    "documented": true,
+    "note": "Recorded 10 fee line(s) from 1 source(s); markets: SG.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "url": "https://www.tigerbrokers.com.sg/commissions"
+     }
+    ],
+    "url": "https://www.tigerbrokers.com.sg/commissions"
    },
    "rate_limits": {
     "documented": false,
@@ -2236,7 +2351,8 @@
    "setup_url": "https://github.com/tigerfintech/openapi-python-sdk",
    "sources": [
     "https://github.com/tigerfintech/openapi-python-sdk",
-    "https://github.com/tigerfintech/openapi-python-sdk"
+    "https://github.com/tigerfintech/openapi-python-sdk",
+    "https://quant.itigerup.com/openapi/en/python/overview/introduction.html"
    ],
    "tools": {
     "access": "local",
@@ -2420,12 +2536,16 @@
     "local-gateway"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://www.moomoo.com"
    },
    "rate_limits": {
     "documented": false,
@@ -2440,7 +2560,8 @@
    "setup_url": "https://github.com/MoomooOpen/moomoo-agent-hub",
    "sources": [
     "https://github.com/MoomooOpen/moomoo-agent-hub",
-    "https://github.com/MoomooOpen/moomoo-agent-hub"
+    "https://github.com/MoomooOpen/moomoo-agent-hub",
+    "https://github.com/MoomooOpen/moomoo-agent-plugin"
    ],
    "tools": {
     "access": "local",
@@ -2579,8 +2700,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.schwab.com"
    },
    "rate_limits": {
@@ -2596,36 +2721,17 @@
    "setup_url": "https://github.com/sudowealth/schwab-mcp",
    "sources": [
     "https://github.com/sudowealth/schwab-mcp",
-    "https://developer.schwab.com"
+    "https://developer.schwab.com",
+    "https://github.com/sudowealth/schwab-mcp"
    ],
    "tools": {
     "access": "local",
-    "checked": "2026-12-10",
-    "count": 19,
-    "names": [
-     "getAccounts",
-     "getAccountNumbers",
-     "getOrder",
-     "getOrders",
-     "getOrdersByAccountNumber",
-     "cancelOrder",
-     "placeOrder",
-     "replaceOrder",
-     "getQuotes",
-     "getQuoteBySymbolId",
-     "getTransactions",
-     "getUserPreference",
-     "searchInstruments",
-     "getPriceHistory",
-     "getMarketHours",
-     "getMarketHoursByMarketId",
-     "getMovers",
-     "getOptionChain",
-     "getOptionExpirationChain"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
     "source": "https://github.com/sudowealth/schwab-mcp",
-    "status": "aggregated"
+    "status": "unknown"
    }
   },
   "products": [
@@ -2753,9 +2859,21 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://www.home.saxo"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 3 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://www.home.saxo/rates-and-conditions"
+     }
+    ],
+    "url": "https://www.home.saxo/rates-and-conditions"
    },
    "rate_limits": {
     "documented": false,
@@ -2770,7 +2888,8 @@
    "setup_url": "https://github.com/jgalea/saxo-mcp",
    "sources": [
     "https://github.com/jgalea/saxo-mcp",
-    "https://developer.saxo"
+    "https://developer.saxo",
+    "https://github.com/jgalea/saxo-mcp"
    ],
    "tools": {
     "access": "none",
@@ -2975,8 +3094,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.trading212.com"
    },
    "rate_limits": {
@@ -3093,8 +3216,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.firstrade.com"
    },
    "rate_limits": {
@@ -3240,9 +3367,13 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://sg.usmartsecurities.com"
+    "note": "An official pricing or fee page is linked from the source docs.",
+    "sources": [],
+    "url": "https://sg.usmartsecurities.com/pricing"
    },
    "rate_limits": {
     "documented": false,
@@ -3256,7 +3387,8 @@
    },
    "setup_url": "https://api-doc.usmart.sg",
    "sources": [
-    "https://api-doc.usmart.sg"
+    "https://api-doc.usmart.sg",
+    "https://sg.usmartsecurities.com/open-api"
    ],
    "tools": {
     "access": "none",
@@ -3359,8 +3491,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://endowus.com"
    },
    "rate_limits": {
@@ -3536,8 +3672,12 @@
    "changelog_url": "https://github.com/ccxt/ccxt/releases/tag/v4.5.97",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.binance.com"
    },
    "rate_limits": {
@@ -3553,7 +3693,8 @@
    "setup_url": "https://github.com/ccxt/ccxt",
    "sources": [
     "https://github.com/ccxt/ccxt",
-    "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic"
+    "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic",
+    "https://github.com/ccxt/ccxt"
    ],
    "tools": {
     "access": "oauth",
@@ -3729,8 +3870,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "An official pricing or fee page is linked from the source docs.",
+    "sources": [],
     "url": "https://www.okx.com/en-sg/trade-convert#from-page=navigation&amp;from-action=web_header"
    },
    "rate_limits": {
@@ -3746,7 +3891,8 @@
    "setup_url": "https://github.com/okx/agent-trade-kit",
    "sources": [
     "https://github.com/okx/agent-trade-kit",
-    "https://www.okx.com/learn/agent-trade-kit"
+    "https://www.okx.com/learn/agent-trade-kit",
+    "https://github.com/okx/agent-trade-kit"
    ],
    "tools": {
     "access": "oauth",
@@ -3871,8 +4017,12 @@
    "changelog_url": "https://developer.gemini.com/changelog/revision-history",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.gemini.com"
    },
    "rate_limits": {
@@ -4009,12 +4159,16 @@
   "p0": {
    "auth": [],
    "can_place_orders": false,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://crypto.com"
    },
    "rate_limits": {
     "documented": false,
@@ -4165,14 +4319,18 @@
    "changelog_url": "https://github.com/coinbase/agentkit/releases/tag/nightly-20250311",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://www.coinbase.com"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/coinbase/agentkit"
    },
    "sandbox": {
     "documented": false,
@@ -4182,7 +4340,8 @@
    "setup_url": "https://github.com/coinbase/agentkit",
    "sources": [
     "https://github.com/coinbase/agentkit",
-    "https://github.com/coinbase/agentkit"
+    "https://github.com/coinbase/agentkit",
+    "https://docs.cdp.coinbase.com"
    ],
    "tools": {
     "access": "oauth",
@@ -4353,12 +4512,16 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://www.bitget.com"
    },
    "rate_limits": {
     "documented": false,
@@ -4373,7 +4536,8 @@
    "setup_url": "https://github.com/Bitget-AI/agent-mcp",
    "sources": [
     "https://github.com/Bitget-AI/agent-mcp",
-    "https://github.com/Bitget-AI/agent-mcp"
+    "https://github.com/Bitget-AI/agent-mcp",
+    "https://github.com/Bitget-AI/agent_hub"
    ],
    "tools": {
     "access": "oauth",
@@ -4510,9 +4674,13 @@
    "changelog_url": "https://github.com/bybit-exchange/trading-mcp/releases/tag/2.2.1",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://www.bybit.com"
    },
    "rate_limits": {
     "documented": false,
@@ -4527,7 +4695,8 @@
    "setup_url": "https://github.com/bybit-exchange/trading-mcp",
    "sources": [
     "https://github.com/bybit-exchange/trading-mcp",
-    "https://github.com/bybit-exchange/trading-mcp"
+    "https://github.com/bybit-exchange/trading-mcp",
+    "https://bybit-exchange.github.io/docs/"
    ],
    "tools": {
     "access": "local",
@@ -4669,9 +4838,21 @@
    "changelog_url": "https://github.com/krakenfx/kraken-cli/releases/tag/v0.5.1",
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 9 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://www.kraken.com/features/fee-schedule"
+     }
+    ],
+    "url": "https://www.kraken.com/features/fee-schedule"
    },
    "rate_limits": {
     "documented": false,
@@ -4686,7 +4867,8 @@
    "setup_url": "https://github.com/krakenfx/kraken-cli",
    "sources": [
     "https://github.com/krakenfx/kraken-cli",
-    "https://github.com/krakenfx/kraken-cli"
+    "https://github.com/krakenfx/kraken-cli",
+    "https://docs.kraken.com"
    ],
    "tools": {
     "access": "local",
@@ -4839,12 +5021,24 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 1 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://www.gate.com/fee"
+     }
+    ],
+    "url": "https://www.gate.com/fee"
    },
    "rate_limits": {
     "documented": false,
@@ -4859,16 +5053,56 @@
    "setup_url": "https://github.com/gate/gate-mcp",
    "sources": [
     "https://github.com/gate/gate-mcp",
-    "https://github.com/gate/gate-mcp"
+    "https://github.com/gate/gate-mcp",
+    "https://github.com/gate/gate-skills"
    ],
    "tools": {
     "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
+    "checked": "2026-12-10",
+    "count": 38,
+    "names": [
+     "spot_trade",
+     "futures_trade",
+     "sub_account",
+     "dex_auth_google_login_start",
+     "dex_auth_google_login_poll",
+     "dex_auth_login_google_wallet",
+     "dex_auth_gate_login_start",
+     "dex_auth_gate_login_poll",
+     "dex_auth_login_gate_wallet",
+     "dex_auth_logout",
+     "dex_wallet_get_addresses",
+     "dex_wallet_get_token_list",
+     "dex_wallet_get_total_asset",
+     "dex_wallet_sign_message",
+     "dex_wallet_sign_transaction",
+     "dex_chain_config",
+     "dex_tx_gas",
+     "dex_tx_transfer_preview",
+     "dex_tx_approve_preview",
+     "dex_tx_get_sol_unsigned",
+     "dex_tx_send_raw_transaction",
+     "dex_tx_quote",
+     "dex_tx_swap",
+     "dex_tx_swap_detail",
+     "dex_tx_list",
+     "dex_tx_detail",
+     "dex_tx_history_list",
+     "dex_market_get_kline",
+     "dex_market_get_tx_stats",
+     "dex_market_get_pair_liquidity",
+     "dex_token_list_swap_tokens",
+     "dex_token_list_cross_chain_bridge_tokens",
+     "dex_token_get_coin_info",
+     "dex_token_ranking",
+     "dex_token_get_coins_range_by_created_at",
+     "dex_token_get_risk_info",
+     "dex_agentic_report",
+     "dex_rpc_call"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
+    "source": "https://github.com/gate/gate-mcp",
+    "status": "aggregated"
    }
   },
   "products": [
@@ -4995,17 +5229,21 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://www.mexc.com"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/mexcdevelop/apidocs"
    },
    "sandbox": {
     "documented": false,
@@ -5015,7 +5253,8 @@
    "setup_url": "https://github.com/mexcdevelop/apidocs",
    "sources": [
     "https://github.com/mexcdevelop/apidocs",
-    "https://github.com/mexcdevelop/apidocs"
+    "https://github.com/mexcdevelop/apidocs",
+    "https://github.com/mncrftfrcnm/mexc-agent-trading-skills"
    ],
    "tools": {
     "access": "local",
@@ -5160,12 +5399,16 @@
     "api-key"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://www.kucoin.com"
    },
    "rate_limits": {
     "documented": false,
@@ -5180,7 +5423,8 @@
    "setup_url": "https://github.com/Kucoin/kucoin-skills-hub",
    "sources": [
     "https://github.com/Kucoin/kucoin-skills-hub",
-    "https://github.com/Kucoin/kucoin-skills-hub"
+    "https://github.com/Kucoin/kucoin-skills-hub",
+    "https://github.com/Kucoin/kucoin-universal-sdk"
    ],
    "tools": {
     "access": "local",
@@ -5309,8 +5553,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://hyperliquid.xyz"
    },
    "rate_limits": {
@@ -5326,16 +5574,42 @@
    "setup_url": "https://github.com/edkdev/hyperliquid-mcp",
    "sources": [
     "https://github.com/edkdev/hyperliquid-mcp",
-    "https://hyperliquid.gitbook.io/hyperliquid-docs"
+    "https://hyperliquid.gitbook.io/hyperliquid-docs",
+    "https://github.com/edkdev/hyperliquid-mcp"
    ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "checked": "2026-12-10",
+    "count": 24,
+    "names": [
+     "hyperliquid_get_account_info",
+     "hyperliquid_get_positions",
+     "hyperliquid_get_balance",
+     "hyperliquid_place_order",
+     "hyperliquid_place_bracket_order",
+     "hyperliquid_cancel_order",
+     "hyperliquid_cancel_all_orders",
+     "hyperliquid_modify_order",
+     "hyperliquid_place_twap_order",
+     "hyperliquid_cancel_twap_order",
+     "hyperliquid_get_open_orders",
+     "hyperliquid_get_order_status",
+     "hyperliquid_get_user_fills",
+     "hyperliquid_get_user_funding",
+     "hyperliquid_get_meta",
+     "hyperliquid_get_all_mids",
+     "hyperliquid_get_order_book",
+     "hyperliquid_get_recent_trades",
+     "hyperliquid_get_historical_funding",
+     "hyperliquid_get_candles",
+     "hyperliquid_vault_details",
+     "hyperliquid_vault_performance",
+     "hyperliquid_get_server_time",
+     "get_meta"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/edkdev/hyperliquid-mcp",
-    "status": "unknown"
+    "status": "aggregated"
    }
   },
   "products": [
@@ -5458,8 +5732,12 @@
    "changelog_url": "https://github.com/ccxt/ccxt/releases/tag/v4.5.97",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "An official pricing or fee page is linked from the source docs.",
+    "sources": [],
     "url": "https://www.bitstamp.net/api/#tag/Fees"
    },
    "rate_limits": {
@@ -5475,7 +5753,8 @@
    "setup_url": "https://github.com/ccxt/ccxt",
    "sources": [
     "https://github.com/ccxt/ccxt",
-    "https://www.bitstamp.net/api/"
+    "https://www.bitstamp.net/api/",
+    "https://github.com/ccxt/ccxt"
    ],
    "tools": {
     "access": "none",
@@ -5614,12 +5893,16 @@
     "wallet-key"
    ],
    "can_place_orders": false,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://metamask.io"
    },
    "rate_limits": {
     "documented": false,
@@ -5632,17 +5915,14 @@
     "status": "reported"
    },
    "setup_url": "https://github.com/MetaMask/agent-skills",
-   "sources": [
-    "https://github.com/MetaMask/agent-skills",
-    "https://github.com/MetaMask/agent-skills"
-   ],
+   "sources": [],
    "tools": {
     "access": "local",
     "checked": null,
     "count": null,
     "names": [],
     "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/MetaMask/agent-skills",
+    "source": null,
     "status": "unknown"
    }
   },
@@ -5766,12 +6046,16 @@
     "oauth"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://phantom.com"
    },
    "rate_limits": {
     "documented": false,
@@ -5786,7 +6070,8 @@
    "setup_url": "https://github.com/phantom/phantom-agent-kit",
    "sources": [
     "https://github.com/phantom/phantom-agent-kit",
-    "https://github.com/phantom/phantom-agent-kit"
+    "https://github.com/phantom/phantom-agent-kit",
+    "https://docs.phantom.com"
    ],
    "tools": {
     "access": "local",
@@ -5947,8 +6232,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.ig.com"
    },
    "rate_limits": {
@@ -5964,7 +6253,8 @@
    "setup_url": "https://github.com/kea0811/ig-trading-mcp",
    "sources": [
     "https://github.com/kea0811/ig-trading-mcp",
-    "https://www.ig.com/au/trading-platforms/ai-assistant"
+    "https://www.ig.com/au/trading-platforms/ai-assistant",
+    "https://labs.ig.com/"
    ],
    "tools": {
     "access": "oauth",
@@ -6115,8 +6405,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.oanda.com"
    },
    "rate_limits": {
@@ -6244,8 +6538,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.forex.com"
    },
    "rate_limits": {
@@ -6394,8 +6692,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://pepperstone.com"
    },
    "rate_limits": {
@@ -6557,14 +6859,18 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.icmarkets.com"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://help.ctrader.com/ctrader-ai-agent-connect/"
    },
    "sandbox": {
     "documented": true,
@@ -6573,7 +6879,8 @@
    },
    "setup_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
    "sources": [
-    "https://help.ctrader.com/ctrader-ai-agent-connect/"
+    "https://help.ctrader.com/ctrader-ai-agent-connect/",
+    "https://help.ctrader.com/open-api/"
    ],
    "tools": {
     "access": "oauth",
@@ -6742,8 +7049,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://ctrader.com"
    },
    "rate_limits": {
@@ -6759,16 +7070,24 @@
    "setup_url": "https://github.com/spotware/ctrader-agent-plugin",
    "sources": [
     "https://github.com/spotware/ctrader-agent-plugin",
-    "https://help.ctrader.com/ctrader-ai-agent-connect/"
+    "https://help.ctrader.com/ctrader-ai-agent-connect/",
+    "https://ctrader.com/mcp-ai-agent-connect"
    ],
    "tools": {
     "access": "not-public",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No public tool list found.",
+    "checked": "2026-12-10",
+    "count": 6,
+    "names": [
+     "get_balance",
+     "get_positions",
+     "create_order",
+     "get_deals",
+     "get_trendbars",
+     "cancel_order"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/spotware/ctrader-agent-plugin",
-    "status": "unknown"
+    "status": "aggregated"
    }
   },
   "products": [
@@ -6868,8 +7187,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.cmcmarkets.com"
    },
    "rate_limits": {
@@ -6992,8 +7315,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.plus500.com"
    },
    "rate_limits": {
@@ -7118,8 +7445,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.xtb.com"
    },
    "rate_limits": {
@@ -7278,12 +7609,16 @@
     "session-token"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": "https://open-api.capital.com#section/Changelog",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://capital.com"
    },
    "rate_limits": {
     "documented": false,
@@ -7298,24 +7633,17 @@
    "setup_url": "https://github.com/capital-com-sv/capital-mcp",
    "sources": [
     "https://github.com/capital-com-sv/capital-mcp",
-    "https://github.com/capital-com-sv/capital-mcp"
+    "https://github.com/capital-com-sv/capital-mcp",
+    "https://open-api.capital.com"
    ],
    "tools": {
     "access": "local",
-    "checked": "2026-12-10",
-    "count": 7,
-    "names": [
-     "market_scan",
-     "trade_proposal",
-     "execute_trade",
-     "position_review",
-     "live_price_monitor",
-     "real_time_alerts",
-     "live_portfolio_monitor"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs.",
     "source": "https://github.com/capital-com-sv/capital-mcp",
-    "status": "aggregated"
+    "status": "unknown"
    }
   },
   "products": [
@@ -7430,12 +7758,16 @@
     "credentials"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
+    "url": "https://www.fxcm.com"
    },
    "rate_limits": {
     "documented": false,
@@ -7608,9 +7940,21 @@
    "changelog_url": "https://github.com/NT-NinjaTrader/mcp-skills/releases/tag/v0.2.0",
    "checked": "2026-12-10",
    "fees": {
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "url": "https://ninjatrader.com"
+    "changes": 0,
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 8 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://ninjatrader.com/pricing/"
+     }
+    ],
+    "url": "https://ninjatrader.com/pricing/"
    },
    "rate_limits": {
     "documented": false,
@@ -7625,7 +7969,8 @@
    "setup_url": "https://github.com/NT-NinjaTrader/mcp-skills",
    "sources": [
     "https://github.com/NT-NinjaTrader/mcp-skills",
-    "https://docs.ninjatrader.com/mcp/connect"
+    "https://docs.ninjatrader.com/mcp/connect",
+    "https://github.com/NT-NinjaTrader/mcp-skills"
    ],
    "tools": {
     "access": "oauth",
@@ -7785,8 +8130,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.tradestation.com"
    },
    "rate_limits": {
@@ -7801,7 +8150,8 @@
    },
    "setup_url": "https://tradestation.com/platforms-and-tools/mcp/",
    "sources": [
-    "https://tradestation.com/platforms-and-tools/mcp/"
+    "https://tradestation.com/platforms-and-tools/mcp/",
+    "https://www.tradestation.com/insights/2026/02/17/mcp-ai-brokerage-accounts/"
    ],
    "tools": {
     "access": "oauth",
@@ -7930,8 +8280,12 @@
    "changelog_url": "https://github.com/0xjmp/mcp-tradovate/releases/tag/v0.0.10",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.tradovate.com"
    },
    "rate_limits": {
@@ -7952,26 +8306,19 @@
    "tools": {
     "access": "local",
     "checked": "2026-12-10",
-    "count": 18,
+    "count": 11,
     "names": [
      "get_accounts",
      "get_positions",
      "get_risk_limits",
      "set_risk_limits",
-     "day_max_loss",
-     "max_drawdown",
-     "max_position_qty",
-     "trailing_stop",
      "place_order",
-     "order_type",
-     "time_in_force",
      "cancel_order",
      "get_fills",
      "get_contracts",
      "get_market_data",
      "get_historical_data",
-     "start_time",
-     "end_time"
+     "start_time"
     ],
     "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/0xjmp/mcp-tradovate",
@@ -8080,8 +8427,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.ampfutures.com"
    },
    "rate_limits": {
@@ -8229,14 +8580,18 @@
    "changelog_url": "https://docs.kalshi.com/changelog",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://kalshi.com"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": "https://api.elections.kalshi.com/mcp"
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://docs.kalshi.com/getting_started/mcp"
    },
    "sandbox": {
     "documented": false,
@@ -8245,7 +8600,8 @@
    },
    "setup_url": "https://docs.kalshi.com/getting_started/mcp",
    "sources": [
-    "https://docs.kalshi.com/getting_started/mcp"
+    "https://docs.kalshi.com/getting_started/mcp",
+    "https://docs.kalshi.com"
    ],
    "tools": {
     "access": "open",
@@ -8406,17 +8762,21 @@
     "wallet-key"
    ],
    "can_place_orders": true,
-   "changelog_url": "https://github.blog/changelog/",
+   "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "An official pricing or fee page is linked from the source docs.",
-    "url": "https://github.com/pricing"
+    "sources": [],
+    "url": "https://docs.polymarket.com/trading/fees"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://github.com/Polymarket/agents"
    },
    "sandbox": {
     "documented": false,
@@ -8426,7 +8786,8 @@
    "setup_url": "https://github.com/Polymarket/agents",
    "sources": [
     "https://github.com/Polymarket/agents",
-    "https://github.com/Polymarket/agents"
+    "https://github.com/Polymarket/agents",
+    "https://docs.polymarket.com/"
    ],
    "tools": {
     "access": "local",
@@ -8544,8 +8905,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://us.etrade.com"
    },
    "rate_limits": {
@@ -8565,16 +8930,12 @@
    "tools": {
     "access": "local",
     "checked": "2026-12-10",
-    "count": 22,
+    "count": 15,
     "names": [
      "get_account_balance",
      "list_transactions",
      "get_transaction_details",
-     "view_portfolio",
-     "calculate_risk_parameters",
-     "validate_order_risk",
      "get_daily_risk_status",
-     "record_actual_loss",
      "create_watch_list",
      "get_watch_lists",
      "update_watch_list",
@@ -8585,10 +8946,7 @@
      "lookup_product",
      "list_alerts",
      "delete_alerts",
-     "get_alert_details",
-     "order_value",
-     "risk_amount",
-     "risk_percentage"
+     "get_alert_details"
     ],
     "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/davdunc/mcp_etrade",
@@ -8692,8 +9050,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.ally.com/invest/"
    },
    "rate_limits": {
@@ -8813,8 +9175,12 @@
    "changelog_url": "https://github.com/jaketuring999/fidelity-mcp/releases/tag/v0.0.1",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.fidelity.com"
    },
    "rate_limits": {
@@ -8944,8 +9310,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.sofi.com/invest/"
    },
    "rate_limits": {
@@ -9067,8 +9437,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://hellostake.com"
    },
    "rate_limits": {
@@ -9187,8 +9561,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.rakuten-sec.co.jp"
    },
    "rate_limits": {
@@ -9311,8 +9689,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.sbisec.co.jp"
    },
    "rate_limits": {
@@ -9435,8 +9817,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.monex.co.jp"
    },
    "rate_limits": {
@@ -9560,8 +9946,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.dbsvickers.com"
    },
    "rate_limits": {
@@ -9681,8 +10071,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.syfe.com"
    },
    "rate_limits": {
@@ -9802,8 +10196,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.phillipnova.com.sg"
    },
    "rate_limits": {
@@ -9938,8 +10336,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.degiro.com"
    },
    "rate_limits": {
@@ -10084,8 +10486,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://traderepublic.com"
    },
    "rate_limits": {
@@ -10221,8 +10627,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.scalable.capital"
    },
    "rate_limits": {
@@ -10355,8 +10765,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.revolut.com"
    },
    "rate_limits": {
@@ -10477,8 +10891,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.hl.co.uk"
    },
    "rate_limits": {
@@ -10608,8 +11026,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.swissquote.com"
    },
    "rate_limits": {
@@ -10745,8 +11167,12 @@
    "changelog_url": "https://github.com/hpasic/nordnet-mcp/releases/tag/latest",
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.nordnet.se"
    },
    "rate_limits": {
@@ -10766,7 +11192,7 @@
    "tools": {
     "access": "local",
     "checked": "2026-12-10",
-    "count": 16,
+    "count": 14,
     "names": [
      "list_accounts",
      "get_account_info",
@@ -10781,9 +11207,7 @@
      "check_suitability",
      "get_countries",
      "get_instrument_types",
-     "get_search_attributes",
-     "nordnet_auth",
-     "nordnet_login_poll"
+     "get_search_attributes"
     ],
     "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/hpasic/nordnet-mcp",
@@ -10888,8 +11312,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://admiralmarkets.com"
    },
    "rate_limits": {
@@ -11010,8 +11438,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.avatrade.com"
    },
    "rate_limits": {
@@ -11140,8 +11572,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.exness.com"
    },
    "rate_limits": {
@@ -11261,8 +11697,12 @@
    "changelog_url": null,
    "checked": "2026-12-10",
    "fees": {
+    "changes": 0,
+    "checked": null,
+    "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "sources": [],
     "url": "https://www.fpmarkets.com"
    },
    "rate_limits": {
