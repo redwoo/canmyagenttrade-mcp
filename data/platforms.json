@@ -193,6 +193,36 @@
   "levelWhy": "Listed in the Claude connector directory with account, market-data and order-instruction tools; OAuth sign-in.",
   "mcp": "remote",
   "name": "Interactive Brokers",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.interactivebrokers.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -316,6 +346,36 @@
   "levelWhy": "Listed in the Claude connector directory with portfolio, market-data and order-instruction tools.",
   "mcp": "remote",
   "name": "Questrade",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.questrade.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -475,6 +535,37 @@
   "mcp": "local+remote",
   "mcpUrl": "https://api.webull.com/mcp",
   "name": "Webull",
+  "p0": {
+   "auth": [
+    "oauth",
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.webull.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/",
+   "tools": {
+    "access": "oauth",
+    "checked": "2026-12-10",
+    "count": null,
+    "names": [],
+    "note": "HTTP 401: authentication required before tools/list."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -628,6 +719,36 @@
   "mcp": "remote",
   "mcpUrl": "https://agent.robinhood.com/mcp/trading",
   "name": "Robinhood",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://robinhood.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/",
+   "tools": {
+    "access": "oauth",
+    "checked": "2026-12-10",
+    "count": null,
+    "names": [],
+    "note": "HTTP 401: authentication required before tools/list."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -775,6 +896,36 @@
   "levelWhy": "Listed in the Claude connector directory with portfolio, market data and trade preflight; execution not confirmed.",
   "mcp": "remote",
   "name": "Public",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://public.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://public.com/api/docs/templates/hosted-mcp",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -884,6 +1035,36 @@
   "mcp": "local",
   "mcpUrl": "https://github.com/alpacahq/alpaca-mcp-server",
   "name": "Alpaca",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": "https://github.com/alpacahq/alpaca-mcp-server/releases",
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://alpaca.markets"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/alpacahq/alpaca-mcp-server",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -1005,6 +1186,36 @@
   "mcp": "local+remote",
   "mcpUrl": "https://mcp.kite.trade/mcp",
   "name": "Zerodha",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://zerodha.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://kite.trade/docs/connect/v3/agent-setup/",
+   "tools": {
+    "access": "oauth",
+    "checked": "2026-12-10",
+    "count": null,
+    "names": [],
+    "note": "HTTP 401: bearer token required before tools/list."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -1124,6 +1335,37 @@
   "levelWhy": "Reported hosted MCP with OAuth 2.1 and an open-source server.",
   "mcp": "local+remote",
   "name": "Longbridge",
+  "p0": {
+   "auth": [
+    "oauth",
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://longbridge.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://open.longbridge.com",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -1310,6 +1552,36 @@
   "levelWhy": "Reported hosted MCP with trading and a sandbox.",
   "mcp": "remote",
   "name": "Tradier",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://tradier.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://docs.tradier.com/",
+   "tools": {
+    "access": "not-public",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No public tool list found."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -1432,6 +1704,36 @@
   "levelWhy": "Reported public API with an MCP endpoint and demo/live separation.",
   "mcp": "remote",
   "name": "eToro",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.etoro.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://builders.etoro.com",
+   "tools": {
+    "access": "not-public",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No public tool list found."
+   }
+  },
   "products": [
    "stocks",
    "etfs",
@@ -1547,6 +1849,36 @@
   "levelWhy": "Reported official self-hosted MCP with dry-run checks.",
   "mcp": "local",
   "name": "tastytrade",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://tastytrade.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/tastytrade/tastytrade-mcp",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -1695,6 +2027,36 @@
   "levelWhy": "Reported official tigermcp package and agent skill over OpenAPI keys.",
   "mcp": "local",
   "name": "Tiger Brokers",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.itiger.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/tigerfintech/openapi-python-sdk",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -1862,6 +2224,36 @@
   "levelWhy": "OpenAPI through the local OpenD gateway; MCP only from the community.",
   "mcp": "community",
   "name": "moomoo / Futu",
+  "p0": {
+   "auth": [
+    "local-gateway"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.moomoo.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/MoomooOpen/moomoo-agent-hub",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -1981,6 +2373,36 @@
   "levelWhy": "Retail clients: Trader API plus community MCPs. The Claude directory listing is for advisors only.",
   "mcp": "community",
   "name": "Charles Schwab",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.schwab.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://developer.schwab.com",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -2098,6 +2520,36 @@
   "levelWhy": "OpenAPI with OAuth; no MCP found.",
   "mcp": "none",
   "name": "Saxo",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.home.saxo"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://developer.saxo",
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -2283,6 +2735,36 @@
   "levelWhy": "Beta REST API; community MCP only.",
   "mcp": "community",
   "name": "Trading 212",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.trading212.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://t212public-api-docs.redoc.ly/",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "etfs",
@@ -2367,6 +2849,34 @@
   "levelWhy": "No official trading API found.",
   "mcp": "none",
   "name": "Firstrade",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.firstrade.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -2480,6 +2990,36 @@
   "levelWhy": "Open API for quotes and trading (application required); no MCP found.",
   "mcp": "none",
   "name": "uSMART SG",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://sg.usmartsecurities.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://api-doc.usmart.sg",
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -2565,6 +3105,34 @@
   "levelWhy": "Managed portfolios for cash, CPF and SRS; no public trading API found.",
   "mcp": "none",
   "name": "Endowus",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://endowus.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "etfs"
   ],
@@ -2708,6 +3276,36 @@
   "mcp": "remote",
   "mcpUrl": "https://agent.binance.com/mcp/agentic",
   "name": "Binance",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.binance.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic",
+   "tools": {
+    "access": "oauth",
+    "checked": "2026-12-10",
+    "count": null,
+    "names": [],
+    "note": "HTTP 401: authentication required before tools/list."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives"
@@ -2863,6 +3461,37 @@
   "mcp": "local+remote",
   "mcpUrl": "https://www.okx.com/learn/agent-trade-kit",
   "name": "OKX",
+  "p0": {
+   "auth": [
+    "api-key",
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.okx.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://www.okx.com/learn/agent-trade-kit",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -2968,6 +3597,36 @@
   "levelWhy": "Claude directory connector to trading accounts, described as read-only.",
   "mcp": "remote",
   "name": "Gemini (exchange)",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.gemini.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://developer.gemini.com",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -3075,6 +3734,34 @@
   "levelWhy": "Claude directory connector for public market data only; no account access.",
   "mcp": "remote",
   "name": "Crypto.com",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://crypto.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://github.com/crypto-com/crypto-agent-trading",
+   "tools": {
+    "access": "not-public",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No public tool list found."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -3190,6 +3877,37 @@
   "levelWhy": "Reported hosted MCP plus AgentKit; Coinbase originated the x402 payment protocol.",
   "mcp": "local+remote",
   "name": "Coinbase",
+  "p0": {
+   "auth": [
+    "oauth",
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.coinbase.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/coinbase/agentkit",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -3343,6 +4061,37 @@
   "levelWhy": "Reported hosted and local MCP (Agent Hub) with read-only mode.",
   "mcp": "local+remote",
   "name": "Bitget",
+  "p0": {
+   "auth": [
+    "oauth",
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.bitget.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/Bitget-AI/agent-mcp",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -3459,6 +4208,37 @@
   "levelWhy": "Reported official local MCP with AI sub-account keys.",
   "mcp": "local",
   "name": "Bybit",
+  "p0": {
+   "auth": [
+    "oauth",
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.bybit.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/bybit-exchange/trading-mcp",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -3581,6 +4361,36 @@
   "levelWhy": "Reported official CLI with a local MCP mode and paper trading.",
   "mcp": "local",
   "name": "Kraken",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.kraken.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/krakenfx/kraken-cli",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -3716,6 +4526,37 @@
   "levelWhy": "Reported hosted MCP.",
   "mcp": "remote",
   "name": "Gate",
+  "p0": {
+   "auth": [
+    "oauth",
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.gate.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/gate/gate-mcp",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives"
@@ -3835,6 +4676,36 @@
   "levelWhy": "Reported official CLI usable as a local MCP, with read-only mode.",
   "mcp": "local",
   "name": "MEXC",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.mexc.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/mexcdevelop/apidocs",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives"
@@ -3963,6 +4834,36 @@
   "levelWhy": "Public API; MCP only through community wrappers such as CCXT.",
   "mcp": "community",
   "name": "KuCoin",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.kucoin.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/Kucoin/kucoin-skills-hub",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "crypto-spot",
    "crypto-derivatives"
@@ -4072,6 +4973,36 @@
   "levelWhy": "Public API with agent (API) wallets that cannot withdraw; MCP from the community.",
   "mcp": "community",
   "name": "Hyperliquid",
+  "p0": {
+   "auth": [
+    "wallet-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://hyperliquid.xyz"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://hyperliquid.gitbook.io/hyperliquid-docs",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "crypto-derivatives",
    "crypto-spot",
@@ -4184,6 +5115,36 @@
   "levelWhy": "Public API; no MCP found.",
   "mcp": "none",
   "name": "Bitstamp",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.bitstamp.net"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://www.bitstamp.net/api/",
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "crypto-spot"
   ],
@@ -4306,6 +5267,36 @@
   "levelWhy": "Reported Delegation Toolkit with scoped, limited permissions for agents and x402 support.",
   "mcp": "local",
   "name": "MetaMask",
+  "p0": {
+   "auth": [
+    "wallet-key"
+   ],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://metamask.io"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/MetaMask/agent-skills",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "onchain"
   ],
@@ -4421,6 +5412,36 @@
   "levelWhy": "Reported official local MCP server with scoped session keys.",
   "mcp": "local",
   "name": "Phantom",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://phantom.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/phantom/phantom-agent-kit",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "onchain"
   ],
@@ -4562,6 +5583,36 @@
   "levelWhy": "Official MCP with OAuth, read-only: positions, prices, orders and account data. Available in ChatGPT for IG Australia; Claude support announced as coming soon.",
   "mcp": "remote",
   "name": "IG",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.ig.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://www.ig.com/au/trading-platforms/ai-assistant",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "forex",
    "cfd",
@@ -4671,6 +5722,36 @@
   "levelWhy": "v20 REST and streaming API for live and practice accounts; MCP only from the community.",
   "mcp": "community",
   "name": "OANDA",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.oanda.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://developer.oanda.com/",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "forex",
    "cfd",
@@ -4763,6 +5844,37 @@
   "levelWhy": "Offers official REST and institutional FIX trading APIs upon account and AppKey approval, with no official or dedicated FOREX.com MCP server.",
   "mcp": "none",
   "name": "FOREX.com",
+  "p0": {
+   "auth": [
+    "api-key",
+    "credentials"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.forex.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "forex",
    "cfd",
@@ -4878,6 +5990,37 @@
   "levelWhy": "No Pepperstone MCP. On a cTrader account you can use cTrader AI Agent Connect, the official MCP servers from Spotware.",
   "mcp": "local+remote",
   "name": "Pepperstone",
+  "p0": {
+   "auth": [
+    "api-key",
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://pepperstone.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "forex",
    "cfd",
@@ -5004,6 +6147,37 @@
   "levelWhy": "No IC Markets MCP. On a cTrader account you can use cTrader AI Agent Connect, the official MCP servers from Spotware.",
   "mcp": "local+remote",
   "name": "IC Markets",
+  "p0": {
+   "auth": [
+    "api-key",
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.icmarkets.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "forex",
    "cfd",
@@ -5153,6 +6327,36 @@
   "levelWhy": "cTrader AI Agent Connect: official local and remote MCP servers from Spotware. Works with any broker that gives you a cTrader account.",
   "mcp": "local+remote",
   "name": "cTrader (Spotware)",
+  "p0": {
+   "auth": [
+    "platform-login"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://ctrader.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
+   "tools": {
+    "access": "not-public",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No public tool list found."
+   }
+  },
   "products": [
    "forex",
    "cfd"
@@ -5244,6 +6448,34 @@
   "levelWhy": "No public retail trading API or official MCP server; FIX API is limited to institutional CMC Connect clients.",
   "mcp": "none",
   "name": "CMC Markets",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.cmcmarkets.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "etfs",
@@ -5336,6 +6568,34 @@
   "levelWhy": "Retail CFD WebTrader offers no public trading API or MCP server; APIs exist only for institutional/US futures infrastructure.",
   "mcp": "none",
   "name": "Plus500",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.plus500.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -5430,6 +6690,34 @@
   "levelWhy": "XTB officially discontinued its retail xAPI on March 14, 2025, leaving no public retail API or working official MCP server.",
   "mcp": "none",
   "name": "XTB",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.xtb.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "etfs",
@@ -5558,6 +6846,37 @@
   "mcp": "local",
   "mcpUrl": "https://github.com/capital-com-sv/capital-mcp",
   "name": "Capital.com",
+  "p0": {
+   "auth": [
+    "api-key",
+    "session-token"
+   ],
+   "can_place_orders": true,
+   "changelog_url": "https://github.com/capital-com-sv/capital-mcp/releases",
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://capital.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/capital-com-sv/capital-mcp",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "forex",
    "cfd",
@@ -5664,6 +6983,37 @@
   "levelWhy": "Provides official trading APIs (ForexConnect SDK, FIX API, Java API, and REST API) but no official MCP server.",
   "mcp": "none",
   "name": "FXCM",
+  "p0": {
+   "auth": [
+    "api-key",
+    "credentials"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.fxcm.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/fxcm/ForexConnectAPI",
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "forex",
    "cfd",
@@ -5802,6 +7152,36 @@
   "mcp": "remote",
   "mcpUrl": "https://mcp-live.tradovateapi.com/mcp",
   "name": "NinjaTrader",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://ninjatrader.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "verified"
+   },
+   "setup_url": "https://docs.ninjatrader.com/mcp/connect",
+   "tools": {
+    "access": "oauth",
+    "checked": "2026-12-10",
+    "count": null,
+    "names": [],
+    "note": "HTTP 401: invalid or missing bearer token."
+   }
+  },
   "products": [
    "futures"
   ],
@@ -5942,6 +7322,36 @@
   "levelWhy": "Official TradeStation MCP connector for Claude and ChatGPT. Whether agents can place orders through it is not confirmed here.",
   "mcp": "remote",
   "name": "TradeStation",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.tradestation.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://tradestation.com/platforms-and-tools/mcp/",
+   "tools": {
+    "access": "oauth",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -6050,6 +7460,37 @@
   "levelWhy": "Public API with community MCPs. Tradovate is part of NinjaTrader; whether the NinjaTrader MCP covers Tradovate accounts is not confirmed.",
   "mcp": "community",
   "name": "Tradovate",
+  "p0": {
+   "auth": [
+    "oauth",
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.tradovate.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": "https://api.tradovate.com/",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "futures"
   ],
@@ -6144,6 +7585,36 @@
   "levelWhy": "No official MCP server or proprietary REST API; programmatic futures trading is supported through third-party Rithmic (R|API+/FIX) and CQG (Web API/FIX) routing APIs.",
   "mcp": "none",
   "name": "AMP Futures",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.ampfutures.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": true,
+    "note": "A paper, demo, sandbox or testnet mode is documented.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "futures"
   ],
@@ -6259,6 +7730,60 @@
   "mcp": "remote",
   "mcpUrl": "https://api.elections.kalshi.com/mcp",
   "name": "Kalshi",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://kalshi.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "verified"
+   },
+   "setup_url": "https://docs.kalshi.com/getting_started/mcp",
+   "tools": {
+    "access": "open",
+    "checked": "2026-12-10",
+    "count": 23,
+    "names": [
+     "create_price_alert",
+     "delete_price_alert",
+     "get_balance",
+     "get_event_odds",
+     "get_fills",
+     "get_market",
+     "get_market_links",
+     "get_market_orderbook",
+     "get_orders",
+     "get_perps_balance",
+     "get_perps_fills",
+     "get_perps_market",
+     "get_perps_market_links",
+     "get_perps_market_orderbook",
+     "get_perps_orders",
+     "get_perps_positions",
+     "get_perps_risk",
+     "get_positions",
+     "get_price_alerts",
+     "get_settlements",
+     "search_markets",
+     "search_perps_markets",
+     "submit_feedback"
+    ],
+    "note": "Tool names returned by tools/list without authentication."
+   }
+  },
   "products": [
    "prediction",
    "crypto-derivatives"
@@ -6379,6 +7904,36 @@
   "levelWhy": "No official MCP. Official open-source agent framework (Polymarket/agents) and CLOB client; MCP servers come from the community.",
   "mcp": "community",
   "name": "Polymarket",
+  "p0": {
+   "auth": [
+    "wallet-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://polymarket.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": "https://github.com/Polymarket/agents",
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "prediction",
    "onchain"
@@ -6477,6 +8032,36 @@
   "levelWhy": "Official REST API with OAuth can read accounts and place orders; no official MCP, but community MCP servers wrap the API.",
   "mcp": "community",
   "name": "E*Trade (Morgan Stanley)",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://us.etrade.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -6568,6 +8153,34 @@
   "levelWhy": "US residents only. The legacy TradeKing API is retired and no MCP server exists.",
   "mcp": "none",
   "name": "Ally Invest",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.ally.com/invest/"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -6657,6 +8270,34 @@
   "levelWhy": "No public retail trading API. Community MCPs only automate the website, which Fidelity does not support for agents.",
   "mcp": "none",
   "name": "Fidelity",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.fidelity.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -6746,6 +8387,34 @@
   "levelWhy": "No public trading API or MCP. SoFi's Composer automates strategies inside SoFi, but an outside agent cannot drive it.",
   "mcp": "none",
   "name": "SoFi Invest",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.sofi.com/invest/"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -6837,6 +8506,34 @@
   "levelWhy": "No public trading API or MCP. Serves Australia and New Zealand; the UK business closed in 2024.",
   "mcp": "none",
   "name": "Stake",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://hellostake.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "etfs"
@@ -6925,6 +8622,34 @@
   "levelWhy": "No public retail trading API. MarketSpeed II offers an Excel/RSS data feed, not an agent-ready API.",
   "mcp": "none",
   "name": "Rakuten Securities",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.rakuten-sec.co.jp"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -7017,6 +8742,34 @@
   "levelWhy": "Retail clients get no self-serve trading API. A futures and options API exists only for certified vendor partners.",
   "mcp": "none",
   "name": "SBI Securities",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.sbisec.co.jp"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -7109,6 +8862,34 @@
   "levelWhy": "Partner-only API for fund orders. No self-serve retail trading API and no MCP.",
   "mcp": "none",
   "name": "Monex",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.monex.co.jp"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -7202,6 +8983,34 @@
   "levelWhy": "Stock broking in Singapore and Hong Kong with no public API or MCP.",
   "mcp": "none",
   "name": "DBS Vickers",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.dbsvickers.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "etfs"
@@ -7291,6 +9100,34 @@
   "levelWhy": "Retail brokerage and managed portfolios in Singapore, Hong Kong and Australia; no public API or MCP.",
   "mcp": "none",
   "name": "Syfe",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.syfe.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "etfs",
@@ -7380,6 +9217,34 @@
   "levelWhy": "Retail clients have no public API. FIX connectivity is institutional or white-label only, and no MCP exists.",
   "mcp": "none",
   "name": "Phillip Nova",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.phillipnova.com.sg"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -7482,6 +9347,36 @@
   "levelWhy": "No official API. A community read-only MCP server exists and relies on DEGIRO's private session.",
   "mcp": "community",
   "name": "DEGIRO",
+  "p0": {
+   "auth": [
+    "credentials"
+   ],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.degiro.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -7583,6 +9478,36 @@
   "levelWhy": "No public API or official MCP. A community MCP server can read the account and place orders through a private interface.",
   "mcp": "community",
   "name": "Trade Republic",
+  "p0": {
+   "auth": [
+    "credentials"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://traderepublic.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "etfs",
@@ -7684,6 +9609,36 @@
   "mcp": "remote",
   "mcpUrl": "https://mcp.scalable.capital/mcp",
   "name": "Scalable Capital",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.scalable.capital"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "oauth",
+    "checked": "2026-12-10",
+    "count": null,
+    "names": [],
+    "note": "HTTP 401: bearer access token required."
+   }
+  },
   "products": [
    "stocks",
    "etfs",
@@ -7784,6 +9739,36 @@
   "mcp": "remote",
   "mcpUrl": "https://mcp.revolut.com/revolut-x",
   "name": "Revolut",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.revolut.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "oauth",
+    "checked": "2026-12-10",
+    "count": null,
+    "names": [],
+    "note": "HTTP 401: authentication required before tools/list."
+   }
+  },
   "products": [
    "stocks",
    "etfs",
@@ -7874,6 +9859,34 @@
   "levelWhy": "UK retail platform with no public API and no MCP server.",
   "mcp": "none",
   "name": "Hargreaves Lansdown",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.hl.co.uk"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "etfs"
@@ -7971,6 +9984,36 @@
   "levelWhy": "Official banking and trading APIs, but no MCP server. An agent needs code written against the API.",
   "mcp": "none",
   "name": "Swissquote",
+  "p0": {
+   "auth": [
+    "oauth"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.swissquote.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -8074,6 +10117,36 @@
   "levelWhy": "Official external API with key and signed login supports trading; a community MCP server is read-only.",
   "mcp": "community",
   "name": "Nordnet",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.nordnet.se"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "local",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "Local or community server; the tool list lives in the repository or its docs."
+   }
+  },
   "products": [
    "stocks",
    "options",
@@ -8166,6 +10239,34 @@
   "levelWhy": "CFD and FX broker on MT4/MT5 with no public API and no MCP server.",
   "mcp": "none",
   "name": "Admirals",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://admiralmarkets.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "forex",
    "cfd"
@@ -8256,6 +10357,34 @@
   "levelWhy": "Forex and CFD broker with no public API and no MCP server.",
   "mcp": "none",
   "name": "AvaTrade",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.avatrade.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "forex",
    "cfd"
@@ -8352,6 +10481,36 @@
   "levelWhy": "Official API can read accounts and trade FX and CFDs via code; no MCP server.",
   "mcp": "none",
   "name": "Exness",
+  "p0": {
+   "auth": [
+    "api-key"
+   ],
+   "can_place_orders": true,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.exness.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "forex",
    "cfd",
@@ -8441,6 +10600,34 @@
   "levelWhy": "CFD and FX broker on MT4/MT5 and cTrader with no public API and no MCP server.",
   "mcp": "none",
   "name": "FP Markets",
+  "p0": {
+   "auth": [],
+   "can_place_orders": false,
+   "changelog_url": null,
+   "checked": "2026-12-10",
+   "fees": {
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "url": "https://www.fpmarkets.com"
+   },
+   "rate_limits": {
+    "documented": false,
+    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure."
+   },
+   "sandbox": {
+    "documented": false,
+    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
+    "status": "reported"
+   },
+   "setup_url": null,
+   "tools": {
+    "access": "none",
+    "checked": null,
+    "count": null,
+    "names": [],
+    "note": "No MCP server is documented for this platform."
+   }
+  },
   "products": [
    "forex",
    "cfd"
