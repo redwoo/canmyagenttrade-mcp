@@ -663,12 +663,12 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Regulatory Fee | $0 * Total Trade Volume | Sells Only | Financial Industry Regulatory Authority (FINRA)"
+        "text": "SEC Fee | $0.0000206 * Total Notional Value | Sells Only | Securities and Exchange Commission (SEC)"
        },
        {
         "category": "commission",
         "label": "Commission",
-        "text": "SEC Fee | $0.0000206 * Total Notional Value | Sells Only | Securities and Exchange Commission (SEC)"
+        "text": "Low-Priced Securities (for transactions in excess of 100,000 shares priced under $1.00/ share) | $0.0002 per share (maximum 5% charge of principal value)"
        },
        {
         "category": "other",
@@ -1512,7 +1512,7 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "STT/CTT | 0.1% on buy & sell | 0.025% on the sell side | 0.05% on the sell side | 0.15% of the intrinsic value on options that are bought and exercised 0.15% on sell side (on premium)"
+        "text": "GST | 18% on (brokerage + SEBI charges + transaction charges) | 18% on (brokerage + SEBI charges + transaction charges) | 18% on (brokerage + SEBI charges + transaction charges) | 18% on (brokerage + SEBI charges + transaction charges)"
        }
       ],
       "sources": [
@@ -2137,16 +2137,6 @@
       "country": "GLOBAL",
       "items": [
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$0-$10K | 1.00% | 0.95% | 0.90% | 0.85%"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$10K-$100K | 1.00% | 0.90% | 0.85% | 0.80%"
-       },
-       {
         "category": "funding",
         "label": "Deposit / withdrawal",
         "text": "to external accounts, etoro charges a fixed $5 fee to cover some of the expenses involved in international money transfers."
@@ -2157,9 +2147,19 @@
         "text": "Minimum withdrawal amount: $30 from a USD account, and no minimum from local currency accounts."
        },
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": "A commission fee of $1 or $2 may apply when opening and closing a stock position, depending on your country of residence and the stock exchange on which the asset is traded."
+       },
+       {
         "category": "fx",
         "label": "FX conversion",
         "text": "Market spreads may be wider when trading in 24/5 mode outside regular market hours."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "$0-$10K | 1.00% | 0.95% | 0.90% | 0.85%"
        }
       ],
       "sources": [
@@ -3208,16 +3208,6 @@
       "country": "GLOBAL",
       "items": [
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Belgium | 0%"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Denmark and Greenland | 0%"
-       },
-       {
         "category": "platform",
         "label": "Platform / custody",
         "text": "CEE countries | Stocks, ETFs/ETCs, and bonds | Residents of the Czech Republic and other CEE countries: 0% when securities lending is enabled. If securities lending is not enabled, custody fee by account tier: Classic 0.15%, Platinum 0.12%, VIP 0.09%"
@@ -3231,6 +3221,16 @@
         "category": "funding",
         "label": "Deposit / withdrawal",
         "text": "HKD | ACT/365 | HKD Overnight Deposit rate"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Belgium | 0%"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Denmark and Greenland | 0%"
        }
       ],
       "sources": [
@@ -5237,17 +5237,17 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Fees as low as 0%"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": ": Kraken charges a 1% trading fee on instant and recurring trades and a 1.5% fee on custom orders. Small instant trades carry a fee of up to $2 instead of the 1% fee. All trading fees are waived for Kraken+ members on trading volume up to $10,000 per month (details below)."
+        "text": "Flexible staking and Auto Earn on assets with an on-chain unbonding period and staked assets in our Rewards program is subject to a 30% commission."
        },
        {
         "category": "other",
         "label": "Other",
         "text": "1 Other fees may apply"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Fees as low as 0%"
        }
       ],
       "sources": [
@@ -7306,24 +7306,24 @@
       "country": "GLOBAL",
       "items": [
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "80% of retail investor accounts lose money when trading CFDs with this provider."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "From 50 milliseconds, with a 99.00% fill rate and no dealer intervention.³"
-       },
-       {
         "category": "fx",
         "label": "FX conversion",
         "text": "TradingView is available on our Razor CFD account, which offers raw spreads plus fixed commission-based pricing on forex and XAU/USD CFDs. FX spreads start from 0.0 points and Spot Gold spreads from 0.08 points"
        },
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": ", alongside a fixed, transparent commission from USD 3.50 per lot, per side. ​"
+       },
+       {
         "category": "fx",
         "label": "FX conversion",
         "text": "Trade CFDs on 90+ majors, minors and exotics, with tight spreads and elite trading tech."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Pepperstone Markets Limited is located at #1 Pineapple House, Old Fort Bay, Nassau, New Providence, The Bahamas and is licensed and regulated by The Securities Commission of The Bahamas,( SIA-F217)."
        }
       ],
       "sources": [
@@ -8325,6 +8325,11 @@
         "text": "Currency conversion A conversion fee is payable on market denominated in a different currency to the trading account. The same FX mark-up is applied when transferring funds between sub-accounts in different currencies. | 0.7% of the spot forex rate for retail clients 0.5% of the spot forex rate for Pro clients"
        },
        {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "The spread is 1 point."
+       },
+       {
         "category": "commission",
         "label": "Commission",
         "text": "20 SGD/USD/EUR/GBP"
@@ -8333,11 +8338,6 @@
         "category": "commission",
         "label": "Commission",
         "text": "0.7% of the spot forex rate for retail clients"
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "The spread is 1 point."
        }
       ],
       "sources": [
@@ -8706,7 +8706,7 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "This page describes pricing for trading futures through NinjaTrader Clearing—the FCM—using the NinjaTrader trading platform. The commission rates and intraday margins shown above all apply to your NinjaTrader brokerage account, cleared by NTC under NFA ID 0309379."
+        "text": "Please note: Your account will be liquidated if the balance goes below $50 if trading a $25 margin contract"
        }
       ],
       "sources": [
@@ -8911,11 +8911,6 @@
       "country": "US",
       "items": [
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Less than $50,000 12.00% | $50,000 – $499,999 11.00% | $500,000+ 2 6.50% | $2,000,000+ 2 4.50%"
-       },
-       {
         "category": "other",
         "label": "Other",
         "text": "Position | Margin accounts 2 | Cash accounts"
@@ -8929,6 +8924,11 @@
         "category": "commission",
         "label": "Commission",
         "text": "$0.20/contract, /$0.50 index fee/contract"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Futures contracts traded through the FuturesPlus platform will incur a fee of $1.75 per contract, per side."
        }
       ],
       "sources": [
@@ -9118,7 +9118,7 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "This page describes pricing for trading futures through NinjaTrader Clearing—the FCM—using the NinjaTrader trading platform. The commission rates and intraday margins shown above all apply to your NinjaTrader brokerage account, cleared by NTC under NFA ID 0309379."
+        "text": "Please note: Your account will be liquidated if the balance goes below $50 if trading a $25 margin contract"
        }
       ],
       "sources": [
