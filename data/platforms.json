@@ -5140,13 +5140,52 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.bybit.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "50% off"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Regular User 0.02% 0.055% 0% 0.0275% 0.04% 0.11% 0.04% 0.1%"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Fee Schedule"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "VIP Fees"
+       }
+      ],
+      "sources": [
+       "https://www.bybit.com/en/fee/futures"
+      ],
+      "url": "https://www.bybit.com/en/fee/futures"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://www.bybit.com/en/fee/futures"
+     }
+    ],
+    "url": "https://www.bybit.com/en/fee/futures"
    },
    "rate_limits": {
     "documented": false,
@@ -5672,13 +5711,52 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.gate.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "0.1%/0.1%"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "0.09%/0.09%"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "理财 10% APR"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "费率总览"
+       }
+      ],
+      "sources": [
+       "https://www.gate.com/zh/fee"
+      ],
+      "url": "https://www.gate.com/zh/fee"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://www.gate.com/zh/fee"
+     }
+    ],
+    "url": "https://www.gate.com/zh/fee"
    },
    "rate_limits": {
     "documented": false,
