@@ -671,9 +671,19 @@
         "text": "SEC Fee | $0.0000206 * Total Notional Value | Sells Only | Securities and Exchange Commission (SEC)"
        },
        {
+        "category": "other",
+        "label": "Other",
+        "text": "Illiquidity Charge | Additional fees and interest may be charged for trading activity that triggers an NSCC illiquidity charge, as determined by the NSCC. Minimum Overnight Interest Rate: 15% Fee: $250"
+       },
+       {
         "category": "funding",
         "label": "Deposit / withdrawal",
         "text": "Webull believes that technology empowers traders to be more profitable, thereby enhancing our clients' economic freedom. Technology also enables us to provide transparent and straightforward prices with 0 commission trades and no deposit minimums."
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Minimum Overnight Interest Rate: 15%"
        }
       ],
       "sources": [
@@ -6799,14 +6809,19 @@
       "country": "GLOBAL",
       "items": [
        {
-        "category": "commission",
-        "label": "Commission",
+        "category": "other",
+        "label": "Other",
         "text": "OTC leveraged products, including CFDs, are complex investments, which come with a high risk of losing money rapidly due to leverage. 80% of retail client account lose money when trading OTC leveraged products, including CFDs, with this investment provider."
        },
        {
         "category": "commission",
         "label": "Commission",
         "text": "1.0% fee applies for CFD trades in a currency different from your account’s base currency"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "2.3%* of the transaction amount, levied by the card processor. We recommend checking with your bank or card issuer for further details."
        }
       ],
       "sources": [
@@ -8679,8 +8694,8 @@
         "text": "Experience advanced trading technology, $10 day trading margins, and low commissions — all with the #1 rated futures broker*."
        },
        {
-        "category": "commission",
-        "label": "Commission",
+        "category": "other",
+        "label": "Other",
         "text": "Intraday margins from $10 on E-Nanos and $50 on select Micro E-minis."
        },
        {
@@ -8689,9 +8704,9 @@
         "text": "your account must meet the initial margin requirements 15 minutes prior to the session close"
        },
        {
-        "category": "other",
-        "label": "Other",
-        "text": "Early closes due to holidays are common & Intraday margin is not extended through the holiday trading halt. All positions must satisfy the Initial Margin rates set by the exchanges 15 minutes prior to the early close."
+        "category": "commission",
+        "label": "Commission",
+        "text": "This page describes pricing for trading futures through NinjaTrader Clearing—the FCM—using the NinjaTrader trading platform. The commission rates and intraday margins shown above all apply to your NinjaTrader brokerage account, cleared by NTC under NFA ID 0309379."
        }
       ],
       "sources": [
@@ -8906,14 +8921,14 @@
         "text": "Position | Margin accounts 2 | Cash accounts"
        },
        {
-        "category": "commission",
-        "label": "Commission",
+        "category": "other",
+        "label": "Other",
         "text": "Long stock | Buy stock or ETF | Margin accounts 2 – Intraday 3 25% value of the position | Margin accounts 2 – Overnight 50% value of the position | Cash accounts 100% cost of the position"
        },
        {
-        "category": "other",
-        "label": "Other",
-        "text": "Uncashed check fee (stale-dated – void after 180 days)"
+        "category": "commission",
+        "label": "Commission",
+        "text": "$0.20/contract, /$0.50 index fee/contract"
        }
       ],
       "sources": [
@@ -9091,8 +9106,8 @@
         "text": "Experience advanced trading technology, $10 day trading margins, and low commissions — all with the #1 rated futures broker*."
        },
        {
-        "category": "commission",
-        "label": "Commission",
+        "category": "other",
+        "label": "Other",
         "text": "Intraday margins from $10 on E-Nanos and $50 on select Micro E-minis."
        },
        {
@@ -9101,9 +9116,9 @@
         "text": "your account must meet the initial margin requirements 15 minutes prior to the session close"
        },
        {
-        "category": "other",
-        "label": "Other",
-        "text": "Early closes due to holidays are common & Intraday margin is not extended through the holiday trading halt. All positions must satisfy the Initial Margin rates set by the exchanges 15 minutes prior to the early close."
+        "category": "commission",
+        "label": "Commission",
+        "text": "This page describes pricing for trading futures through NinjaTrader Clearing—the FCM—using the NinjaTrader trading platform. The commission rates and intraday margins shown above all apply to your NinjaTrader brokerage account, cleared by NTC under NFA ID 0309379."
        }
       ],
       "sources": [
