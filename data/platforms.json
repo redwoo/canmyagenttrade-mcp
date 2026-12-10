@@ -1961,13 +1961,52 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://tradier.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Stocks (per trade) | $0.35 | $0.00 | $0.00"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Equity & ETF Options (per contract) | $0.35 | $0.00 | $0.00"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Desktop App | - | Included | Included"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Web App | Included | Included | Included"
+       }
+      ],
+      "sources": [
+       "https://tradier.com/pricing"
+      ],
+      "url": "https://tradier.com/pricing"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://tradier.com/pricing"
+     }
+    ],
+    "url": "https://tradier.com/pricing"
    },
    "rate_limits": {
     "documented": false,
@@ -4249,13 +4288,57 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.okx.com/en-sg/trade-convert#from-page=navigation&amp;from-action=web_header"
+    "checked": "2026-12-10",
+    "countries": [
+     "SG"
+    ],
+    "documented": true,
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "items": [
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "Stages | Tier | Assets (SGD) | or | 30-day trading volume (SGD) | Maker fee | Taker fee | 24h crypto withdrawal limit (USD)"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Type | Description"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Forced liquidation fee | Min (User’s taker fee tier × Multiplier × Contract size × Number of contracts, 7% × Mark price × Multiplier × Contract size × Number of contracts)"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Liquidation clearance fee | Sell options: 2.5% for BTC, 4% for ETH. Buy options (portfolio margin): 0.1% for BTC, 0.15% for ETH."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "-- | Regular user | 0 - 125,000 | / | 0 - 1,250,000 | 0.1000% | 0.2000% | 10,000,000"
+       }
+      ],
+      "sources": [
+       "https://www.okx.com/fees"
+      ],
+      "url": "https://www.okx.com/fees"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "url": "https://www.okx.com/fees"
+     }
+    ],
+    "url": "https://www.okx.com/fees"
    },
    "rate_limits": {
     "documented": false,
@@ -4543,13 +4626,47 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://crypto.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Trading fee rates are updated at 04:00 UTC daily based on the user's trading volume, maker activity, and CRO Balance amount."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Level | 30D Spot Volume (USD) | Without CRO Balance | With CRO Balance"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Maker Fee | Taker Fee | Maker Fee\nZERO FEE | Taker Fee\n12% OFF"
+       }
+      ],
+      "sources": [
+       "https://crypto.com/exchange/document/fees-limits"
+      ],
+      "url": "https://crypto.com/exchange/document/fees-limits"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://crypto.com/exchange/document/fees-limits"
+     }
+    ],
+    "url": "https://crypto.com/exchange/document/fees-limits"
    },
    "rate_limits": {
     "documented": false,
@@ -6294,13 +6411,52 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.bitstamp.net/api/#tag/Fees"
+    "checked": "2026-12-10",
+    "countries": [
+     "SG"
+    ],
+    "documented": true,
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "items": [
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "Wire transfer return: 0.25% (min fee = 50 EUR)"
+       },
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "SEPA transfer return: 0.25% (min fee = 25 EUR)"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "30 days USD volume"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "- Stablecoins: 0.5%"
+       }
+      ],
+      "sources": [
+       "https://www.bitstamp.net/fee-schedule/"
+      ],
+      "url": "https://www.bitstamp.net/fee-schedule/"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "url": "https://www.bitstamp.net/fee-schedule/"
+     }
+    ],
+    "url": "https://www.bitstamp.net/fee-schedule/"
    },
    "rate_limits": {
     "documented": false,
