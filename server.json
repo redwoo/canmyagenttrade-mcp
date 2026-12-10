@@ -7,7 +7,7 @@
     "url": "https://github.com/redwoo/canmyagenttrade-mcp",
     "source": "github"
   },
-  "version": "1.0.12",
+  "version": "1.0.13",
   "remotes": [
     {
       "type": "streamable-http",
