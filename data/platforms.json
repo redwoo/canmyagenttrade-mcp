@@ -208,7 +208,7 @@
      "SG"
     ],
     "documented": true,
-    "note": "Recorded 20 fee line(s) from 2 source(s); markets: GLOBAL, SG.",
+    "note": "Recorded 30 fee line(s) from 2 source(s); markets: GLOBAL, SG.",
     "schedule": [
      {
       "checked": "2026-12-10",
@@ -651,56 +651,35 @@
     "changes": 0,
     "checked": "2026-12-10",
     "countries": [
-     "US",
-     "SG"
+     "US"
     ],
     "documented": true,
-    "note": "Recorded 6 fee line(s) from 2 source(s); markets: US, SG.",
+    "note": "Recorded 9 fee line(s) from 1 source(s); markets: US.",
     "schedule": [
      {
       "checked": "2026-12-10",
       "country": "US",
       "items": [
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Regulatory Fee | $0 * Total Trade Volume | Sells Only | Financial Industry Regulatory Authority (FINRA)"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "SEC Fee | $0.0000206 * Total Notional Value | Sells Only | Securities and Exchange Commission (SEC)"
+       },
+       {
         "category": "funding",
         "label": "Deposit / withdrawal",
         "text": "Webull believes that technology empowers traders to be more profitable, thereby enhancing our clients' economic freedom. Technology also enables us to provide transparent and straightforward prices with 0 commission trades and no deposit minimums."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$0.0002 per share (maximum 5% charge of principal value)"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Minimum Overnight Interest Rate: 15%"
        }
       ],
       "sources": [
        "https://www.webull.com/pricing"
       ],
       "url": "https://www.webull.com/pricing"
-     },
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Truly $0 fees for US Stocks & ETFs"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "(Min. SGD 0.80)"
-       }
-      ],
-      "sources": [
-       "https://www.webull.com.sg/pricing"
-      ],
-      "url": "https://www.webull.com.sg/pricing"
      }
     ],
     "sources": [
@@ -708,11 +687,6 @@
       "checked": "2026-12-10",
       "country": "US",
       "url": "https://www.webull.com/pricing"
-     },
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "url": "https://www.webull.com.sg/pricing"
      }
     ],
     "url": "https://www.webull.com/pricing"
@@ -905,57 +879,13 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "US"
-    ],
-    "documented": true,
-    "note": "Recorded 10 fee line(s) from 1 source(s); markets: US.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "FINRA charges this fee to brokerage firms like Robinhood to recover the costs of supervising and regulating these firms. We pass this fee to our customers, except for sales of 50 shares or less."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "(options sells). This fee is rounded to the nearest penny, which will be no greater than $9.79 per trade. Keep in mind, you may be charged more than the $9.79 fee because the fee limit is based on the execution of your order, which can occur with multiple trades."
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "The trading activity fee (TAF) is temporarily paused from October 1, 2026, through December 31, 2026 per FINRA. No TAF will be charged during this period."
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "American depositary receipts (ADRs) are certificates that represent foreign stocks that you can trade on US stock markets. The banks issuing these certificates may charge custodial fees that typically range from $0.01-$0.03 per share."
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "The OCC also charges a clearing fee for their central counterparty clearing and settlement services to 16 exchanges."
-       }
-      ],
-      "sources": [
-       "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/"
-      ],
-      "url": "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "url": "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/"
-     }
-    ],
-    "url": "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/"
+    "checked": null,
+    "countries": [],
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
+    "sources": [],
+    "url": "https://robinhood.com"
    },
    "rate_limits": {
     "documented": false,
@@ -1558,7 +1488,7 @@
      "IN"
     ],
     "documented": true,
-    "note": "Recorded 10 fee line(s) from 1 source(s); markets: IN.",
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: IN.",
     "schedule": [
      {
       "checked": "2026-12-10",
@@ -1567,12 +1497,12 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Flat ₹ 20 or 0.03% (whichever is lower) per executed order on"
+        "text": "Brokerage | Zero Brokerage | 0.03% or Rs. 20/executed order whichever is lower | 0.03% or Rs. 20/executed order whichever is lower | Flat Rs. 20 per executed order"
        },
        {
         "category": "commission",
         "label": "Commission",
-        "text": "₹ 0 commissions & DP charges."
+        "text": "STT/CTT | 0.1% on buy & sell | 0.025% on the sell side | 0.05% on the sell side | 0.15% of the intrinsic value on options that are bought and exercised 0.15% on sell side (on premium)"
        }
       ],
       "sources": [
@@ -1750,7 +1680,7 @@
      "SG"
     ],
     "documented": true,
-    "note": "Recorded 10 fee line(s) from 1 source(s); markets: SG.",
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
     "schedule": [
      {
       "checked": "2026-12-10",
@@ -1759,12 +1689,32 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Longbridge Singapore Fees and Pricing | Enjoy $0 Commission"
+        "text": "Commission Free Lifetime Free* | $ 0"
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Platform Fee Min. SGD 0.99/Order | 0.03 %"
        },
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Min. SGD 0.99/Order"
+        "text": "Commission | Lifetime Free* 0.03% * Trade Value Min. SGD 0.99/Order | Long Bridge Securities Pte. Ltd."
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Platform Fee | 0.03% * Trade Value Min. SGD 0.99/Order | Long Bridge Securities Pte. Ltd."
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "SGX Settlement Instruction (SI) Fee | SGD0.70 *Absorbed by Long Bridge Securities Pte. Ltd. | SGX"
+       },
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "Warrants & DLC Expiry Handling Fee | SGD 20 | Depositary Agent"
        }
       ],
       "sources": [
@@ -2165,13 +2115,57 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.etoro.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "$0-$10K | 1.00% | 0.95% | 0.90% | 0.85%"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "$10K-$100K | 1.00% | 0.90% | 0.85% | 0.80%"
+       },
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "to external accounts, etoro charges a fixed $5 fee to cover some of the expenses involved in international money transfers."
+       },
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "Minimum withdrawal amount: $30 from a USD account, and no minimum from local currency accounts."
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "Market spreads may be wider when trading in 24/5 mode outside regular market hours."
+       }
+      ],
+      "sources": [
+       "https://www.etoro.com/trading/fees/"
+      ],
+      "url": "https://www.etoro.com/trading/fees/"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://www.etoro.com/trading/fees/"
+     }
+    ],
+    "url": "https://www.etoro.com/trading/fees/"
    },
    "rate_limits": {
     "documented": false,
@@ -2322,37 +2316,13 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "US"
-    ],
-    "documented": true,
-    "note": "Recorded 1 fee line(s) from 1 source(s); markets: US.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Base Rate – 3.25%"
-       }
-      ],
-      "sources": [
-       "https://tastytrade.com/pricing/"
-      ],
-      "url": "https://tastytrade.com/pricing/"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "url": "https://tastytrade.com/pricing/"
-     }
-    ],
-    "url": "https://tastytrade.com/pricing/"
+    "checked": null,
+    "countries": [],
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
+    "sources": [],
+    "url": "https://tastytrade.com"
    },
    "rate_limits": {
     "documented": false,
@@ -2567,7 +2537,7 @@
      "SG"
     ],
     "documented": true,
-    "note": "Recorded 10 fee line(s) from 1 source(s); markets: SG.",
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
     "schedule": [
      {
       "checked": "2026-12-10",
@@ -2576,22 +2546,32 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "0 commission on Fractional Shares"
+        "text": "Commission | USD 0.005 / Share Min. USD 0.99 / Order Max. 0.5% * Trade Value / Order | Tiger Brokers"
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Platform Fee | USD 0.005 / Share Min. USD 1 / Order Max. 0.5% * Trade Value / Order | Tiger Brokers"
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Charges for Fractional Shares Trading | Trade <1 share, Commission waived, Platform Fee is 1% of Trade Value, capped at $1. Trade ≥1 shares, Commission and Platform Fee are charged based on the Standard US Stocks & ETFs trading fees. | Tiger Brokers"
        },
        {
         "category": "commission",
         "label": "Commission",
-        "text": "USD 0.005 / Share"
+        "text": "SEC Membership Fee (Charged for sell orders only) | 0.0000206* transaction amount, min $0.01 per trade | SEC (U.S. Securities and Exchange Commission)"
        },
        {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Trade <1 share, Commission waived, Platform Fee is 1% of Trade Value, capped at $1."
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "ADR (American Depositary Receipt) Fee 1 | USD 0.01 - 0.05 / Share | DTCC (U.S. Depository Trust & Clearing Corporation)"
        },
        {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Trade ≥1 shares, Commission and Platform Fee are charged based on the Standard US Stocks & ETFs trading fees."
+        "category": "other",
+        "label": "Other",
+        "text": "L2 NYSE ArcaBook Quotes Fee | FREE (Client may view real-time quotes on Tiger Trade APP after the registration) | /"
        }
       ],
       "sources": [
@@ -2816,31 +2796,31 @@
      "SG"
     ],
     "documented": true,
-    "note": "Recorded 10 fee line(s) from 1 source(s); markets: SG.",
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
     "schedule": [
      {
       "checked": "2026-12-10",
       "country": "SG",
       "items": [
        {
-        "category": "other",
-        "label": "Other",
-        "text": "How Much is Moomoo Singapore Brokerage Fees [Feb. 2026 Update]"
-       },
-       {
         "category": "commission",
         "label": "Commission",
-        "text": "1 Year Commission-Free. T&Cs apply."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "0.03% * Transaction amount, min S$0.99 / Order"
+        "text": "Commission | 1 Year Commission-Free. T&Cs apply."
        },
        {
         "category": "platform",
         "label": "Platform / custody",
-        "text": "Trade in sizes of less than one share, there's no commission. The platform fees are 0.99% of the transaction amount, with a cap of $0.99 per order."
+        "text": "Platform Fees | 0.03% * Transaction amount, min S$0.99 / Order"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Commission | 0.10% of transaction amount, with a minimum charge of SG$4.99 / HK$30 / US$4 per order | Moomoo SG"
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Platform Fees | 0.12% of transaction amount, with a minimum charge of SG$4.99 / HK$30 / US$4 per order | Moomoo SG"
        }
       ],
       "sources": [
@@ -3012,13 +2992,47 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.schwab.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "US"
+    ],
+    "documented": true,
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: US.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Listed Stocks and ETFs 1,2 | $0 online commission | $0 + $25 service charge"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Options 3,5 | $0 online base commission + $0.65 per contract fee 6 | $0.65 per contract + $25 service charge"
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "Forex 8 | $0 online commission; trade costs reflected in the bid/ask spread | Online pricing"
+       }
+      ],
+      "sources": [
+       "https://www.schwab.com/pricing"
+      ],
+      "url": "https://www.schwab.com/pricing"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "url": "https://www.schwab.com/pricing"
+     }
+    ],
+    "url": "https://www.schwab.com/pricing"
    },
    "rate_limits": {
     "documented": false,
@@ -3177,7 +3191,7 @@
      "GLOBAL"
     ],
     "documented": true,
-    "note": "Recorded 3 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
     "schedule": [
      {
       "checked": "2026-12-10",
@@ -3186,28 +3200,43 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "66% of retail investor accounts lose money when trading CFDs with this provider."
+        "text": "Belgium | 0%"
        },
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Clients with over EUR 5 million in assets or EUR 200 million in annual trading volume may qualify for personalised service and a dedicated relationship manager. Minimum requirements may vary by region."
+        "text": "Denmark and Greenland | 0%"
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "CEE countries | Stocks, ETFs/ETCs, and bonds | Residents of the Czech Republic and other CEE countries: 0% when securities lending is enabled. If securities lending is not enabled, custody fee by account tier: Classic 0.15%, Platinum 0.12%, VIP 0.09%"
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Nordic countries | Stocks, ETFs/ETCs, and bonds | Residents of Faroe Islands, Norway, Sweden, Finland, and Iceland: 0.12% for Classic, Platinum, and VIP; no minimum monthly fee"
+       },
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "HKD | ACT/365 | HKD Overnight Deposit rate"
        }
       ],
       "sources": [
-       "https://www.home.saxo/rates-and-conditions"
+       "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule"
       ],
-      "url": "https://www.home.saxo/rates-and-conditions"
+      "url": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule"
      }
     ],
     "sources": [
      {
       "checked": "2026-12-10",
       "country": "GLOBAL",
-      "url": "https://www.home.saxo/rates-and-conditions"
+      "url": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule"
      }
     ],
-    "url": "https://www.home.saxo/rates-and-conditions"
+    "url": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule"
    },
    "rate_limits": {
     "documented": false,
@@ -5551,37 +5580,13 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 1 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Earn 10% APR"
-       }
-      ],
-      "sources": [
-       "https://www.gate.com/fee"
-      ],
-      "url": "https://www.gate.com/fee"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://www.gate.com/fee"
-     }
-    ],
-    "url": "https://www.gate.com/fee"
+    "checked": null,
+    "countries": [],
+    "documented": false,
+    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
+    "sources": [],
+    "url": "https://www.gate.com"
    },
    "rate_limits": {
     "documented": false,
@@ -6782,13 +6787,42 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.ig.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 4 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "OTC leveraged products, including CFDs, are complex investments, which come with a high risk of losing money rapidly due to leverage. 80% of retail client account lose money when trading OTC leveraged products, including CFDs, with this investment provider."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "1.0% fee applies for CFD trades in a currency different from your account’s base currency"
+       }
+      ],
+      "sources": [
+       "https://www.ig.com/en/charges"
+      ],
+      "url": "https://www.ig.com/en/charges"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://www.ig.com/en/charges"
+     }
+    ],
+    "url": "https://www.ig.com/en/charges"
    },
    "rate_limits": {
     "documented": false,
@@ -7245,13 +7279,52 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://pepperstone.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 8 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "80% of retail investor accounts lose money when trading CFDs with this provider."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "From 50 milliseconds, with a 99.00% fill rate and no dealer intervention.³"
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "TradingView is available on our Razor CFD account, which offers raw spreads plus fixed commission-based pricing on forex and XAU/USD CFDs. FX spreads start from 0.0 points and Spot Gold spreads from 0.08 points"
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "Trade CFDs on 90+ majors, minors and exotics, with tight spreads and elite trading tech."
+       }
+      ],
+      "sources": [
+       "https://pepperstone.com/en/platforms/tradingview"
+      ],
+      "url": "https://pepperstone.com/en/platforms/tradingview"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://pepperstone.com/en/platforms/tradingview"
+     }
+    ],
+    "url": "https://pepperstone.com/en/platforms/tradingview"
    },
    "rate_limits": {
     "documented": false,
@@ -7413,13 +7486,52 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.icmarkets.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 10 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "IC's spreads are among the lowest across all major and minor currency pairs. In particular, our average EUR/USD spread* of 0.1 pips is one of the lowest in the world."
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "forex trading platforms. We are able to offer tight spreads in each of our platforms thanks to our mix of liquidity providers. Our pricing consists of over 25 different liquidity providers ensuring our spreads remain tight and liquidity deep 24/5"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "(USD 0.07 round turn)"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "(EUR 0.07 round turn)"
+       }
+      ],
+      "sources": [
+       "https://www.icmarkets.com/en/trading-pricing/spreads"
+      ],
+      "url": "https://www.icmarkets.com/en/trading-pricing/spreads"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://www.icmarkets.com/en/trading-pricing/spreads"
+     }
+    ],
+    "url": "https://www.icmarkets.com/en/trading-pricing/spreads"
    },
    "rate_limits": {
     "documented": false,
@@ -8171,13 +8283,62 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://capital.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "GLOBAL"
+    ],
+    "documented": true,
+    "note": "Recorded 13 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "Minimum deposit | 20 SGD/USD/EUR/GBP"
+       },
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "Minimum withdrawal | 20 SGD/USD/EUR/GBP"
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "Currency conversion A conversion fee is payable on market denominated in a different currency to the trading account. The same FX mark-up is applied when transferring funds between sub-accounts in different currencies. | 0.7% of the spot forex rate for retail clients 0.5% of the spot forex rate for Pro clients"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "20 SGD/USD/EUR/GBP"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "0.7% of the spot forex rate for retail clients"
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "The spread is 1 point."
+       }
+      ],
+      "sources": [
+       "https://capital.com/en-sg/ways-to-trade/fees-and-charges"
+      ],
+      "url": "https://capital.com/en-sg/ways-to-trade/fees-and-charges"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "url": "https://capital.com/en-sg/ways-to-trade/fees-and-charges"
+     }
+    ],
+    "url": "https://capital.com/en-sg/ways-to-trade/fees-and-charges"
    },
    "rate_limits": {
     "documented": false,
@@ -8723,13 +8884,52 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.tradestation.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "US"
+    ],
+    "documented": true,
+    "note": "Recorded 14 fee line(s) from 1 source(s); markets: US.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Less than $50,000 12.00% | $50,000 – $499,999 11.00% | $500,000+ 2 6.50% | $2,000,000+ 2 4.50%"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Position | Margin accounts 2 | Cash accounts"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Long stock | Buy stock or ETF | Margin accounts 2 – Intraday 3 25% value of the position | Margin accounts 2 – Overnight 50% value of the position | Cash accounts 100% cost of the position"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Uncashed check fee (stale-dated – void after 180 days)"
+       }
+      ],
+      "sources": [
+       "https://www.tradestation.com/pricing/"
+      ],
+      "url": "https://www.tradestation.com/pricing/"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "url": "https://www.tradestation.com/pricing/"
+     }
+    ],
+    "url": "https://www.tradestation.com/pricing/"
    },
    "rate_limits": {
     "documented": false,
@@ -8874,13 +9074,52 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.tradovate.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "US"
+    ],
+    "documented": true,
+    "note": "Recorded 7 fee line(s) from 1 source(s); markets: US.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Experience advanced trading technology, $10 day trading margins, and low commissions — all with the #1 rated futures broker*."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Intraday margins from $10 on E-Nanos and $50 on select Micro E-minis."
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "your account must meet the initial margin requirements 15 minutes prior to the session close"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Early closes due to holidays are common & Intraday margin is not extended through the holiday trading halt. All positions must satisfy the Initial Margin rates set by the exchanges 15 minutes prior to the early close."
+       }
+      ],
+      "sources": [
+       "https://www.tradovate.com/pricing/"
+      ],
+      "url": "https://www.tradovate.com/pricing/"
+     }
+    ],
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "url": "https://www.tradovate.com/pricing/"
+     }
+    ],
+    "url": "https://www.tradovate.com/pricing/"
    },
    "rate_limits": {
     "documented": false,
