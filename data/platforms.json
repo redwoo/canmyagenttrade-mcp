@@ -663,12 +663,12 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "SEC Fee | $0.0000206 * Total Notional Value | Sells Only | Securities and Exchange Commission (SEC)"
+        "text": "Low-Priced Securities (for transactions in excess of 100,000 shares priced under $1.00/ share) | $0.0002 per share (maximum 5% charge of principal value)"
        },
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Low-Priced Securities (for transactions in excess of 100,000 shares priced under $1.00/ share) | $0.0002 per share (maximum 5% charge of principal value)"
+        "text": "$0.0002 per share (maximum 5% charge of principal value)"
        },
        {
         "category": "other",
@@ -1694,17 +1694,17 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Commission Free Lifetime Free* | $ 0"
+        "text": "Commission | Lifetime Free* 0.03% * Trade Value Min. SGD 0.99/Order | Long Bridge Securities Pte. Ltd."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Commission | 0.03% * Trade Value Min. SGD 0.99/Order | Long Bridge Securities Pte. Ltd."
        },
        {
         "category": "platform",
         "label": "Platform / custody",
         "text": "Platform Fee Min. SGD 0.99/Order | 0.03 %"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Commission | Lifetime Free* 0.03% * Trade Value Min. SGD 0.99/Order | Long Bridge Securities Pte. Ltd."
        },
        {
         "category": "platform",
@@ -1960,12 +1960,12 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Stocks (per trade) | $0.35 | $0.00 | $0.00"
+        "text": "Equity & ETF Options (per contract) | $0.35 | $0.00 | $0.00"
        },
        {
         "category": "commission",
         "label": "Commission",
-        "text": "Equity & ETF Options (per contract) | $0.35 | $0.00 | $0.00"
+        "text": "Index Options* (per contract) | $0.35 | $0.35 | $0.10"
        },
        {
         "category": "other",
@@ -2161,6 +2161,21 @@
       "country": "GLOBAL",
       "items": [
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": "A commission fee of $1 or $2 may apply when opening and closing a stock position, depending on your country of residence and the stock exchange on which the asset is traded."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "$0-$10K | 1.00% | 0.95% | 0.90% | 0.85%"
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "Market spreads may be wider when trading in 24/5 mode outside regular market hours."
+       },
+       {
         "category": "funding",
         "label": "Deposit / withdrawal",
         "text": "to external accounts, etoro charges a fixed $5 fee to cover some of the expenses involved in international money transfers."
@@ -2169,21 +2184,6 @@
         "category": "funding",
         "label": "Deposit / withdrawal",
         "text": "Minimum withdrawal amount: $30 from a USD account, and no minimum from local currency accounts."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "A commission fee of $1 or $2 may apply when opening and closing a stock position, depending on your country of residence and the stock exchange on which the asset is traded."
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "Market spreads may be wider when trading in 24/5 mode outside regular market hours."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$0-$10K | 1.00% | 0.95% | 0.90% | 0.85%"
        }
       ],
       "sources": [
@@ -2583,6 +2583,11 @@
         "text": "Commission | USD 0.005 / Share Min. USD 0.99 / Order Max. 0.5% * Trade Value / Order | Tiger Brokers"
        },
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Commission | 0.03% * Trade Value Min. HKD 7 / Order | Tiger Brokers"
+       },
+       {
         "category": "platform",
         "label": "Platform / custody",
         "text": "Platform Fee | USD 0.005 / Share Min. USD 1 / Order Max. 0.5% * Trade Value / Order | Tiger Brokers"
@@ -2591,11 +2596,6 @@
         "category": "platform",
         "label": "Platform / custody",
         "text": "Charges for Fractional Shares Trading | Trade <1 share, Commission waived, Platform Fee is 1% of Trade Value, capped at $1. Trade ≥1 shares, Commission and Platform Fee are charged based on the Standard US Stocks & ETFs trading fees. | Tiger Brokers"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "SEC Membership Fee (Charged for sell orders only) | 0.0000206* transaction amount, min $0.01 per trade | SEC (U.S. Securities and Exchange Commission)"
        }
       ],
       "sources": [
@@ -2827,24 +2827,24 @@
       "country": "SG",
       "items": [
        {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Platform Fees | 0.03% * Transaction amount, min S$0.99 / Order"
-       },
-       {
         "category": "commission",
         "label": "Commission",
         "text": "Commission | 0.10% of transaction amount, with a minimum charge of SG$4.99 / HK$30 / US$4 per order | Moomoo SG"
        },
        {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Platform Fees | 0.12% of transaction amount, with a minimum charge of SG$4.99 / HK$30 / US$4 per order | Moomoo SG"
-       },
-       {
         "category": "commission",
         "label": "Commission",
         "text": "Commission | $0% T&Cs apply."
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Platform Fees | 0.03% * Transaction amount, min S$0.99 / Order"
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Platform Fees | 0.12% of transaction amount, with a minimum charge of SG$4.99 / HK$30 / US$4 per order | Moomoo SG"
        }
       ],
       "sources": [
@@ -3217,6 +3217,16 @@
       "country": "GLOBAL",
       "items": [
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Belgium | 0%"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Denmark and Greenland | 0%"
+       },
+       {
         "category": "platform",
         "label": "Platform / custody",
         "text": "CEE countries | Stocks, ETFs/ETCs, and bonds | Residents of the Czech Republic and other CEE countries: 0% when securities lending is enabled. If securities lending is not enabled, custody fee by account tier: Classic 0.15%, Platinum 0.12%, VIP 0.09%"
@@ -3230,16 +3240,6 @@
         "category": "funding",
         "label": "Deposit / withdrawal",
         "text": "HKD | ACT/365 | HKD Overnight Deposit rate"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Belgium | 0%"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Denmark and Greenland | 0%"
        }
       ],
       "sources": [
@@ -4270,24 +4270,24 @@
       "country": "SG",
       "items": [
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": "-- | Regular user | 0 - 125,000 | / | 0 - 1,250,000 | 0.1000% | 0.2000% | 10,000,000"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Gold | VIP 1 | 125,001 - 250,000 | / | 1,250,001 - 6,250,000 | 0.0800% | 0.1250% | 24,000,000"
+       },
+       {
         "category": "other",
         "label": "Other",
         "text": "Type | Description"
        },
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Forced liquidation fee | Min (User’s taker fee tier × Multiplier × Contract size × Number of contracts, 7% × Mark price × Multiplier × Contract size × Number of contracts)"
-       },
-       {
         "category": "other",
         "label": "Other",
         "text": "Liquidation clearance fee | Sell options: 2.5% for BTC, 4% for ETH. Buy options (portfolio margin): 0.1% for BTC, 0.15% for ETH."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "-- | Regular user | 0 - 125,000 | / | 0 - 1,250,000 | 0.1000% | 0.2000% | 10,000,000"
        }
       ],
       "sources": [
@@ -4603,19 +4603,19 @@
       "country": "GLOBAL",
       "items": [
        {
-        "category": "other",
-        "label": "Other",
-        "text": "Trading fee rates are updated at 04:00 UTC daily based on the user's trading volume, maker activity, and CRO Balance amount."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Level | 30D Spot Volume (USD) | Without CRO Balance | With CRO Balance"
-       },
-       {
         "category": "commission",
         "label": "Commission",
         "text": "Maker Fee | Taker Fee | Maker Fee\nZERO FEE | Taker Fee\n12% OFF"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Trading fee benefits are granted in the form of discounted fees, 0% Maker Fees, or Maker Fee rebates, depending on the CRO Balance amount."
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Trading fee rates are updated at 04:00 UTC daily based on the user's trading volume, maker activity, and CRO Balance amount."
        }
       ],
       "sources": [
@@ -5322,14 +5322,14 @@
         "text": "Flexible staking and Auto Earn on assets with an on-chain unbonding period and staked assets in our Rewards program is subject to a 30% commission."
        },
        {
-        "category": "other",
-        "label": "Other",
-        "text": "1 Other fees may apply"
-       },
-       {
         "category": "commission",
         "label": "Commission",
         "text": "Fees as low as 0%"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "1 Other fees may apply"
        }
       ],
       "sources": [
@@ -6388,6 +6388,16 @@
       "country": "SG",
       "items": [
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": "- Stablecoins: 0.5%"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "- Other crypto-assets: 1.8%"
+       },
+       {
         "category": "funding",
         "label": "Deposit / withdrawal",
         "text": "Wire transfer return: 0.25% (min fee = 50 EUR)"
@@ -6396,16 +6406,6 @@
         "category": "funding",
         "label": "Deposit / withdrawal",
         "text": "SEPA transfer return: 0.25% (min fee = 25 EUR)"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "30 days USD volume"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "- Stablecoins: 0.5%"
        }
       ],
       "sources": [
@@ -6930,11 +6930,6 @@
       "country": "GLOBAL",
       "items": [
        {
-        "category": "other",
-        "label": "Other",
-        "text": "OTC leveraged products, including CFDs, are complex investments, which come with a high risk of losing money rapidly due to leverage. 80% of retail client account lose money when trading OTC leveraged products, including CFDs, with this investment provider."
-       },
-       {
         "category": "commission",
         "label": "Commission",
         "text": "1.0% fee applies for CFD trades in a currency different from your account’s base currency"
@@ -6943,6 +6938,11 @@
         "category": "commission",
         "label": "Commission",
         "text": "2.3%* of the transaction amount, levied by the card processor. We recommend checking with your bank or card issuer for further details."
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "OTC leveraged products, including CFDs, are complex investments, which come with a high risk of losing money rapidly due to leverage. 80% of retail client account lose money when trading OTC leveraged products, including CFDs, with this investment provider."
        }
       ],
       "sources": [
@@ -7634,16 +7634,6 @@
       "country": "GLOBAL",
       "items": [
        {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "IC's spreads are among the lowest across all major and minor currency pairs. In particular, our average EUR/USD spread* of 0.1 pips is one of the lowest in the world."
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "forex trading platforms. We are able to offer tight spreads in each of our platforms thanks to our mix of liquidity providers. Our pricing consists of over 25 different liquidity providers ensuring our spreads remain tight and liquidity deep 24/5"
-       },
-       {
         "category": "commission",
         "label": "Commission",
         "text": "MetaTrader4 Raw Spread Commission Rates"
@@ -7652,6 +7642,16 @@
         "category": "commission",
         "label": "Commission",
         "text": "(USD 0.07 round turn)"
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "IC's spreads are among the lowest across all major and minor currency pairs. In particular, our average EUR/USD spread* of 0.1 pips is one of the lowest in the world."
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "forex trading platforms. We are able to offer tight spreads in each of our platforms thanks to our mix of liquidity providers. Our pricing consists of over 25 different liquidity providers ensuring our spreads remain tight and liquidity deep 24/5"
        }
       ],
       "sources": [
@@ -8431,14 +8431,14 @@
       "country": "GLOBAL",
       "items": [
        {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "Minimum deposit | 20 SGD/USD/EUR/GBP"
+        "category": "commission",
+        "label": "Commission",
+        "text": "0.7% of the spot forex rate for retail clients"
        },
        {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "Minimum withdrawal | 20 SGD/USD/EUR/GBP"
+        "category": "commission",
+        "label": "Commission",
+        "text": "0.5% of the spot forex rate for Pro clients"
        },
        {
         "category": "fx",
@@ -8451,14 +8451,14 @@
         "text": "The spread is 1 point."
        },
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "20 SGD/USD/EUR/GBP"
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "Minimum deposit | 20 SGD/USD/EUR/GBP"
        },
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "0.7% of the spot forex rate for retail clients"
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "Minimum withdrawal | 20 SGD/USD/EUR/GBP"
        }
       ],
       "sources": [
@@ -8812,6 +8812,11 @@
        {
         "category": "commission",
         "label": "Commission",
+        "text": "NTC is registered with the Commodity Futures Trading Commission (“CFTC”) as a futures commission merchant (“FCM”) and is a National Futures Association (“NFA”) Member (NFA ID: 0309379). Questions related to brokerage accounts should be directed to your broker."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
         "text": "Experience advanced trading technology, $10 day trading margins, and low commissions — all with the #1 rated futures broker*."
        },
        {
@@ -8823,11 +8828,6 @@
         "category": "other",
         "label": "Other",
         "text": "your account must meet the initial margin requirements 15 minutes prior to the session close"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Please note: Your account will be liquidated if the balance goes below $50 if trading a $25 margin contract"
        }
       ],
       "sources": [
@@ -9032,6 +9032,16 @@
       "country": "US",
       "items": [
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Futures contracts traded through the FuturesPlus platform will incur a fee of $1.75 per contract, per side."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "$150 per contract + any applicable delivery costs and exchange fees"
+       },
+       {
         "category": "other",
         "label": "Other",
         "text": "Position | Margin accounts 2 | Cash accounts"
@@ -9040,16 +9050,6 @@
         "category": "other",
         "label": "Other",
         "text": "Long stock | Buy stock or ETF | Margin accounts 2 – Intraday 3 25% value of the position | Margin accounts 2 – Overnight 50% value of the position | Cash accounts 100% cost of the position"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$0.20/contract, /$0.50 index fee/contract"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Futures contracts traded through the FuturesPlus platform will incur a fee of $1.75 per contract, per side."
        }
       ],
       "sources": [
@@ -9224,6 +9224,11 @@
        {
         "category": "commission",
         "label": "Commission",
+        "text": "NTC is registered with the Commodity Futures Trading Commission (“CFTC”) as a futures commission merchant (“FCM”) and is a National Futures Association (“NFA”) Member (NFA ID: 0309379). Questions related to brokerage accounts should be directed to your broker."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
         "text": "Experience advanced trading technology, $10 day trading margins, and low commissions — all with the #1 rated futures broker*."
        },
        {
@@ -9235,11 +9240,6 @@
         "category": "other",
         "label": "Other",
         "text": "your account must meet the initial margin requirements 15 minutes prior to the session close"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Please note: Your account will be liquidated if the balance goes below $50 if trading a $25 margin contract"
        }
       ],
       "sources": [
