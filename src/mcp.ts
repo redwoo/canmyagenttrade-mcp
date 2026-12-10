@@ -19,7 +19,7 @@ import { insertQuestion, searchPublishedQuestions, type QaSearchHit } from "./qa
 
 export const MCP_PATH = "/mcp";
 export const SERVER_NAME = "canmyagenttrade";
-export const SERVER_VERSION = "1.0.6";
+export const SERVER_VERSION = "1.0.7";
 export const PROTOCOL_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"] as const;
 export const DEFAULT_PROTOCOL_VERSION = "2025-06-18";
 export const SOURCE = "https://canmyagenttrade.com";
