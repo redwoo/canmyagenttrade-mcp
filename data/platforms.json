@@ -676,11 +676,6 @@
         "text": "Illiquidity Charge | Additional fees and interest may be charged for trading activity that triggers an NSCC illiquidity charge, as determined by the NSCC. Minimum Overnight Interest Rate: 15% Fee: $250"
        },
        {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "Webull believes that technology empowers traders to be more profitable, thereby enhancing our clients' economic freedom. Technology also enables us to provide transparent and straightforward prices with 0 commission trades and no deposit minimums."
-       },
-       {
         "category": "other",
         "label": "Other",
         "text": "Minimum Overnight Interest Rate: 15%"
@@ -1715,16 +1710,6 @@
         "category": "platform",
         "label": "Platform / custody",
         "text": "Platform Fee | 0.03% * Trade Value Min. SGD 0.99/Order | Long Bridge Securities Pte. Ltd."
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "SGX Settlement Instruction (SI) Fee | SGD0.70 *Absorbed by Long Bridge Securities Pte. Ltd. | SGX"
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "Warrants & DLC Expiry Handling Fee | SGD 20 | Depositary Agent"
        }
       ],
       "sources": [
@@ -2611,16 +2596,6 @@
         "category": "commission",
         "label": "Commission",
         "text": "SEC Membership Fee (Charged for sell orders only) | 0.0000206* transaction amount, min $0.01 per trade | SEC (U.S. Securities and Exchange Commission)"
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "ADR (American Depositary Receipt) Fee 1 | USD 0.01 - 0.05 / Share | DTCC (U.S. Depository Trust & Clearing Corporation)"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "L2 NYSE ArcaBook Quotes Fee | FREE (Client may view real-time quotes on Tiger Trade APP after the registration) | /"
        }
       ],
       "sources": [
@@ -2852,11 +2827,6 @@
       "country": "SG",
       "items": [
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Commission | 1 Year Commission-Free. T&Cs apply."
-       },
-       {
         "category": "platform",
         "label": "Platform / custody",
         "text": "Platform Fees | 0.03% * Transaction amount, min S$0.99 / Order"
@@ -2870,6 +2840,11 @@
         "category": "platform",
         "label": "Platform / custody",
         "text": "Platform Fees | 0.12% of transaction amount, with a minimum charge of SG$4.99 / HK$30 / US$4 per order | Moomoo SG"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Commission | $0% T&Cs apply."
        }
       ],
       "sources": [
@@ -3061,11 +3036,6 @@
         "category": "commission",
         "label": "Commission",
         "text": "Options 3,5 | $0 online base commission + $0.65 per contract fee 6 | $0.65 per contract + $25 service charge"
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "Forex 8 | $0 online commission; trade costs reflected in the bid/ask spread | Online pricing"
        }
       ],
       "sources": [
@@ -4299,11 +4269,6 @@
       "checked": "2026-12-10",
       "country": "SG",
       "items": [
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "Stages | Tier | Assets (SGD) | or | 30-day trading volume (SGD) | Maker fee | Taker fee | 24h crypto withdrawal limit (USD)"
-       },
        {
         "category": "other",
         "label": "Other",
@@ -7462,8 +7427,8 @@
       "country": "GLOBAL",
       "items": [
        {
-        "category": "fx",
-        "label": "FX conversion",
+        "category": "commission",
+        "label": "Commission",
         "text": "TradingView is available on our Razor CFD account, which offers raw spreads plus fixed commission-based pricing on forex and XAU/USD CFDs. FX spreads start from 0.0 points and Spot Gold spreads from 0.08 points"
        },
        {
@@ -7477,9 +7442,9 @@
         "text": "Trade CFDs on 90+ majors, minors and exotics, with tight spreads and elite trading tech."
        },
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Pepperstone Markets Limited is located at #1 Pineapple House, Old Fort Bay, Nassau, New Providence, The Bahamas and is licensed and regulated by The Securities Commission of The Bahamas,( SIA-F217)."
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "24-hour trading, 5 days a week on select US share spread bets and CFDs. For exact timings, please refer to the instrument specifications in your trading platform."
        }
       ],
       "sources": [
@@ -7681,12 +7646,12 @@
        {
         "category": "commission",
         "label": "Commission",
-        "text": "(USD 0.07 round turn)"
+        "text": "MetaTrader4 Raw Spread Commission Rates"
        },
        {
         "category": "commission",
         "label": "Commission",
-        "text": "(EUR 0.07 round turn)"
+        "text": "(USD 0.07 round turn)"
        }
       ],
       "sources": [
