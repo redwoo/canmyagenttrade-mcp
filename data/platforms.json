@@ -204,15 +204,21 @@
     "changes": 0,
     "checked": "2026-12-10",
     "countries": [
-     "GLOBAL"
+     "GLOBAL",
+     "SG"
     ],
     "documented": true,
-    "note": "Recorded 10 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "note": "Recorded 20 fee line(s) from 2 source(s); markets: GLOBAL, SG.",
     "sources": [
      {
       "checked": "2026-12-10",
       "country": "GLOBAL",
       "url": "https://www.interactivebrokers.com/en/pricing/commissions-home.php"
+     },
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "url": "https://www.interactivebrokers.com.sg/en/pricing/commissions-home.php"
      }
     ],
     "url": "https://www.interactivebrokers.com/en/pricing/commissions-home.php"
@@ -376,14 +382,14 @@
     "checked": null,
     "countries": [],
     "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "note": "An official pricing or fee page is linked from the source docs.",
     "sources": [],
-    "url": "https://www.questrade.com"
+    "url": "https://www.questrade.com/pricing-fees"
    },
    "rate_limits": {
     "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
+    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
+    "source": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
    },
    "sandbox": {
     "documented": false,
@@ -575,15 +581,21 @@
     "changes": 0,
     "checked": "2026-12-10",
     "countries": [
-     "US"
+     "US",
+     "SG"
     ],
     "documented": true,
-    "note": "Recorded 3 fee line(s) from 1 source(s); markets: US.",
+    "note": "Recorded 6 fee line(s) from 2 source(s); markets: US, SG.",
     "sources": [
      {
       "checked": "2026-12-10",
       "country": "US",
       "url": "https://www.webull.com/pricing"
+     },
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "url": "https://www.webull.com.sg/pricing"
      }
     ],
     "url": "https://www.webull.com/pricing"
@@ -1555,12 +1567,20 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "sources": [],
-    "url": "https://open.longbridge.com/pricing"
+    "checked": "2026-12-10",
+    "countries": [
+     "SG"
+    ],
+    "documented": true,
+    "note": "Recorded 10 fee line(s) from 1 source(s); markets: SG.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "url": "https://www.longbridge.com/sg/pricing"
+     }
+    ],
+    "url": "https://www.longbridge.com/sg/pricing"
    },
    "rate_limits": {
     "documented": false,
@@ -2540,12 +2560,20 @@
    "checked": "2026-12-10",
    "fees": {
     "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "sources": [],
-    "url": "https://www.moomoo.com"
+    "checked": "2026-12-10",
+    "countries": [
+     "SG"
+    ],
+    "documented": true,
+    "note": "Recorded 10 fee line(s) from 1 source(s); markets: SG.",
+    "sources": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "url": "https://www.moomoo.com/sg/learn/moomoo-singapore-fees-and-pricing"
+     }
+    ],
+    "url": "https://www.moomoo.com/sg/learn/moomoo-singapore-fees-and-pricing"
    },
    "rate_limits": {
     "documented": false,
@@ -4868,16 +4896,170 @@
    "sources": [
     "https://github.com/krakenfx/kraken-cli",
     "https://github.com/krakenfx/kraken-cli",
-    "https://docs.kraken.com"
+    "https://docs.kraken.com",
+    "https://raw.githubusercontent.com/krakenfx/kraken-cli/main/agents/tool-catalog.json"
    ],
    "tools": {
     "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
+    "checked": "2026-12-10",
+    "count": 152,
+    "names": [
+     "kraken_assets",
+     "kraken_auth_show",
+     "kraken_auth_test",
+     "kraken_balance",
+     "kraken_closed_orders",
+     "kraken_credit_lines",
+     "kraken_deposit_addresses",
+     "kraken_deposit_methods",
+     "kraken_deposit_status",
+     "kraken_earn_allocate",
+     "kraken_earn_allocate_status",
+     "kraken_earn_allocations",
+     "kraken_earn_deallocate",
+     "kraken_earn_deallocate_status",
+     "kraken_earn_strategies",
+     "kraken_explain_pnl",
+     "kraken_export_delete",
+     "kraken_export_report",
+     "kraken_export_retrieve",
+     "kraken_export_status",
+     "kraken_extended_balance",
+     "kraken_feedback",
+     "kraken_futures_accounts",
+     "kraken_futures_assignment_programs",
+     "kraken_futures_batch_order",
+     "kraken_futures_cancel",
+     "kraken_futures_cancel_after",
+     "kraken_futures_cancel_all",
+     "kraken_futures_edit_order",
+     "kraken_futures_fee_schedule_volumes",
+     "kraken_futures_feeschedules",
+     "kraken_futures_fills",
+     "kraken_futures_historical_funding_rates",
+     "kraken_futures_history",
+     "kraken_futures_history_account_log_csv",
+     "kraken_futures_history_executions",
+     "kraken_futures_history_orders",
+     "kraken_futures_history_triggers",
+     "kraken_futures_instrument_status",
+     "kraken_futures_instruments",
+     "kraken_futures_leverage",
+     "kraken_futures_notifications",
+     "kraken_futures_open_orders",
+     "kraken_futures_order_buy",
+     "kraken_futures_order_sell",
+     "kraken_futures_order_status",
+     "kraken_futures_orderbook",
+     "kraken_futures_paper_balance",
+     "kraken_futures_paper_batch_order",
+     "kraken_futures_paper_buy",
+     "kraken_futures_paper_cancel",
+     "kraken_futures_paper_cancel_all",
+     "kraken_futures_paper_edit_order",
+     "kraken_futures_paper_fills",
+     "kraken_futures_paper_history",
+     "kraken_futures_paper_init",
+     "kraken_futures_paper_leverage",
+     "kraken_futures_paper_order_status",
+     "kraken_futures_paper_orders",
+     "kraken_futures_paper_positions",
+     "kraken_futures_paper_reset",
+     "kraken_futures_paper_sell",
+     "kraken_futures_paper_set_leverage",
+     "kraken_futures_paper_status",
+     "kraken_futures_pnl_preferences",
+     "kraken_futures_positions",
+     "kraken_futures_set_leverage",
+     "kraken_futures_set_pnl_preference",
+     "kraken_futures_set_subaccount_status",
+     "kraken_futures_subaccount_status",
+     "kraken_futures_subaccounts",
+     "kraken_futures_ticker",
+     "kraken_futures_tickers",
+     "kraken_futures_trading_instruments",
+     "kraken_futures_transfer",
+     "kraken_futures_transfers",
+     "kraken_futures_unwind_queue",
+     "kraken_futures_wallet_transfer",
+     "kraken_lab_compare",
+     "kraken_lab_curve",
+     "kraken_lab_new",
+     "kraken_lab_next",
+     "kraken_lab_score",
+     "kraken_lab_show",
+     "kraken_ledgers",
+     "kraken_ohlc",
+     "kraken_open_orders",
+     "kraken_order_amend",
+     "kraken_order_batch",
+     "kraken_order_buy",
+     "kraken_order_cancel",
+     "kraken_order_cancel_after",
+     "kraken_order_cancel_all",
+     "kraken_order_cancel_batch",
+     "kraken_order_edit",
+     "kraken_order_sell",
+     "kraken_orderbook",
+     "kraken_orderbook_grouped",
+     "kraken_orderbook_l3",
+     "kraken_pairs",
+     "kraken_paper_balance",
+     "kraken_paper_buy",
+     "kraken_paper_cancel",
+     "kraken_paper_cancel_all",
+     "kraken_paper_history",
+     "kraken_paper_init",
+     "kraken_paper_orders",
+     "kraken_paper_reset",
+     "kraken_paper_sell",
+     "kraken_paper_status",
+     "kraken_plugin_init",
+     "kraken_plugin_list",
+     "kraken_positions",
+     "kraken_query_ledgers",
+     "kraken_query_orders",
+     "kraken_query_trades",
+     "kraken_recipe_create",
+     "kraken_recipe_list",
+     "kraken_recipe_show",
+     "kraken_server_time",
+     "kraken_session_decisions",
+     "kraken_session_list",
+     "kraken_session_note",
+     "kraken_session_show",
+     "kraken_session_state_get",
+     "kraken_session_state_set",
+     "kraken_session_stop",
+     "kraken_spreads",
+     "kraken_status",
+     "kraken_subaccount_create",
+     "kraken_subaccount_transfer",
+     "kraken_tape_list",
+     "kraken_ticker",
+     "kraken_trade_balance",
+     "kraken_trades",
+     "kraken_trades_history",
+     "kraken_volume",
+     "kraken_wallet_transfer",
+     "kraken_withdraw",
+     "kraken_withdrawal_addresses",
+     "kraken_withdrawal_cancel",
+     "kraken_withdrawal_info",
+     "kraken_withdrawal_methods",
+     "kraken_withdrawal_status",
+     "kraken_workspace_balance",
+     "kraken_workspace_create",
+     "kraken_workspace_list",
+     "kraken_workspace_promote",
+     "kraken_workspace_report",
+     "kraken_workspace_reset",
+     "kraken_workspace_show",
+     "kraken_workspace_status"
+    ],
+    "note": "Tool names aggregated from the official repository README; not executed by us.",
     "source": "https://github.com/krakenfx/kraken-cli",
-    "status": "unknown"
+    "status": "aggregated"
    }
   },
   "products": [
