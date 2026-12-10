@@ -209,6 +209,62 @@
     ],
     "documented": true,
     "note": "Recorded 20 fee line(s) from 2 source(s); markets: GLOBAL, SG.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "$0 commissions"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Fixed, Tiered and $0 Commissions"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "\"Fee waived\" program with over 150 ETFs"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Online Broker Reviews, January 28, 2026. \"The industry’s cost leader: Interactive Brokers continues to set the benchmark for cost efficiency, offering margin rates and high yields on idle cash that consistently outperform the competition.\""
+       }
+      ],
+      "url": "https://www.interactivebrokers.com/en/pricing/commissions-home.php"
+     },
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "items": [
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "Trade with low 0.03% FX rates + Earn up to 3.38% on cash"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "$0 commissions available for US stocks and ETFs"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "USD 0.0005 to USD 0.0035"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Online Broker Reviews, January 28, 2026. \"The industry’s cost leader: Interactive Brokers continues to set the benchmark for cost efficiency, offering margin rates and high yields on idle cash that consistently outperform the competition.\""
+       }
+      ],
+      "url": "https://www.interactivebrokers.com.sg/en/pricing/commissions-home.php"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -383,6 +439,7 @@
     "countries": [],
     "documented": false,
     "note": "An official pricing or fee page is linked from the source docs.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.questrade.com/pricing-fees"
    },
@@ -586,6 +643,47 @@
     ],
     "documented": true,
     "note": "Recorded 6 fee line(s) from 2 source(s); markets: US, SG.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "items": [
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "Webull believes that technology empowers traders to be more profitable, thereby enhancing our clients' economic freedom. Technology also enables us to provide transparent and straightforward prices with 0 commission trades and no deposit minimums."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "$0.0002 per share (maximum 5% charge of principal value)"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Minimum Overnight Interest Rate: 15%"
+       }
+      ],
+      "url": "https://www.webull.com/pricing"
+     },
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Truly $0 fees for US Stocks & ETFs"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "(Min. SGD 0.80)"
+       }
+      ],
+      "url": "https://www.webull.com.sg/pricing"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -794,6 +892,40 @@
     ],
     "documented": true,
     "note": "Recorded 10 fee line(s) from 1 source(s); markets: US.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "FINRA charges this fee to brokerage firms like Robinhood to recover the costs of supervising and regulating these firms. We pass this fee to our customers, except for sales of 50 shares or less."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "(options sells). This fee is rounded to the nearest penny, which will be no greater than $9.79 per trade. Keep in mind, you may be charged more than the $9.79 fee because the fee limit is based on the execution of your order, which can occur with multiple trades."
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "The trading activity fee (TAF) is temporarily paused from October 1, 2026, through December 31, 2026 per FINRA. No TAF will be charged during this period."
+       },
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "American depositary receipts (ADRs) are certificates that represent foreign stocks that you can trade on US stock markets. The banks issuing these certificates may charge custodial fees that typically range from $0.01-$0.03 per share."
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "The OCC also charges a clearing fee for their central counterparty clearing and settlement services to 16 exchanges."
+       }
+      ],
+      "url": "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -988,6 +1120,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://public.com"
    },
@@ -1178,6 +1311,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://alpaca.markets"
    },
@@ -1403,6 +1537,25 @@
     ],
     "documented": true,
     "note": "Recorded 10 fee line(s) from 1 source(s); markets: IN.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "IN",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Flat ₹ 20 or 0.03% (whichever is lower) per executed order on"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "₹ 0 commissions & DP charges."
+       }
+      ],
+      "url": "https://zerodha.com/charges/"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -1573,6 +1726,25 @@
     ],
     "documented": true,
     "note": "Recorded 10 fee line(s) from 1 source(s); markets: SG.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Longbridge Singapore Fees and Pricing | Enjoy $0 Commission"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Min. SGD 0.99/Order"
+       }
+      ],
+      "url": "https://www.longbridge.com/sg/pricing"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -1805,6 +1977,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://tradier.com"
    },
@@ -1968,6 +2141,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.etoro.com"
    },
@@ -2126,6 +2300,20 @@
     ],
     "documented": true,
     "note": "Recorded 1 fee line(s) from 1 source(s); markets: US.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "US",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Base Rate – 3.25%"
+       }
+      ],
+      "url": "https://tastytrade.com/pricing/"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -2349,6 +2537,35 @@
     ],
     "documented": true,
     "note": "Recorded 10 fee line(s) from 1 source(s); markets: SG.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "0 commission on Fractional Shares"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "USD 0.005 / Share"
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Trade <1 share, Commission waived, Platform Fee is 1% of Trade Value, capped at $1."
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Trade ≥1 shares, Commission and Platform Fee are charged based on the Standard US Stocks & ETFs trading fees."
+       }
+      ],
+      "url": "https://www.tigerbrokers.com.sg/commissions"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -2566,6 +2783,35 @@
     ],
     "documented": true,
     "note": "Recorded 10 fee line(s) from 1 source(s); markets: SG.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "SG",
+      "items": [
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "How Much is Moomoo Singapore Brokerage Fees [Feb. 2026 Update]"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "1 Year Commission-Free. T&Cs apply."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "0.03% * Transaction amount, min S$0.99 / Order"
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "Trade in sizes of less than one share, there's no commission. The platform fees are 0.99% of the transaction amount, with a cap of $0.99 per order."
+       }
+      ],
+      "url": "https://www.moomoo.com/sg/learn/moomoo-singapore-fees-and-pricing"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -2733,6 +2979,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.schwab.com"
    },
@@ -2894,6 +3141,25 @@
     ],
     "documented": true,
     "note": "Recorded 3 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "66% of retail investor accounts lose money when trading CFDs with this provider."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Clients with over EUR 5 million in assets or EUR 200 million in annual trading volume may qualify for personalised service and a dedicated relationship manager. Minimum requirements may vary by region."
+       }
+      ],
+      "url": "https://www.home.saxo/rates-and-conditions"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -3127,6 +3393,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.trading212.com"
    },
@@ -3249,6 +3516,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.firstrade.com"
    },
@@ -3400,6 +3668,7 @@
     "countries": [],
     "documented": false,
     "note": "An official pricing or fee page is linked from the source docs.",
+    "schedule": [],
     "sources": [],
     "url": "https://sg.usmartsecurities.com/pricing"
    },
@@ -3524,6 +3793,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://endowus.com"
    },
@@ -3705,6 +3975,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.binance.com"
    },
@@ -3903,6 +4174,7 @@
     "countries": [],
     "documented": false,
     "note": "An official pricing or fee page is linked from the source docs.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.okx.com/en-sg/trade-convert#from-page=navigation&amp;from-action=web_header"
    },
@@ -4050,6 +4322,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.gemini.com"
    },
@@ -4195,6 +4468,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://crypto.com"
    },
@@ -4352,6 +4626,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.coinbase.com"
    },
@@ -4548,6 +4823,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.bitget.com"
    },
@@ -4707,6 +4983,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.bybit.com"
    },
@@ -4873,6 +5150,30 @@
     ],
     "documented": true,
     "note": "Recorded 9 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Fees as low as 0%"
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": ": Kraken charges a 1% trading fee on instant and recurring trades and a 1.5% fee on custom orders. Small instant trades carry a fee of up to $2 instead of the 1% fee. All trading fees are waived for Kraken+ members on trading volume up to $10,000 per month (details below)."
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "1 Other fees may apply"
+       }
+      ],
+      "url": "https://www.kraken.com/features/fee-schedule"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -5213,6 +5514,20 @@
     ],
     "documented": true,
     "note": "Recorded 1 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Earn 10% APR"
+       }
+      ],
+      "url": "https://www.gate.com/fee"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -5419,6 +5734,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.mexc.com"
    },
@@ -5589,6 +5905,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.kucoin.com"
    },
@@ -5740,6 +6057,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://hyperliquid.xyz"
    },
@@ -5919,6 +6237,7 @@
     "countries": [],
     "documented": false,
     "note": "An official pricing or fee page is linked from the source docs.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.bitstamp.net/api/#tag/Fees"
    },
@@ -6083,6 +6402,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://metamask.io"
    },
@@ -6236,6 +6556,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://phantom.com"
    },
@@ -6419,6 +6740,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.ig.com"
    },
@@ -6592,6 +6914,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.oanda.com"
    },
@@ -6725,6 +7048,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.forex.com"
    },
@@ -6879,6 +7203,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://pepperstone.com"
    },
@@ -7046,6 +7371,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.icmarkets.com"
    },
@@ -7236,6 +7562,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://ctrader.com"
    },
@@ -7374,6 +7701,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.cmcmarkets.com"
    },
@@ -7502,6 +7830,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.plus500.com"
    },
@@ -7632,6 +7961,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.xtb.com"
    },
@@ -7799,6 +8129,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://capital.com"
    },
@@ -7948,6 +8279,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.fxcm.com"
    },
@@ -8129,6 +8461,35 @@
     ],
     "documented": true,
     "note": "Recorded 8 fee line(s) from 1 source(s); markets: GLOBAL.",
+    "schedule": [
+     {
+      "checked": "2026-12-10",
+      "country": "GLOBAL",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Experience advanced trading technology, $10 day trading margins, and low commissions — all with the #1 rated futures broker*."
+       },
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "Intraday margins from $10 on E-Nanos and $50 on select Micro E-minis."
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "your account must meet the initial margin requirements 15 minutes prior to the session close"
+       },
+       {
+        "category": "other",
+        "label": "Other",
+        "text": "Early closes due to holidays are common & Intraday margin is not extended through the holiday trading halt. All positions must satisfy the Initial Margin rates set by the exchanges 15 minutes prior to the early close."
+       }
+      ],
+      "url": "https://ninjatrader.com/pricing/"
+     }
+    ],
     "sources": [
      {
       "checked": "2026-12-10",
@@ -8317,6 +8678,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.tradestation.com"
    },
@@ -8467,6 +8829,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.tradovate.com"
    },
@@ -8614,6 +8977,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.ampfutures.com"
    },
@@ -8767,6 +9131,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://kalshi.com"
    },
@@ -8952,6 +9317,7 @@
     "countries": [],
     "documented": false,
     "note": "An official pricing or fee page is linked from the source docs.",
+    "schedule": [],
     "sources": [],
     "url": "https://docs.polymarket.com/trading/fees"
    },
@@ -9092,6 +9458,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://us.etrade.com"
    },
@@ -9237,6 +9604,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.ally.com/invest/"
    },
@@ -9362,6 +9730,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.fidelity.com"
    },
@@ -9497,6 +9866,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.sofi.com/invest/"
    },
@@ -9624,6 +9994,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://hellostake.com"
    },
@@ -9748,6 +10119,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.rakuten-sec.co.jp"
    },
@@ -9876,6 +10248,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.sbisec.co.jp"
    },
@@ -10004,6 +10377,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.monex.co.jp"
    },
@@ -10133,6 +10507,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.dbsvickers.com"
    },
@@ -10258,6 +10633,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.syfe.com"
    },
@@ -10383,6 +10759,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.phillipnova.com.sg"
    },
@@ -10523,6 +10900,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.degiro.com"
    },
@@ -10673,6 +11051,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://traderepublic.com"
    },
@@ -10814,6 +11193,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.scalable.capital"
    },
@@ -10952,6 +11332,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.revolut.com"
    },
@@ -11078,6 +11459,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.hl.co.uk"
    },
@@ -11213,6 +11595,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.swissquote.com"
    },
@@ -11354,6 +11737,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.nordnet.se"
    },
@@ -11499,6 +11883,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://admiralmarkets.com"
    },
@@ -11625,6 +12010,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.avatrade.com"
    },
@@ -11759,6 +12145,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.exness.com"
    },
@@ -11884,6 +12271,7 @@
     "countries": [],
     "documented": false,
     "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
+    "schedule": [],
     "sources": [],
     "url": "https://www.fpmarkets.com"
    },
