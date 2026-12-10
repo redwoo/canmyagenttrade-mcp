@@ -212,57 +212,70 @@
     "schedule": [
      {
       "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$0 commissions"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Fixed, Tiered and $0 Commissions"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "\"Fee waived\" program with over 150 ETFs"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Online Broker Reviews, January 28, 2026. \"The industry’s cost leader: Interactive Brokers continues to set the benchmark for cost efficiency, offering margin rates and high yields on idle cash that consistently outperform the competition.\""
-       }
-      ],
-      "url": "https://www.interactivebrokers.com/en/pricing/commissions-home.php"
-     },
-     {
-      "checked": "2026-12-10",
       "country": "SG",
       "items": [
        {
+        "category": "commission",
+        "label": "Commission",
+        "text": "US stocks: USD 0.005/share fixed (min USD 1.00) or USD 0.0035/share tiered at monthly volume up to 300,000 shares (min USD 0.35); tiered commissions are capped at 0.5% of trade value. IBKR Lite is US-resident only."
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "No platform, custody or inactivity fee on the standard commission schedule."
+       },
+       {
         "category": "fx",
         "label": "FX conversion",
-        "text": "Trade with low 0.03% FX rates + Earn up to 3.38% on cash"
+        "text": "0.20 bp (0.002%) of trade value at monthly volume up to USD 1B, min USD 2.00 (Tier I); lower tiers above USD 1B. The spread is separate."
        },
        {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$0 commissions available for US stocks and ETFs"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "USD 0.0005 to USD 0.0035"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Online Broker Reviews, January 28, 2026. \"The industry’s cost leader: Interactive Brokers continues to set the benchmark for cost efficiency, offering margin rates and high yields on idle cash that consistently outperform the competition.\""
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "SGD deposits by bank wire, FAST, MEPS or local transfer. Deposits are generally free; withdrawal fees are pass-through and may apply."
        }
       ],
+      "sources": [
+       "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
+       "https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php",
+       "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+       "https://www.interactivebrokers.com/support/faq/content/fund-ibkr-singapore-account-118730188",
+       "https://www.interactivebrokers.com/support/faq/articles/614719343"
+      ],
       "url": "https://www.interactivebrokers.com.sg/en/pricing/commissions-home.php"
+     },
+     {
+      "checked": "2026-12-10",
+      "country": "TW",
+      "items": [
+       {
+        "category": "commission",
+        "label": "Commission",
+        "text": "US stocks: USD 0.005/share fixed (min USD 1.00) or USD 0.0035/share tiered at monthly volume up to 300,000 shares (min USD 0.35); tiered commissions are capped at 0.5% of trade value. IBKR Lite is US-resident only."
+       },
+       {
+        "category": "platform",
+        "label": "Platform / custody",
+        "text": "No platform, custody or inactivity fee on the standard commission schedule."
+       },
+       {
+        "category": "fx",
+        "label": "FX conversion",
+        "text": "0.20 bp (0.002%) of trade value at monthly volume up to USD 1B, min USD 2.00 (Tier I); lower tiers above USD 1B. The spread is separate."
+       },
+       {
+        "category": "funding",
+        "label": "Deposit / withdrawal",
+        "text": "TWD is not a supported currency; fund by bank wire in a supported currency. Deposits are generally free; withdrawal fees are pass-through and may apply."
+       }
+      ],
+      "sources": [
+       "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
+       "https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php",
+       "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+       "https://www.interactivebrokers.com/support/faq/content/transfer-funds-ibkr-taiwan-account-1128477515"
+      ],
+      "url": "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php"
      }
     ],
     "sources": [
@@ -664,6 +677,9 @@
         "text": "Minimum Overnight Interest Rate: 15%"
        }
       ],
+      "sources": [
+       "https://www.webull.com/pricing"
+      ],
       "url": "https://www.webull.com/pricing"
      },
      {
@@ -680,6 +696,9 @@
         "label": "Commission",
         "text": "(Min. SGD 0.80)"
        }
+      ],
+      "sources": [
+       "https://www.webull.com.sg/pricing"
       ],
       "url": "https://www.webull.com.sg/pricing"
      }
@@ -922,6 +941,9 @@
         "label": "Other",
         "text": "The OCC also charges a clearing fee for their central counterparty clearing and settlement services to 16 exchanges."
        }
+      ],
+      "sources": [
+       "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/"
       ],
       "url": "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/"
      }
@@ -1553,6 +1575,9 @@
         "text": "₹ 0 commissions & DP charges."
        }
       ],
+      "sources": [
+       "https://zerodha.com/charges/"
+      ],
       "url": "https://zerodha.com/charges/"
      }
     ],
@@ -1741,6 +1766,9 @@
         "label": "Commission",
         "text": "Min. SGD 0.99/Order"
        }
+      ],
+      "sources": [
+       "https://www.longbridge.com/sg/pricing"
       ],
       "url": "https://www.longbridge.com/sg/pricing"
      }
@@ -2311,6 +2339,9 @@
         "text": "Base Rate – 3.25%"
        }
       ],
+      "sources": [
+       "https://tastytrade.com/pricing/"
+      ],
       "url": "https://tastytrade.com/pricing/"
      }
     ],
@@ -2563,6 +2594,9 @@
         "text": "Trade ≥1 shares, Commission and Platform Fee are charged based on the Standard US Stocks & ETFs trading fees."
        }
       ],
+      "sources": [
+       "https://www.tigerbrokers.com.sg/commissions"
+      ],
       "url": "https://www.tigerbrokers.com.sg/commissions"
      }
     ],
@@ -2808,6 +2842,9 @@
         "label": "Platform / custody",
         "text": "Trade in sizes of less than one share, there's no commission. The platform fees are 0.99% of the transaction amount, with a cap of $0.99 per order."
        }
+      ],
+      "sources": [
+       "https://www.moomoo.com/sg/learn/moomoo-singapore-fees-and-pricing"
       ],
       "url": "https://www.moomoo.com/sg/learn/moomoo-singapore-fees-and-pricing"
      }
@@ -3156,6 +3193,9 @@
         "label": "Commission",
         "text": "Clients with over EUR 5 million in assets or EUR 200 million in annual trading volume may qualify for personalised service and a dedicated relationship manager. Minimum requirements may vary by region."
        }
+      ],
+      "sources": [
+       "https://www.home.saxo/rates-and-conditions"
       ],
       "url": "https://www.home.saxo/rates-and-conditions"
      }
@@ -5171,6 +5211,9 @@
         "text": "1 Other fees may apply"
        }
       ],
+      "sources": [
+       "https://www.kraken.com/features/fee-schedule"
+      ],
       "url": "https://www.kraken.com/features/fee-schedule"
      }
     ],
@@ -5524,6 +5567,9 @@
         "label": "Commission",
         "text": "Earn 10% APR"
        }
+      ],
+      "sources": [
+       "https://www.gate.com/fee"
       ],
       "url": "https://www.gate.com/fee"
      }
@@ -8486,6 +8532,9 @@
         "label": "Other",
         "text": "Early closes due to holidays are common & Intraday margin is not extended through the holiday trading halt. All positions must satisfy the Initial Margin rates set by the exchanges 15 minutes prior to the early close."
        }
+      ],
+      "sources": [
+       "https://ninjatrader.com/pricing/"
       ],
       "url": "https://ninjatrader.com/pricing/"
      }
