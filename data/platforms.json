@@ -193,129 +193,6 @@
   "levelWhy": "Listed in the Claude connector directory with account, market-data and order-instruction tools; OAuth sign-in.",
   "mcp": "remote",
   "name": "Interactive Brokers",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL",
-     "SG"
-    ],
-    "documented": true,
-    "note": "Recorded 30 fee line(s) from 2 source(s); markets: GLOBAL, SG.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "US stocks: USD 0.005/share fixed (min USD 1.00) or USD 0.0035/share tiered at monthly volume up to 300,000 shares (min USD 0.35); tiered commissions are capped at 0.5% of trade value. IBKR Lite is US-resident only."
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "No platform, custody or inactivity fee on the standard commission schedule."
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "0.20 bp (0.002%) of trade value at monthly volume up to USD 1B, min USD 2.00 (Tier I); lower tiers above USD 1B. The spread is separate."
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "SGD deposits by bank wire, FAST, MEPS or local transfer. Deposits are generally free; withdrawal fees are pass-through and may apply."
-       }
-      ],
-      "sources": [
-       "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
-       "https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php",
-       "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
-       "https://www.interactivebrokers.com/support/faq/content/fund-ibkr-singapore-account-118730188",
-       "https://www.interactivebrokers.com/support/faq/articles/614719343"
-      ],
-      "url": "https://www.interactivebrokers.com.sg/en/pricing/commissions-home.php"
-     },
-     {
-      "checked": "2026-12-10",
-      "country": "TW",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "US stocks: USD 0.005/share fixed (min USD 1.00) or USD 0.0035/share tiered at monthly volume up to 300,000 shares (min USD 0.35); tiered commissions are capped at 0.5% of trade value. IBKR Lite is US-resident only."
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "No platform, custody or inactivity fee on the standard commission schedule."
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "0.20 bp (0.002%) of trade value at monthly volume up to USD 1B, min USD 2.00 (Tier I); lower tiers above USD 1B. The spread is separate."
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "TWD is not a supported currency; fund by bank wire in a supported currency. Deposits are generally free; withdrawal fees are pass-through and may apply."
-       }
-      ],
-      "sources": [
-       "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
-       "https://www.interactivebrokers.com/en/pricing/commissions-spot-currencies.php",
-       "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
-       "https://www.interactivebrokers.com/support/faq/content/transfer-funds-ibkr-taiwan-account-1128477515"
-      ],
-      "url": "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://www.interactivebrokers.com/en/pricing/commissions-home.php"
-     },
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "url": "https://www.interactivebrokers.com.sg/en/pricing/commissions-home.php"
-     }
-    ],
-    "url": "https://www.interactivebrokers.com/en/pricing/commissions-home.php"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
-   "sources": [
-    "https://www.interactivebrokers.com/en/trading/ai-integrations.php"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -439,47 +316,6 @@
   "levelWhy": "Listed in the Claude connector directory with portfolio, market-data and order-instruction tools.",
   "mcp": "remote",
   "name": "Questrade",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.questrade.com/pricing-fees"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference",
-   "sources": [
-    "https://www.questrade.com/learning/using-questrade/questrade-mcp-technical-reference"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -639,89 +475,6 @@
   "mcp": "local+remote",
   "mcpUrl": "https://api.webull.com/mcp",
   "name": "Webull",
-  "p0": {
-   "auth": [
-    "oauth",
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/webull-inc/webull-openapi-mcp/releases/tag/1.2.10",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "US"
-    ],
-    "documented": true,
-    "note": "Recorded 9 fee line(s) from 1 source(s); markets: US.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Low-Priced Securities (for transactions in excess of 100,000 shares priced under $1.00/ share) | $0.0002 per share (maximum 5% charge of principal value)"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$0.0002 per share (maximum 5% charge of principal value)"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Illiquidity Charge | Additional fees and interest may be charged for trading activity that triggers an NSCC illiquidity charge, as determined by the NSCC. Minimum Overnight Interest Rate: 15% Fee: $250"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Minimum Overnight Interest Rate: 15%"
-       }
-      ],
-      "sources": [
-       "https://www.webull.com/pricing"
-      ],
-      "url": "https://www.webull.com/pricing"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "url": "https://www.webull.com/pricing"
-     }
-    ],
-    "url": "https://www.webull.com/pricing"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": "https://api.webull.com/mcp"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://github.com/webull-inc/webull-openapi-mcp",
-   "sources": [
-    "https://github.com/webull-inc/webull-openapi-mcp",
-    "https://developer.webull.hk/apis/docs/AI-friendly-Resources/mcp/",
-    "https://github.com/webull-inc/webull-openapi-mcp"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": null,
-    "names": [],
-    "note": "HTTP 401: authentication required before tools/list.",
-    "source": "https://api.webull.com/mcp",
-    "status": "verified"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -875,48 +628,6 @@
   "mcp": "remote",
   "mcpUrl": "https://agent.robinhood.com/mcp/trading",
   "name": "Robinhood",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://robinhood.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": "https://agent.robinhood.com/mcp/trading"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/",
-   "sources": [
-    "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/",
-    "https://robinhood.com/us/en/support/articles/agentic-trading-overview/"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": null,
-    "names": [],
-    "note": "HTTP 401: authentication required before tools/list.",
-    "source": "https://agent.robinhood.com/mcp/trading",
-    "status": "verified"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -1064,88 +775,6 @@
   "levelWhy": "Listed in the Claude connector directory with portfolio, market data and trade preflight; execution not confirmed.",
   "mcp": "remote",
   "name": "Public",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": false,
-   "changelog_url": "https://github.com/PublicDotCom/publicdotcom-mcp-server/releases/tag/v0.11.0",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://public.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://github.com/PublicDotCom/publicdotcom-mcp-server",
-   "sources": [
-    "https://github.com/PublicDotCom/publicdotcom-mcp-server",
-    "https://public.com/api/docs/templates/hosted-mcp",
-    "https://public.com/api/docs/templates/perplexity-agent-skill"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": 38,
-    "names": [
-     "check_setup",
-     "get_accounts",
-     "get_portfolio",
-     "get_orders",
-     "get_order",
-     "search_orders",
-     "get_history",
-     "get_quotes",
-     "get_price_history",
-     "get_instrument",
-     "get_all_instruments",
-     "search_bonds",
-     "get_bond_details",
-     "get_option_expirations",
-     "get_option_chain",
-     "get_option_greeks",
-     "get_option_greek",
-     "get_tax_lots",
-     "get_tax_lots_for_symbol",
-     "get_tax_lots_csv",
-     "get_strategy_quote",
-     "get_event_categories",
-     "get_event_summary",
-     "get_event_details",
-     "get_event_contract_bars",
-     "get_current_event",
-     "wait_for_settlement",
-     "place_order",
-     "place_multileg_order",
-     "place_call_credit_spread",
-     "place_call_debit_spread",
-     "place_put_credit_spread",
-     "place_put_debit_spread",
-     "place_short_order",
-     "cancel_order",
-     "cancel_and_replace_order",
-     "stop_loss_stop_price",
-     "stop_loss_limit_price"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/PublicDotCom/publicdotcom-mcp-server",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -1255,109 +884,6 @@
   "mcp": "local",
   "mcpUrl": "https://github.com/alpacahq/alpaca-mcp-server",
   "name": "Alpaca",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/alpacahq/alpaca-mcp-server/releases/tag/v2.4.1",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://alpaca.markets"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/alpacahq/alpaca-mcp-server",
-   "sources": [
-    "https://github.com/alpacahq/alpaca-mcp-server",
-    "https://github.com/alpacahq/alpaca-mcp-server"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": "2026-12-10",
-    "count": 60,
-    "names": [
-     "get_account_info",
-     "get_account_config",
-     "update_account_config",
-     "get_portfolio_history",
-     "get_account_activities",
-     "get_account_activities_by_type",
-     "get_orders",
-     "cancel_all_orders",
-     "place_stock_order",
-     "place_crypto_order",
-     "place_option_order",
-     "get_all_positions",
-     "get_open_position",
-     "close_position",
-     "close_all_positions",
-     "create_watchlist",
-     "get_watchlists",
-     "get_all_assets",
-     "get_asset",
-     "get_option_contracts",
-     "get_option_contract",
-     "get_calendar",
-     "get_clock",
-     "get_corporate_action_announcements",
-     "get_corporate_action_announcement",
-     "get_stock_bars",
-     "get_stock_quotes",
-     "get_stock_trades",
-     "get_stock_latest_bar",
-     "get_stock_latest_quote",
-     "get_stock_latest_trade",
-     "get_stock_snapshot",
-     "get_most_active_stocks",
-     "get_market_movers",
-     "get_crypto_bars",
-     "get_crypto_quotes",
-     "get_crypto_trades",
-     "get_crypto_latest_bar",
-     "get_crypto_latest_quote",
-     "get_crypto_latest_trade",
-     "get_crypto_snapshot",
-     "get_crypto_latest_orderbook",
-     "get_option_bars",
-     "get_option_trades",
-     "get_option_latest_trade",
-     "get_option_latest_quote",
-     "get_option_snapshot",
-     "get_option_chain",
-     "get_option_exchange_codes",
-     "get_corporate_actions",
-     "get_news",
-     "get_fixed_income_latest_quotes",
-     "get_locates",
-     "create_locate",
-     "get_locate",
-     "get_locate_quotes",
-     "search_alpaca_docs",
-     "fetch_alpaca_doc",
-     "search_alpaca_api_specs",
-     "list_alpaca_api_endpoints"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/alpacahq/alpaca-mcp-server",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -1479,78 +1005,6 @@
   "mcp": "local+remote",
   "mcpUrl": "https://mcp.kite.trade/mcp",
   "name": "Zerodha",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": false,
-   "changelog_url": "https://github.com/zerodha/kite-mcp-server/releases/tag/v0.4.0-dev37",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "IN"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: IN.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "IN",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Brokerage | Zero Brokerage | 0.03% or Rs. 20/executed order whichever is lower | 0.03% or Rs. 20/executed order whichever is lower | Flat Rs. 20 per executed order"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "GST | 18% on (brokerage + SEBI charges + transaction charges) | 18% on (brokerage + SEBI charges + transaction charges) | 18% on (brokerage + SEBI charges + transaction charges) | 18% on (brokerage + SEBI charges + transaction charges)"
-       }
-      ],
-      "sources": [
-       "https://zerodha.com/charges/"
-      ],
-      "url": "https://zerodha.com/charges/"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "IN",
-      "url": "https://zerodha.com/charges/"
-     }
-    ],
-    "url": "https://zerodha.com/charges/"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": "https://mcp.kite.trade/mcp"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/zerodha/kite-mcp-server",
-   "sources": [
-    "https://github.com/zerodha/kite-mcp-server",
-    "https://kite.trade/docs/connect/v3/agent-setup/",
-    "https://github.com/zerodha/kite-mcp-server"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": null,
-    "names": [],
-    "note": "HTTP 401: bearer token required before tools/list.",
-    "source": "https://mcp.kite.trade/mcp",
-    "status": "verified"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -1670,87 +1124,6 @@
   "levelWhy": "Reported hosted MCP with OAuth 2.1 and an open-source server.",
   "mcp": "local+remote",
   "name": "Longbridge",
-  "p0": {
-   "auth": [
-    "oauth",
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://open.longbridge.com/docs/changelog",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "SG"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Commission | Lifetime Free* 0.03% * Trade Value Min. SGD 0.99/Order | Long Bridge Securities Pte. Ltd."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Commission | 0.03% * Trade Value Min. SGD 0.99/Order | Long Bridge Securities Pte. Ltd."
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Platform Fee Min. SGD 0.99/Order | 0.03 %"
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Platform Fee | 0.03% * Trade Value Min. SGD 0.99/Order | Long Bridge Securities Pte. Ltd."
-       }
-      ],
-      "sources": [
-       "https://www.longbridge.com/sg/pricing"
-      ],
-      "url": "https://www.longbridge.com/sg/pricing"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "url": "https://www.longbridge.com/sg/pricing"
-     }
-    ],
-    "url": "https://www.longbridge.com/sg/pricing"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://open.longbridge.com"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://open.longbridge.com",
-   "sources": [
-    "https://open.longbridge.com"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -1937,87 +1310,6 @@
   "levelWhy": "Reported hosted MCP with trading and a sandbox.",
   "mcp": "remote",
   "name": "Tradier",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Equity & ETF Options (per contract) | $0.35 | $0.00 | $0.00"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Index Options* (per contract) | $0.35 | $0.35 | $0.10"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Desktop App | - | Included | Included"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Web App | Included | Included | Included"
-       }
-      ],
-      "sources": [
-       "https://tradier.com/pricing"
-      ],
-      "url": "https://tradier.com/pricing"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://tradier.com/pricing"
-     }
-    ],
-    "url": "https://tradier.com/pricing"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://docs.tradier.com/",
-   "sources": [
-    "https://docs.tradier.com/",
-    "https://documentation.tradier.com"
-   ],
-   "tools": {
-    "access": "not-public",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No public tool list found.",
-    "source": "https://docs.tradier.com/",
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -2140,92 +1432,6 @@
   "levelWhy": "Reported public API with an MCP endpoint and demo/live separation.",
   "mcp": "remote",
   "name": "eToro",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://api-portal.etoro.com/changelog",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "A commission fee of $1 or $2 may apply when opening and closing a stock position, depending on your country of residence and the stock exchange on which the asset is traded."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$0-$10K | 1.00% | 0.95% | 0.90% | 0.85%"
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "Market spreads may be wider when trading in 24/5 mode outside regular market hours."
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "to external accounts, etoro charges a fixed $5 fee to cover some of the expenses involved in international money transfers."
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "Minimum withdrawal amount: $30 from a USD account, and no minimum from local currency accounts."
-       }
-      ],
-      "sources": [
-       "https://www.etoro.com/trading/fees/"
-      ],
-      "url": "https://www.etoro.com/trading/fees/"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://www.etoro.com/trading/fees/"
-     }
-    ],
-    "url": "https://www.etoro.com/trading/fees/"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://builders.etoro.com"
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://builders.etoro.com",
-   "sources": [
-    "https://builders.etoro.com",
-    "https://api-portal.etoro.com"
-   ],
-   "tools": {
-    "access": "not-public",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No public tool list found.",
-    "source": "https://builders.etoro.com",
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "etfs",
@@ -2341,74 +1547,6 @@
   "levelWhy": "Reported official self-hosted MCP with dry-run checks.",
   "mcp": "local",
   "name": "tastytrade",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/tastytrade/tastytrade-mcp/releases/tag/v1.1.1",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://tastytrade.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/tastytrade/tastytrade-mcp"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/tastytrade/tastytrade-mcp",
-   "sources": [
-    "https://github.com/tastytrade/tastytrade-mcp",
-    "https://github.com/tastytrade/tastytrade-mcp",
-    "https://developer.tastytrade.com"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": "2026-12-10",
-    "count": 24,
-    "names": [
-     "tastytrade_get_quote",
-     "tastytrade_get_quote_snapshot",
-     "tastytrade_get_market_metrics",
-     "tastytrade_get_historical_dividends",
-     "tastytrade_get_earnings_reports",
-     "tastytrade_get_net_liq_history",
-     "tastytrade_place_order",
-     "tastytrade_edit_order",
-     "tastytrade_replace_order",
-     "tastytrade_place_complex_order",
-     "tastytrade_edit_complex_order",
-     "tastytrade_cancel_order",
-     "tastytrade_cancel_complex_order",
-     "tastytrade_delete_quote_alert",
-     "tastytrade_update_watchlist",
-     "tastytrade_delete_watchlist",
-     "tastytrade_add_watchlist_symbol",
-     "tastytrade_remove_watchlist_symbol",
-     "tastytrade_get_accounts",
-     "tastytrade_get_balances",
-     "tastytrade_get_positions",
-     "tastytrade_get_option_chain_compact",
-     "tastytrade_get_live_orders",
-     "tastytrade_dry_run_order"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/tastytrade/tastytrade-mcp",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -2557,88 +1695,6 @@
   "levelWhy": "Reported official tigermcp package and agent skill over OpenAPI keys.",
   "mcp": "local",
   "name": "Tiger Brokers",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/tigerfintech/openapi-python-sdk/releases/tag/v3.9.5",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "SG"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Commission | USD 0.005 / Share Min. USD 0.99 / Order Max. 0.5% * Trade Value / Order | Tiger Brokers"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Commission | 0.03% * Trade Value Min. HKD 7 / Order | Tiger Brokers"
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Platform Fee | USD 0.005 / Share Min. USD 1 / Order Max. 0.5% * Trade Value / Order | Tiger Brokers"
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Charges for Fractional Shares Trading | Trade <1 share, Commission waived, Platform Fee is 1% of Trade Value, capped at $1. Trade ≥1 shares, Commission and Platform Fee are charged based on the Standard US Stocks & ETFs trading fees. | Tiger Brokers"
-       }
-      ],
-      "sources": [
-       "https://www.tigerbrokers.com.sg/commissions"
-      ],
-      "url": "https://www.tigerbrokers.com.sg/commissions"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "url": "https://www.tigerbrokers.com.sg/commissions"
-     }
-    ],
-    "url": "https://www.tigerbrokers.com.sg/commissions"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/tigerfintech/openapi-python-sdk",
-   "sources": [
-    "https://github.com/tigerfintech/openapi-python-sdk",
-    "https://github.com/tigerfintech/openapi-python-sdk",
-    "https://quant.itigerup.com/openapi/en/python/overview/introduction.html"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/tigerfintech/openapi-python-sdk",
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -2806,88 +1862,6 @@
   "levelWhy": "OpenAPI through the local OpenD gateway; MCP only from the community.",
   "mcp": "community",
   "name": "moomoo / Futu",
-  "p0": {
-   "auth": [
-    "local-gateway"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "SG"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Commission | 0.10% of transaction amount, with a minimum charge of SG$4.99 / HK$30 / US$4 per order | Moomoo SG"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Commission | $0% T&Cs apply."
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Platform Fees | 0.03% * Transaction amount, min S$0.99 / Order"
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Platform Fees | 0.12% of transaction amount, with a minimum charge of SG$4.99 / HK$30 / US$4 per order | Moomoo SG"
-       }
-      ],
-      "sources": [
-       "https://www.moomoo.com/sg/learn/moomoo-singapore-fees-and-pricing"
-      ],
-      "url": "https://www.moomoo.com/sg/learn/moomoo-singapore-fees-and-pricing"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "url": "https://www.moomoo.com/sg/learn/moomoo-singapore-fees-and-pricing"
-     }
-    ],
-    "url": "https://www.moomoo.com/sg/learn/moomoo-singapore-fees-and-pricing"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/MoomooOpen/moomoo-agent-hub"
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/MoomooOpen/moomoo-agent-hub",
-   "sources": [
-    "https://github.com/MoomooOpen/moomoo-agent-hub",
-    "https://github.com/MoomooOpen/moomoo-agent-hub",
-    "https://github.com/MoomooOpen/moomoo-agent-plugin"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/MoomooOpen/moomoo-agent-hub",
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -3007,78 +1981,6 @@
   "levelWhy": "Retail clients: Trader API plus community MCPs. The Claude directory listing is for advisors only.",
   "mcp": "community",
   "name": "Charles Schwab",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "US"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: US.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Listed Stocks and ETFs 1,2 | $0 online commission | $0 + $25 service charge"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Options 3,5 | $0 online base commission + $0.65 per contract fee 6 | $0.65 per contract + $25 service charge"
-       }
-      ],
-      "sources": [
-       "https://www.schwab.com/pricing"
-      ],
-      "url": "https://www.schwab.com/pricing"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "url": "https://www.schwab.com/pricing"
-     }
-    ],
-    "url": "https://www.schwab.com/pricing"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://github.com/sudowealth/schwab-mcp",
-   "sources": [
-    "https://github.com/sudowealth/schwab-mcp",
-    "https://developer.schwab.com",
-    "https://github.com/sudowealth/schwab-mcp"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/sudowealth/schwab-mcp",
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -3196,93 +2098,6 @@
   "levelWhy": "OpenAPI with OAuth; no MCP found.",
   "mcp": "none",
   "name": "Saxo",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Belgium | 0%"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Denmark and Greenland | 0%"
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "CEE countries | Stocks, ETFs/ETCs, and bonds | Residents of the Czech Republic and other CEE countries: 0% when securities lending is enabled. If securities lending is not enabled, custody fee by account tier: Classic 0.15%, Platinum 0.12%, VIP 0.09%"
-       },
-       {
-        "category": "platform",
-        "label": "Platform / custody",
-        "text": "Nordic countries | Stocks, ETFs/ETCs, and bonds | Residents of Faroe Islands, Norway, Sweden, Finland, and Iceland: 0.12% for Classic, Platinum, and VIP; no minimum monthly fee"
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "HKD | ACT/365 | HKD Overnight Deposit rate"
-       }
-      ],
-      "sources": [
-       "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule"
-      ],
-      "url": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule"
-     }
-    ],
-    "url": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/jgalea/saxo-mcp",
-   "sources": [
-    "https://github.com/jgalea/saxo-mcp",
-    "https://developer.saxo",
-    "https://github.com/jgalea/saxo-mcp"
-   ],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -3468,47 +2283,6 @@
   "levelWhy": "Beta REST API; community MCP only.",
   "mcp": "community",
   "name": "Trading 212",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.trading212.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://t212public-api-docs.redoc.ly/",
-   "sources": [
-    "https://t212public-api-docs.redoc.ly/"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://t212public-api-docs.redoc.ly/",
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "etfs",
@@ -3593,43 +2367,6 @@
   "levelWhy": "No official trading API found.",
   "mcp": "none",
   "name": "Firstrade",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.firstrade.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -3743,48 +2480,6 @@
   "levelWhy": "Open API for quotes and trading (application required); no MCP found.",
   "mcp": "none",
   "name": "uSMART SG",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://sg.usmartsecurities.com/pricing"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://api-doc.usmart.sg",
-   "sources": [
-    "https://api-doc.usmart.sg",
-    "https://sg.usmartsecurities.com/open-api"
-   ],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -3870,43 +2565,6 @@
   "levelWhy": "Managed portfolios for cash, CPF and SRS; no public trading API found.",
   "mcp": "none",
   "name": "Endowus",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://endowus.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "etfs"
   ],
@@ -4050,49 +2708,6 @@
   "mcp": "remote",
   "mcpUrl": "https://agent.binance.com/mcp/agentic",
   "name": "Binance",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/ccxt/ccxt/releases/tag/v4.5.97",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.binance.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/ccxt/ccxt"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://github.com/ccxt/ccxt",
-   "sources": [
-    "https://github.com/ccxt/ccxt",
-    "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic",
-    "https://github.com/ccxt/ccxt"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": null,
-    "names": [],
-    "note": "HTTP 401: authentication required before tools/list.",
-    "source": "https://agent.binance.com/mcp/agentic",
-    "status": "verified"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives"
@@ -4248,89 +2863,6 @@
   "mcp": "local+remote",
   "mcpUrl": "https://www.okx.com/learn/agent-trade-kit",
   "name": "OKX",
-  "p0": {
-   "auth": [
-    "api-key",
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "SG"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "-- | Regular user | 0 - 125,000 | / | 0 - 1,250,000 | 0.1000% | 0.2000% | 10,000,000"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Gold | VIP 1 | 125,001 - 250,000 | / | 1,250,001 - 6,250,000 | 0.0800% | 0.1250% | 24,000,000"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Type | Description"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Liquidation clearance fee | Sell options: 2.5% for BTC, 4% for ETH. Buy options (portfolio margin): 0.1% for BTC, 0.15% for ETH."
-       }
-      ],
-      "sources": [
-       "https://www.okx.com/fees"
-      ],
-      "url": "https://www.okx.com/fees"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "url": "https://www.okx.com/fees"
-     }
-    ],
-    "url": "https://www.okx.com/fees"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/okx/agent-trade-kit"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://github.com/okx/agent-trade-kit",
-   "sources": [
-    "https://github.com/okx/agent-trade-kit",
-    "https://www.okx.com/learn/agent-trade-kit",
-    "https://github.com/okx/agent-trade-kit"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -4436,47 +2968,6 @@
   "levelWhy": "Claude directory connector to trading accounts, described as read-only.",
   "mcp": "remote",
   "name": "Gemini (exchange)",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": false,
-   "changelog_url": "https://developer.gemini.com/changelog/revision-history",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.gemini.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://developer.gemini.com"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://developer.gemini.com",
-   "sources": [
-    "https://developer.gemini.com"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -4584,80 +3075,6 @@
   "levelWhy": "Claude directory connector for public market data only; no account access.",
   "mcp": "remote",
   "name": "Crypto.com",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Maker Fee | Taker Fee | Maker Fee\nZERO FEE | Taker Fee\n12% OFF"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Trading fee benefits are granted in the form of discounted fees, 0% Maker Fees, or Maker Fee rebates, depending on the CRO Balance amount."
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Trading fee rates are updated at 04:00 UTC daily based on the user's trading volume, maker activity, and CRO Balance amount."
-       }
-      ],
-      "sources": [
-       "https://crypto.com/exchange/document/fees-limits"
-      ],
-      "url": "https://crypto.com/exchange/document/fees-limits"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://crypto.com/exchange/document/fees-limits"
-     }
-    ],
-    "url": "https://crypto.com/exchange/document/fees-limits"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/crypto-com/crypto-agent-trading"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://github.com/crypto-com/crypto-agent-trading",
-   "sources": [
-    "https://github.com/crypto-com/crypto-agent-trading",
-    "https://github.com/crypto-com/crypto-agent-trading"
-   ],
-   "tools": {
-    "access": "not-public",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No public tool list found.",
-    "source": "https://github.com/crypto-com/crypto-agent-trading",
-    "status": "unknown"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -4773,50 +3190,6 @@
   "levelWhy": "Reported hosted MCP plus AgentKit; Coinbase originated the x402 payment protocol.",
   "mcp": "local+remote",
   "name": "Coinbase",
-  "p0": {
-   "auth": [
-    "oauth",
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/coinbase/agentkit/releases/tag/nightly-20250311",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.coinbase.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/coinbase/agentkit"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/coinbase/agentkit",
-   "sources": [
-    "https://github.com/coinbase/agentkit",
-    "https://github.com/coinbase/agentkit",
-    "https://docs.cdp.coinbase.com"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -4970,50 +3343,6 @@
   "levelWhy": "Reported hosted and local MCP (Agent Hub) with read-only mode.",
   "mcp": "local+remote",
   "name": "Bitget",
-  "p0": {
-   "auth": [
-    "oauth",
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.bitget.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/Bitget-AI/agent-mcp"
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/Bitget-AI/agent-mcp",
-   "sources": [
-    "https://github.com/Bitget-AI/agent-mcp",
-    "https://github.com/Bitget-AI/agent-mcp",
-    "https://github.com/Bitget-AI/agent_hub"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -5130,89 +3459,6 @@
   "levelWhy": "Reported official local MCP with AI sub-account keys.",
   "mcp": "local",
   "name": "Bybit",
-  "p0": {
-   "auth": [
-    "oauth",
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/bybit-exchange/trading-mcp/releases/tag/2.2.1",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "50% off"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Regular User 0.02% 0.055% 0% 0.0275% 0.04% 0.11% 0.04% 0.1%"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Fee Schedule"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "VIP Fees"
-       }
-      ],
-      "sources": [
-       "https://www.bybit.com/en/fee/futures"
-      ],
-      "url": "https://www.bybit.com/en/fee/futures"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://www.bybit.com/en/fee/futures"
-     }
-    ],
-    "url": "https://www.bybit.com/en/fee/futures"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/bybit-exchange/trading-mcp"
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/bybit-exchange/trading-mcp",
-   "sources": [
-    "https://github.com/bybit-exchange/trading-mcp",
-    "https://github.com/bybit-exchange/trading-mcp",
-    "https://bybit-exchange.github.io/docs/"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/bybit-exchange/trading-mcp",
-    "status": "unknown"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -5335,237 +3581,6 @@
   "levelWhy": "Reported official CLI with a local MCP mode and paper trading.",
   "mcp": "local",
   "name": "Kraken",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/krakenfx/kraken-cli/releases/tag/v0.5.1",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 9 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Flexible staking and Auto Earn on assets with an on-chain unbonding period and staked assets in our Rewards program is subject to a 30% commission."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Fees as low as 0%"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "1 Other fees may apply"
-       }
-      ],
-      "sources": [
-       "https://www.kraken.com/features/fee-schedule"
-      ],
-      "url": "https://www.kraken.com/features/fee-schedule"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://www.kraken.com/features/fee-schedule"
-     }
-    ],
-    "url": "https://www.kraken.com/features/fee-schedule"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/krakenfx/kraken-cli"
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/krakenfx/kraken-cli",
-   "sources": [
-    "https://github.com/krakenfx/kraken-cli",
-    "https://github.com/krakenfx/kraken-cli",
-    "https://docs.kraken.com",
-    "https://raw.githubusercontent.com/krakenfx/kraken-cli/main/agents/tool-catalog.json"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": "2026-12-10",
-    "count": 152,
-    "names": [
-     "kraken_assets",
-     "kraken_auth_show",
-     "kraken_auth_test",
-     "kraken_balance",
-     "kraken_closed_orders",
-     "kraken_credit_lines",
-     "kraken_deposit_addresses",
-     "kraken_deposit_methods",
-     "kraken_deposit_status",
-     "kraken_earn_allocate",
-     "kraken_earn_allocate_status",
-     "kraken_earn_allocations",
-     "kraken_earn_deallocate",
-     "kraken_earn_deallocate_status",
-     "kraken_earn_strategies",
-     "kraken_explain_pnl",
-     "kraken_export_delete",
-     "kraken_export_report",
-     "kraken_export_retrieve",
-     "kraken_export_status",
-     "kraken_extended_balance",
-     "kraken_feedback",
-     "kraken_futures_accounts",
-     "kraken_futures_assignment_programs",
-     "kraken_futures_batch_order",
-     "kraken_futures_cancel",
-     "kraken_futures_cancel_after",
-     "kraken_futures_cancel_all",
-     "kraken_futures_edit_order",
-     "kraken_futures_fee_schedule_volumes",
-     "kraken_futures_feeschedules",
-     "kraken_futures_fills",
-     "kraken_futures_historical_funding_rates",
-     "kraken_futures_history",
-     "kraken_futures_history_account_log_csv",
-     "kraken_futures_history_executions",
-     "kraken_futures_history_orders",
-     "kraken_futures_history_triggers",
-     "kraken_futures_instrument_status",
-     "kraken_futures_instruments",
-     "kraken_futures_leverage",
-     "kraken_futures_notifications",
-     "kraken_futures_open_orders",
-     "kraken_futures_order_buy",
-     "kraken_futures_order_sell",
-     "kraken_futures_order_status",
-     "kraken_futures_orderbook",
-     "kraken_futures_paper_balance",
-     "kraken_futures_paper_batch_order",
-     "kraken_futures_paper_buy",
-     "kraken_futures_paper_cancel",
-     "kraken_futures_paper_cancel_all",
-     "kraken_futures_paper_edit_order",
-     "kraken_futures_paper_fills",
-     "kraken_futures_paper_history",
-     "kraken_futures_paper_init",
-     "kraken_futures_paper_leverage",
-     "kraken_futures_paper_order_status",
-     "kraken_futures_paper_orders",
-     "kraken_futures_paper_positions",
-     "kraken_futures_paper_reset",
-     "kraken_futures_paper_sell",
-     "kraken_futures_paper_set_leverage",
-     "kraken_futures_paper_status",
-     "kraken_futures_pnl_preferences",
-     "kraken_futures_positions",
-     "kraken_futures_set_leverage",
-     "kraken_futures_set_pnl_preference",
-     "kraken_futures_set_subaccount_status",
-     "kraken_futures_subaccount_status",
-     "kraken_futures_subaccounts",
-     "kraken_futures_ticker",
-     "kraken_futures_tickers",
-     "kraken_futures_trading_instruments",
-     "kraken_futures_transfer",
-     "kraken_futures_transfers",
-     "kraken_futures_unwind_queue",
-     "kraken_futures_wallet_transfer",
-     "kraken_lab_compare",
-     "kraken_lab_curve",
-     "kraken_lab_new",
-     "kraken_lab_next",
-     "kraken_lab_score",
-     "kraken_lab_show",
-     "kraken_ledgers",
-     "kraken_ohlc",
-     "kraken_open_orders",
-     "kraken_order_amend",
-     "kraken_order_batch",
-     "kraken_order_buy",
-     "kraken_order_cancel",
-     "kraken_order_cancel_after",
-     "kraken_order_cancel_all",
-     "kraken_order_cancel_batch",
-     "kraken_order_edit",
-     "kraken_order_sell",
-     "kraken_orderbook",
-     "kraken_orderbook_grouped",
-     "kraken_orderbook_l3",
-     "kraken_pairs",
-     "kraken_paper_balance",
-     "kraken_paper_buy",
-     "kraken_paper_cancel",
-     "kraken_paper_cancel_all",
-     "kraken_paper_history",
-     "kraken_paper_init",
-     "kraken_paper_orders",
-     "kraken_paper_reset",
-     "kraken_paper_sell",
-     "kraken_paper_status",
-     "kraken_plugin_init",
-     "kraken_plugin_list",
-     "kraken_positions",
-     "kraken_query_ledgers",
-     "kraken_query_orders",
-     "kraken_query_trades",
-     "kraken_recipe_create",
-     "kraken_recipe_list",
-     "kraken_recipe_show",
-     "kraken_server_time",
-     "kraken_session_decisions",
-     "kraken_session_list",
-     "kraken_session_note",
-     "kraken_session_show",
-     "kraken_session_state_get",
-     "kraken_session_state_set",
-     "kraken_session_stop",
-     "kraken_spreads",
-     "kraken_status",
-     "kraken_subaccount_create",
-     "kraken_subaccount_transfer",
-     "kraken_tape_list",
-     "kraken_ticker",
-     "kraken_trade_balance",
-     "kraken_trades",
-     "kraken_trades_history",
-     "kraken_volume",
-     "kraken_wallet_transfer",
-     "kraken_withdraw",
-     "kraken_withdrawal_addresses",
-     "kraken_withdrawal_cancel",
-     "kraken_withdrawal_info",
-     "kraken_withdrawal_methods",
-     "kraken_withdrawal_status",
-     "kraken_workspace_balance",
-     "kraken_workspace_create",
-     "kraken_workspace_list",
-     "kraken_workspace_promote",
-     "kraken_workspace_report",
-     "kraken_workspace_reset",
-     "kraken_workspace_show",
-     "kraken_workspace_status"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/krakenfx/kraken-cli",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives",
@@ -5701,128 +3716,6 @@
   "levelWhy": "Reported hosted MCP.",
   "mcp": "remote",
   "name": "Gate",
-  "p0": {
-   "auth": [
-    "oauth",
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "0.1%/0.1%"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "0.09%/0.09%"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "理财 10% APR"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "费率总览"
-       }
-      ],
-      "sources": [
-       "https://www.gate.com/zh/fee"
-      ],
-      "url": "https://www.gate.com/zh/fee"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://www.gate.com/zh/fee"
-     }
-    ],
-    "url": "https://www.gate.com/zh/fee"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/gate/gate-mcp",
-   "sources": [
-    "https://github.com/gate/gate-mcp",
-    "https://github.com/gate/gate-mcp",
-    "https://github.com/gate/gate-skills"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": 38,
-    "names": [
-     "spot_trade",
-     "futures_trade",
-     "sub_account",
-     "dex_auth_google_login_start",
-     "dex_auth_google_login_poll",
-     "dex_auth_login_google_wallet",
-     "dex_auth_gate_login_start",
-     "dex_auth_gate_login_poll",
-     "dex_auth_login_gate_wallet",
-     "dex_auth_logout",
-     "dex_wallet_get_addresses",
-     "dex_wallet_get_token_list",
-     "dex_wallet_get_total_asset",
-     "dex_wallet_sign_message",
-     "dex_wallet_sign_transaction",
-     "dex_chain_config",
-     "dex_tx_gas",
-     "dex_tx_transfer_preview",
-     "dex_tx_approve_preview",
-     "dex_tx_get_sol_unsigned",
-     "dex_tx_send_raw_transaction",
-     "dex_tx_quote",
-     "dex_tx_swap",
-     "dex_tx_swap_detail",
-     "dex_tx_list",
-     "dex_tx_detail",
-     "dex_tx_history_list",
-     "dex_market_get_kline",
-     "dex_market_get_tx_stats",
-     "dex_market_get_pair_liquidity",
-     "dex_token_list_swap_tokens",
-     "dex_token_list_cross_chain_bridge_tokens",
-     "dex_token_get_coin_info",
-     "dex_token_ranking",
-     "dex_token_get_coins_range_by_created_at",
-     "dex_token_get_risk_info",
-     "dex_agentic_report",
-     "dex_rpc_call"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/gate/gate-mcp",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives"
@@ -5942,49 +3835,6 @@
   "levelWhy": "Reported official CLI usable as a local MCP, with read-only mode.",
   "mcp": "local",
   "name": "MEXC",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.mexc.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/mexcdevelop/apidocs"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/mexcdevelop/apidocs",
-   "sources": [
-    "https://github.com/mexcdevelop/apidocs",
-    "https://github.com/mexcdevelop/apidocs",
-    "https://github.com/mncrftfrcnm/mexc-agent-trading-skills"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/mexcdevelop/apidocs",
-    "status": "unknown"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives"
@@ -6113,49 +3963,6 @@
   "levelWhy": "Public API; MCP only through community wrappers such as CCXT.",
   "mcp": "community",
   "name": "KuCoin",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.kucoin.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/Kucoin/kucoin-skills-hub",
-   "sources": [
-    "https://github.com/Kucoin/kucoin-skills-hub",
-    "https://github.com/Kucoin/kucoin-skills-hub",
-    "https://github.com/Kucoin/kucoin-universal-sdk"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/Kucoin/kucoin-skills-hub",
-    "status": "unknown"
-   }
-  },
   "products": [
    "crypto-spot",
    "crypto-derivatives"
@@ -6265,74 +4072,6 @@
   "levelWhy": "Public API with agent (API) wallets that cannot withdraw; MCP from the community.",
   "mcp": "community",
   "name": "Hyperliquid",
-  "p0": {
-   "auth": [
-    "wallet-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://hyperliquid.xyz"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/edkdev/hyperliquid-mcp",
-   "sources": [
-    "https://github.com/edkdev/hyperliquid-mcp",
-    "https://hyperliquid.gitbook.io/hyperliquid-docs",
-    "https://github.com/edkdev/hyperliquid-mcp"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": "2026-12-10",
-    "count": 24,
-    "names": [
-     "hyperliquid_get_account_info",
-     "hyperliquid_get_positions",
-     "hyperliquid_get_balance",
-     "hyperliquid_place_order",
-     "hyperliquid_place_bracket_order",
-     "hyperliquid_cancel_order",
-     "hyperliquid_cancel_all_orders",
-     "hyperliquid_modify_order",
-     "hyperliquid_place_twap_order",
-     "hyperliquid_cancel_twap_order",
-     "hyperliquid_get_open_orders",
-     "hyperliquid_get_order_status",
-     "hyperliquid_get_user_fills",
-     "hyperliquid_get_user_funding",
-     "hyperliquid_get_meta",
-     "hyperliquid_get_all_mids",
-     "hyperliquid_get_order_book",
-     "hyperliquid_get_recent_trades",
-     "hyperliquid_get_historical_funding",
-     "hyperliquid_get_candles",
-     "hyperliquid_vault_details",
-     "hyperliquid_vault_performance",
-     "hyperliquid_get_server_time",
-     "get_meta"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/edkdev/hyperliquid-mcp",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "crypto-derivatives",
    "crypto-spot",
@@ -6445,88 +4184,6 @@
   "levelWhy": "Public API; no MCP found.",
   "mcp": "none",
   "name": "Bitstamp",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/ccxt/ccxt/releases/tag/v4.5.97",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "SG"
-    ],
-    "documented": true,
-    "note": "Recorded 16 fee line(s) from 1 source(s); markets: SG.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "- Stablecoins: 0.5%"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "- Other crypto-assets: 1.8%"
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "Wire transfer return: 0.25% (min fee = 50 EUR)"
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "SEPA transfer return: 0.25% (min fee = 25 EUR)"
-       }
-      ],
-      "sources": [
-       "https://www.bitstamp.net/fee-schedule/"
-      ],
-      "url": "https://www.bitstamp.net/fee-schedule/"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "SG",
-      "url": "https://www.bitstamp.net/fee-schedule/"
-     }
-    ],
-    "url": "https://www.bitstamp.net/fee-schedule/"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/ccxt/ccxt"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/ccxt/ccxt",
-   "sources": [
-    "https://github.com/ccxt/ccxt",
-    "https://www.bitstamp.net/api/",
-    "https://github.com/ccxt/ccxt"
-   ],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "crypto-spot"
   ],
@@ -6649,45 +4306,6 @@
   "levelWhy": "Reported Delegation Toolkit with scoped, limited permissions for agents and x402 support.",
   "mcp": "local",
   "name": "MetaMask",
-  "p0": {
-   "auth": [
-    "wallet-key"
-   ],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://metamask.io"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/MetaMask/agent-skills",
-   "sources": [],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "onchain"
   ],
@@ -6803,49 +4421,6 @@
   "levelWhy": "Reported official local MCP server with scoped session keys.",
   "mcp": "local",
   "name": "Phantom",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://phantom.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/phantom/phantom-agent-kit",
-   "sources": [
-    "https://github.com/phantom/phantom-agent-kit",
-    "https://github.com/phantom/phantom-agent-kit",
-    "https://docs.phantom.com"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/phantom/phantom-agent-kit",
-    "status": "unknown"
-   }
-  },
   "products": [
    "onchain"
   ],
@@ -6987,105 +4562,6 @@
   "levelWhy": "Official MCP with OAuth, read-only: positions, prices, orders and account data. Available in ChatGPT for IG Australia; Claude support announced as coming soon.",
   "mcp": "remote",
   "name": "IG",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 4 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "1.0% fee applies for CFD trades in a currency different from your account’s base currency"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "2.3%* of the transaction amount, levied by the card processor. We recommend checking with your bank or card issuer for further details."
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "OTC leveraged products, including CFDs, are complex investments, which come with a high risk of losing money rapidly due to leverage. 80% of retail client account lose money when trading OTC leveraged products, including CFDs, with this investment provider."
-       }
-      ],
-      "sources": [
-       "https://www.ig.com/en/charges"
-      ],
-      "url": "https://www.ig.com/en/charges"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://www.ig.com/en/charges"
-     }
-    ],
-    "url": "https://www.ig.com/en/charges"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/kea0811/ig-trading-mcp"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://github.com/kea0811/ig-trading-mcp",
-   "sources": [
-    "https://github.com/kea0811/ig-trading-mcp",
-    "https://www.ig.com/au/trading-platforms/ai-assistant",
-    "https://labs.ig.com/"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": 21,
-    "names": [
-     "ig_login",
-     "ig_logout",
-     "ig_get_accounts",
-     "ig_switch_account",
-     "ig_get_account_activity",
-     "ig_get_positions",
-     "ig_create_position",
-     "ig_update_position",
-     "ig_close_position",
-     "ig_close_all_positions",
-     "ig_get_working_orders",
-     "ig_create_working_order",
-     "ig_delete_working_order",
-     "ig_search_markets",
-     "ig_get_market_details",
-     "ig_get_historical_prices",
-     "ig_get_client_sentiment",
-     "ig_get_watchlists",
-     "ig_get_watchlist",
-     "ig_create_watchlist",
-     "ig_add_to_watchlist"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/kea0811/ig-trading-mcp",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "forex",
    "cfd",
@@ -7195,47 +4671,6 @@
   "levelWhy": "v20 REST and streaming API for live and practice accounts; MCP only from the community.",
   "mcp": "community",
   "name": "OANDA",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.oanda.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://developer.oanda.com/",
-   "sources": [
-    "https://developer.oanda.com/"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://developer.oanda.com/",
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd",
@@ -7328,46 +4763,6 @@
   "levelWhy": "Offers official REST and institutional FIX trading APIs upon account and AppKey approval, with no official or dedicated FOREX.com MCP server.",
   "mcp": "none",
   "name": "FOREX.com",
-  "p0": {
-   "auth": [
-    "api-key",
-    "credentials"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.forex.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd",
@@ -7483,87 +4878,6 @@
   "levelWhy": "No Pepperstone MCP. On a cTrader account you can use cTrader AI Agent Connect, the official MCP servers from Spotware.",
   "mcp": "local+remote",
   "name": "Pepperstone",
-  "p0": {
-   "auth": [
-    "api-key",
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 8 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "TradingView is available on our Razor CFD account, which offers raw spreads plus fixed commission-based pricing on forex and XAU/USD CFDs. FX spreads start from 0.0 points and Spot Gold spreads from 0.08 points"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": ", alongside a fixed, transparent commission from USD 3.50 per lot, per side. ​"
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "Trade CFDs on 90+ majors, minors and exotics, with tight spreads and elite trading tech."
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "24-hour trading, 5 days a week on select US share spread bets and CFDs. For exact timings, please refer to the instrument specifications in your trading platform."
-       }
-      ],
-      "sources": [
-       "https://pepperstone.com/en/platforms/tradingview"
-      ],
-      "url": "https://pepperstone.com/en/platforms/tradingview"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://pepperstone.com/en/platforms/tradingview"
-     }
-    ],
-    "url": "https://pepperstone.com/en/platforms/tradingview"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
-   "sources": [
-    "https://help.ctrader.com/ctrader-ai-agent-connect/"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd",
@@ -7690,88 +5004,6 @@
   "levelWhy": "No IC Markets MCP. On a cTrader account you can use cTrader AI Agent Connect, the official MCP servers from Spotware.",
   "mcp": "local+remote",
   "name": "IC Markets",
-  "p0": {
-   "auth": [
-    "api-key",
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 10 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "MetaTrader4 Raw Spread Commission Rates"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "(USD 0.07 round turn)"
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "IC's spreads are among the lowest across all major and minor currency pairs. In particular, our average EUR/USD spread* of 0.1 pips is one of the lowest in the world."
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "forex trading platforms. We are able to offer tight spreads in each of our platforms thanks to our mix of liquidity providers. Our pricing consists of over 25 different liquidity providers ensuring our spreads remain tight and liquidity deep 24/5"
-       }
-      ],
-      "sources": [
-       "https://www.icmarkets.com/en/trading-pricing/spreads"
-      ],
-      "url": "https://www.icmarkets.com/en/trading-pricing/spreads"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://www.icmarkets.com/en/trading-pricing/spreads"
-     }
-    ],
-    "url": "https://www.icmarkets.com/en/trading-pricing/spreads"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://help.ctrader.com/ctrader-ai-agent-connect/"
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
-   "sources": [
-    "https://help.ctrader.com/ctrader-ai-agent-connect/",
-    "https://help.ctrader.com/open-api/"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd",
@@ -7921,56 +5153,6 @@
   "levelWhy": "cTrader AI Agent Connect: official local and remote MCP servers from Spotware. Works with any broker that gives you a cTrader account.",
   "mcp": "local+remote",
   "name": "cTrader (Spotware)",
-  "p0": {
-   "auth": [
-    "platform-login"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://ctrader.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/spotware/ctrader-agent-plugin",
-   "sources": [
-    "https://github.com/spotware/ctrader-agent-plugin",
-    "https://help.ctrader.com/ctrader-ai-agent-connect/",
-    "https://ctrader.com/mcp-ai-agent-connect"
-   ],
-   "tools": {
-    "access": "not-public",
-    "checked": "2026-12-10",
-    "count": 6,
-    "names": [
-     "get_balance",
-     "get_positions",
-     "create_order",
-     "get_deals",
-     "get_trendbars",
-     "cancel_order"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/spotware/ctrader-agent-plugin",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "forex",
    "cfd"
@@ -8062,43 +5244,6 @@
   "levelWhy": "No public retail trading API or official MCP server; FIX API is limited to institutional CMC Connect clients.",
   "mcp": "none",
   "name": "CMC Markets",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.cmcmarkets.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "etfs",
@@ -8191,43 +5336,6 @@
   "levelWhy": "Retail CFD WebTrader offers no public trading API or MCP server; APIs exist only for institutional/US futures infrastructure.",
   "mcp": "none",
   "name": "Plus500",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.plus500.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -8322,43 +5430,6 @@
   "levelWhy": "XTB officially discontinued its retail xAPI on March 14, 2025, leaving no public retail API or working official MCP server.",
   "mcp": "none",
   "name": "XTB",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.xtb.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "etfs",
@@ -8487,99 +5558,6 @@
   "mcp": "local",
   "mcpUrl": "https://github.com/capital-com-sv/capital-mcp",
   "name": "Capital.com",
-  "p0": {
-   "auth": [
-    "api-key",
-    "session-token"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://open-api.capital.com#section/Changelog",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 13 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "0.7% of the spot forex rate for retail clients"
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "0.5% of the spot forex rate for Pro clients"
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "Currency conversion A conversion fee is payable on market denominated in a different currency to the trading account. The same FX mark-up is applied when transferring funds between sub-accounts in different currencies. | 0.7% of the spot forex rate for retail clients 0.5% of the spot forex rate for Pro clients"
-       },
-       {
-        "category": "fx",
-        "label": "FX conversion",
-        "text": "The spread is 1 point."
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "Minimum deposit | 20 SGD/USD/EUR/GBP"
-       },
-       {
-        "category": "funding",
-        "label": "Deposit / withdrawal",
-        "text": "Minimum withdrawal | 20 SGD/USD/EUR/GBP"
-       }
-      ],
-      "sources": [
-       "https://capital.com/en-sg/ways-to-trade/fees-and-charges"
-      ],
-      "url": "https://capital.com/en-sg/ways-to-trade/fees-and-charges"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://capital.com/en-sg/ways-to-trade/fees-and-charges"
-     }
-    ],
-    "url": "https://capital.com/en-sg/ways-to-trade/fees-and-charges"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/capital-com-sv/capital-mcp"
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/capital-com-sv/capital-mcp",
-   "sources": [
-    "https://github.com/capital-com-sv/capital-mcp",
-    "https://github.com/capital-com-sv/capital-mcp",
-    "https://open-api.capital.com"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/capital-com-sv/capital-mcp",
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd",
@@ -8686,49 +5664,6 @@
   "levelWhy": "Provides official trading APIs (ForexConnect SDK, FIX API, Java API, and REST API) but no official MCP server.",
   "mcp": "none",
   "name": "FXCM",
-  "p0": {
-   "auth": [
-    "api-key",
-    "credentials"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.fxcm.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/fxcm/ForexConnectAPI",
-   "sources": [
-    "https://github.com/fxcm/ForexConnectAPI",
-    "https://github.com/fxcm/ForexConnectAPI"
-   ],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd",
@@ -8867,88 +5802,6 @@
   "mcp": "remote",
   "mcpUrl": "https://mcp-live.tradovateapi.com/mcp",
   "name": "NinjaTrader",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/NT-NinjaTrader/mcp-skills/releases/tag/v0.2.0",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "GLOBAL"
-    ],
-    "documented": true,
-    "note": "Recorded 8 fee line(s) from 1 source(s); markets: GLOBAL.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "NTC is registered with the Commodity Futures Trading Commission (“CFTC”) as a futures commission merchant (“FCM”) and is a National Futures Association (“NFA”) Member (NFA ID: 0309379). Questions related to brokerage accounts should be directed to your broker."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Experience advanced trading technology, $10 day trading margins, and low commissions — all with the #1 rated futures broker*."
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Intraday margins from $10 on E-Nanos and $50 on select Micro E-minis."
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "your account must meet the initial margin requirements 15 minutes prior to the session close"
-       }
-      ],
-      "sources": [
-       "https://ninjatrader.com/pricing/"
-      ],
-      "url": "https://ninjatrader.com/pricing/"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "GLOBAL",
-      "url": "https://ninjatrader.com/pricing/"
-     }
-    ],
-    "url": "https://ninjatrader.com/pricing/"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/NT-NinjaTrader/mcp-skills"
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "verified"
-   },
-   "setup_url": "https://github.com/NT-NinjaTrader/mcp-skills",
-   "sources": [
-    "https://github.com/NT-NinjaTrader/mcp-skills",
-    "https://docs.ninjatrader.com/mcp/connect",
-    "https://github.com/NT-NinjaTrader/mcp-skills"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": null,
-    "names": [],
-    "note": "HTTP 401: invalid or missing bearer token.",
-    "source": "https://mcp-live.tradovateapi.com/mcp",
-    "status": "verified"
-   }
-  },
   "products": [
    "futures"
   ],
@@ -9089,87 +5942,6 @@
   "levelWhy": "Official TradeStation MCP connector for Claude and ChatGPT. Whether agents can place orders through it is not confirmed here.",
   "mcp": "remote",
   "name": "TradeStation",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "US"
-    ],
-    "documented": true,
-    "note": "Recorded 14 fee line(s) from 1 source(s); markets: US.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Futures contracts traded through the FuturesPlus platform will incur a fee of $1.75 per contract, per side."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "$150 per contract + any applicable delivery costs and exchange fees"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Position | Margin accounts 2 | Cash accounts"
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Long stock | Buy stock or ETF | Margin accounts 2 – Intraday 3 25% value of the position | Margin accounts 2 – Overnight 50% value of the position | Cash accounts 100% cost of the position"
-       }
-      ],
-      "sources": [
-       "https://www.tradestation.com/pricing/"
-      ],
-      "url": "https://www.tradestation.com/pricing/"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "url": "https://www.tradestation.com/pricing/"
-     }
-    ],
-    "url": "https://www.tradestation.com/pricing/"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://tradestation.com/platforms-and-tools/mcp/",
-   "sources": [
-    "https://tradestation.com/platforms-and-tools/mcp/",
-    "https://www.tradestation.com/insights/2026/02/17/mcp-ai-brokerage-accounts/"
-   ],
-   "tools": {
-    "access": "oauth",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "The public endpoint requires OAuth; tool names are only available after the user authorizes the client.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -9278,100 +6050,6 @@
   "levelWhy": "Public API with community MCPs. Tradovate is part of NinjaTrader; whether the NinjaTrader MCP covers Tradovate accounts is not confirmed.",
   "mcp": "community",
   "name": "Tradovate",
-  "p0": {
-   "auth": [
-    "oauth",
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/0xjmp/mcp-tradovate/releases/tag/v0.0.10",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": "2026-12-10",
-    "countries": [
-     "US"
-    ],
-    "documented": true,
-    "note": "Recorded 7 fee line(s) from 1 source(s); markets: US.",
-    "schedule": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "items": [
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "NTC is registered with the Commodity Futures Trading Commission (“CFTC”) as a futures commission merchant (“FCM”) and is a National Futures Association (“NFA”) Member (NFA ID: 0309379). Questions related to brokerage accounts should be directed to your broker."
-       },
-       {
-        "category": "commission",
-        "label": "Commission",
-        "text": "Experience advanced trading technology, $10 day trading margins, and low commissions — all with the #1 rated futures broker*."
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "Intraday margins from $10 on E-Nanos and $50 on select Micro E-minis."
-       },
-       {
-        "category": "other",
-        "label": "Other",
-        "text": "your account must meet the initial margin requirements 15 minutes prior to the session close"
-       }
-      ],
-      "sources": [
-       "https://www.tradovate.com/pricing/"
-      ],
-      "url": "https://www.tradovate.com/pricing/"
-     }
-    ],
-    "sources": [
-     {
-      "checked": "2026-12-10",
-      "country": "US",
-      "url": "https://www.tradovate.com/pricing/"
-     }
-    ],
-    "url": "https://www.tradovate.com/pricing/"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/0xjmp/mcp-tradovate"
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/0xjmp/mcp-tradovate",
-   "sources": [
-    "https://github.com/0xjmp/mcp-tradovate",
-    "https://api.tradovate.com/"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": "2026-12-10",
-    "count": 11,
-    "names": [
-     "get_accounts",
-     "get_positions",
-     "get_risk_limits",
-     "set_risk_limits",
-     "place_order",
-     "cancel_order",
-     "get_fills",
-     "get_contracts",
-     "get_market_data",
-     "get_historical_data",
-     "start_time"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/0xjmp/mcp-tradovate",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "futures"
   ],
@@ -9466,45 +6144,6 @@
   "levelWhy": "No official MCP server or proprietary REST API; programmatic futures trading is supported through third-party Rithmic (R|API+/FIX) and CQG (Web API/FIX) routing APIs.",
   "mcp": "none",
   "name": "AMP Futures",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.ampfutures.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": true,
-    "note": "A paper, demo, sandbox or testnet mode is documented.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "futures"
   ],
@@ -9620,72 +6259,6 @@
   "mcp": "remote",
   "mcpUrl": "https://api.elections.kalshi.com/mcp",
   "name": "Kalshi",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": false,
-   "changelog_url": "https://docs.kalshi.com/changelog",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://kalshi.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://docs.kalshi.com/getting_started/mcp"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "verified"
-   },
-   "setup_url": "https://docs.kalshi.com/getting_started/mcp",
-   "sources": [
-    "https://docs.kalshi.com/getting_started/mcp",
-    "https://docs.kalshi.com"
-   ],
-   "tools": {
-    "access": "open",
-    "checked": "2026-12-10",
-    "count": 23,
-    "names": [
-     "create_price_alert",
-     "delete_price_alert",
-     "get_balance",
-     "get_event_odds",
-     "get_fills",
-     "get_market",
-     "get_market_links",
-     "get_market_orderbook",
-     "get_orders",
-     "get_perps_balance",
-     "get_perps_fills",
-     "get_perps_market",
-     "get_perps_market_links",
-     "get_perps_market_orderbook",
-     "get_perps_orders",
-     "get_perps_positions",
-     "get_perps_risk",
-     "get_positions",
-     "get_price_alerts",
-     "get_settlements",
-     "search_markets",
-     "search_perps_markets",
-     "submit_feedback"
-    ],
-    "note": "Tool names returned by tools/list without authentication.",
-    "source": "https://api.elections.kalshi.com/mcp",
-    "status": "verified"
-   }
-  },
   "products": [
    "prediction",
    "crypto-derivatives"
@@ -9806,49 +6379,6 @@
   "levelWhy": "No official MCP. Official open-source agent framework (Polymarket/agents) and CLOB client; MCP servers come from the community.",
   "mcp": "community",
   "name": "Polymarket",
-  "p0": {
-   "auth": [
-    "wallet-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "An official pricing or fee page is linked from the source docs.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://docs.polymarket.com/trading/fees"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "Rate limiting is mentioned in the official source, but no numeric limit is published.",
-    "source": "https://github.com/Polymarket/agents"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/Polymarket/agents",
-   "sources": [
-    "https://github.com/Polymarket/agents",
-    "https://github.com/Polymarket/agents",
-    "https://docs.polymarket.com/"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/Polymarket/agents",
-    "status": "unknown"
-   }
-  },
   "products": [
    "prediction",
    "onchain"
@@ -9947,63 +6477,6 @@
   "levelWhy": "Official REST API with OAuth can read accounts and place orders; no official MCP, but community MCP servers wrap the API.",
   "mcp": "community",
   "name": "E*Trade (Morgan Stanley)",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://us.etrade.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/davdunc/mcp_etrade",
-   "sources": [
-    "https://github.com/davdunc/mcp_etrade"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": "2026-12-10",
-    "count": 15,
-    "names": [
-     "get_account_balance",
-     "list_transactions",
-     "get_transaction_details",
-     "get_daily_risk_status",
-     "create_watch_list",
-     "get_watch_lists",
-     "update_watch_list",
-     "delete_watch_list",
-     "get_option_chains",
-     "get_option_expire_dates",
-     "get_quotes",
-     "lookup_product",
-     "list_alerts",
-     "delete_alerts",
-     "get_alert_details"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/davdunc/mcp_etrade",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -10095,43 +6568,6 @@
   "levelWhy": "US residents only. The legacy TradeKing API is retired and no MCP server exists.",
   "mcp": "none",
   "name": "Ally Invest",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.ally.com/invest/"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -10221,53 +6657,6 @@
   "levelWhy": "No public retail trading API. Community MCPs only automate the website, which Fidelity does not support for agents.",
   "mcp": "none",
   "name": "Fidelity",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": "https://github.com/jaketuring999/fidelity-mcp/releases/tag/v0.0.1",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.fidelity.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/jaketuring999/fidelity-mcp",
-   "sources": [
-    "https://github.com/jaketuring999/fidelity-mcp"
-   ],
-   "tools": {
-    "access": "none",
-    "checked": "2026-12-10",
-    "count": 7,
-    "names": [
-     "fidelity_list_accounts",
-     "fidelity_get_account_balance",
-     "fidelity_get_positions",
-     "fidelity_get_tax_lots",
-     "fidelity_get_performance",
-     "fidelity_get_balance_history",
-     "fidelity_get_monthly_funding"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/jaketuring999/fidelity-mcp",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -10357,43 +6746,6 @@
   "levelWhy": "No public trading API or MCP. SoFi's Composer automates strategies inside SoFi, but an outside agent cannot drive it.",
   "mcp": "none",
   "name": "SoFi Invest",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.sofi.com/invest/"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -10485,43 +6837,6 @@
   "levelWhy": "No public trading API or MCP. Serves Australia and New Zealand; the UK business closed in 2024.",
   "mcp": "none",
   "name": "Stake",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://hellostake.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "etfs"
@@ -10610,43 +6925,6 @@
   "levelWhy": "No public retail trading API. MarketSpeed II offers an Excel/RSS data feed, not an agent-ready API.",
   "mcp": "none",
   "name": "Rakuten Securities",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.rakuten-sec.co.jp"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -10739,43 +7017,6 @@
   "levelWhy": "Retail clients get no self-serve trading API. A futures and options API exists only for certified vendor partners.",
   "mcp": "none",
   "name": "SBI Securities",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.sbisec.co.jp"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -10868,43 +7109,6 @@
   "levelWhy": "Partner-only API for fund orders. No self-serve retail trading API and no MCP.",
   "mcp": "none",
   "name": "Monex",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.monex.co.jp"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -10998,43 +7202,6 @@
   "levelWhy": "Stock broking in Singapore and Hong Kong with no public API or MCP.",
   "mcp": "none",
   "name": "DBS Vickers",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.dbsvickers.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "etfs"
@@ -11124,43 +7291,6 @@
   "levelWhy": "Retail brokerage and managed portfolios in Singapore, Hong Kong and Australia; no public API or MCP.",
   "mcp": "none",
   "name": "Syfe",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.syfe.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "etfs",
@@ -11250,43 +7380,6 @@
   "levelWhy": "Retail clients have no public API. FIX connectivity is institutional or white-label only, and no MCP exists.",
   "mcp": "none",
   "name": "Phillip Nova",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.phillipnova.com.sg"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -11389,56 +7482,6 @@
   "levelWhy": "No official API. A community read-only MCP server exists and relies on DEGIRO's private session.",
   "mcp": "community",
   "name": "DEGIRO",
-  "p0": {
-   "auth": [
-    "credentials"
-   ],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.degiro.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/ivanrad07/degiro-mcp",
-   "sources": [
-    "https://github.com/ivanrad07/degiro-mcp"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": "2026-12-10",
-    "count": 8,
-    "names": [
-     "get_portfolio",
-     "get_account_summary",
-     "get_transactions",
-     "get_cash_movements",
-     "get_open_orders",
-     "get_order_history",
-     "get_upcoming_payments",
-     "search_products"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/ivanrad07/degiro-mcp",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -11540,47 +7583,6 @@
   "levelWhy": "No public API or official MCP. A community MCP server can read the account and place orders through a private interface.",
   "mcp": "community",
   "name": "Trade Republic",
-  "p0": {
-   "auth": [
-    "credentials"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://traderepublic.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/visusnet/trade-republic-mcp-server",
-   "sources": [
-    "https://github.com/visusnet/trade-republic-mcp-server"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "Local or community server; the tool list lives in the repository or its docs.",
-    "source": "https://github.com/visusnet/trade-republic-mcp-server",
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "etfs",
@@ -11682,45 +7684,6 @@
   "mcp": "remote",
   "mcpUrl": "https://mcp.scalable.capital/mcp",
   "name": "Scalable Capital",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.scalable.capital"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": "https://mcp.scalable.capital/mcp"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": null,
-    "names": [],
-    "note": "HTTP 401: bearer access token required.",
-    "source": "https://mcp.scalable.capital/mcp",
-    "status": "verified"
-   }
-  },
   "products": [
    "stocks",
    "etfs",
@@ -11821,45 +7784,6 @@
   "mcp": "remote",
   "mcpUrl": "https://mcp.revolut.com/revolut-x",
   "name": "Revolut",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.revolut.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": "https://mcp.revolut.com/revolut-x"
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "oauth",
-    "checked": "2026-12-10",
-    "count": null,
-    "names": [],
-    "note": "HTTP 401: authentication required before tools/list.",
-    "source": "https://mcp.revolut.com/revolut-x",
-    "status": "verified"
-   }
-  },
   "products": [
    "stocks",
    "etfs",
@@ -11950,43 +7874,6 @@
   "levelWhy": "UK retail platform with no public API and no MCP server.",
   "mcp": "none",
   "name": "Hargreaves Lansdown",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.hl.co.uk"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "etfs"
@@ -12084,45 +7971,6 @@
   "levelWhy": "Official banking and trading APIs, but no MCP server. An agent needs code written against the API.",
   "mcp": "none",
   "name": "Swissquote",
-  "p0": {
-   "auth": [
-    "oauth"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.swissquote.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -12226,62 +8074,6 @@
   "levelWhy": "Official external API with key and signed login supports trading; a community MCP server is read-only.",
   "mcp": "community",
   "name": "Nordnet",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": "https://github.com/hpasic/nordnet-mcp/releases/tag/latest",
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.nordnet.se"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": "https://github.com/hpasic/nordnet-mcp",
-   "sources": [
-    "https://github.com/hpasic/nordnet-mcp"
-   ],
-   "tools": {
-    "access": "local",
-    "checked": "2026-12-10",
-    "count": 14,
-    "names": [
-     "list_accounts",
-     "get_account_info",
-     "get_positions",
-     "get_trades",
-     "get_ledgers",
-     "get_orders",
-     "get_daily_transactions",
-     "get_instrument",
-     "lookup_instrument",
-     "search_stocks",
-     "check_suitability",
-     "get_countries",
-     "get_instrument_types",
-     "get_search_attributes"
-    ],
-    "note": "Tool names aggregated from the official repository README; not executed by us.",
-    "source": "https://github.com/hpasic/nordnet-mcp",
-    "status": "aggregated"
-   }
-  },
   "products": [
    "stocks",
    "options",
@@ -12374,43 +8166,6 @@
   "levelWhy": "CFD and FX broker on MT4/MT5 with no public API and no MCP server.",
   "mcp": "none",
   "name": "Admirals",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://admiralmarkets.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd"
@@ -12501,43 +8256,6 @@
   "levelWhy": "Forex and CFD broker with no public API and no MCP server.",
   "mcp": "none",
   "name": "AvaTrade",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.avatrade.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd"
@@ -12634,45 +8352,6 @@
   "levelWhy": "Official API can read accounts and trade FX and CFDs via code; no MCP server.",
   "mcp": "none",
   "name": "Exness",
-  "p0": {
-   "auth": [
-    "api-key"
-   ],
-   "can_place_orders": true,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.exness.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd",
@@ -12762,43 +8441,6 @@
   "levelWhy": "CFD and FX broker on MT4/MT5 and cTrader with no public API and no MCP server.",
   "mcp": "none",
   "name": "FP Markets",
-  "p0": {
-   "auth": [],
-   "can_place_orders": false,
-   "changelog_url": null,
-   "checked": "2026-12-10",
-   "fees": {
-    "changes": 0,
-    "checked": null,
-    "countries": [],
-    "documented": false,
-    "note": "Trading and account fees are set by the provider; the MCP docs do not list them.",
-    "schedule": [],
-    "sources": [],
-    "url": "https://www.fpmarkets.com"
-   },
-   "rate_limits": {
-    "documented": false,
-    "note": "The public MCP docs do not publish a rate limit; treat the endpoint as shared infrastructure.",
-    "source": null
-   },
-   "sandbox": {
-    "documented": false,
-    "note": "No sandbox or demo mode is documented; a live account may be required for order tests.",
-    "status": "reported"
-   },
-   "setup_url": null,
-   "sources": [],
-   "tools": {
-    "access": "none",
-    "checked": null,
-    "count": null,
-    "names": [],
-    "note": "No MCP server is documented for this platform.",
-    "source": null,
-    "status": "unknown"
-   }
-  },
   "products": [
    "forex",
    "cfd"
