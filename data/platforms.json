@@ -4657,9 +4657,9 @@
     "url": "https://developer.oanda.com/"
    },
    {
-    "claim": "Community-built MCP servers such as BJLG-92/oanda-mcp-server wrap the OANDA v20 REST API for AI agents; no official OANDA MCP server exists.",
+    "claim": "Community-built MCP servers such as florinel-chis/oanda-mcp wrap the OANDA v20 REST API for AI agents; no official OANDA MCP server exists.",
     "status": "reported",
-    "url": "https://github.com/BJLG-92/oanda-mcp-server"
+    "url": "https://github.com/florinel-chis/oanda-mcp"
    }
   ],
   "guardrails": [
@@ -5540,7 +5540,7 @@
    {
     "claim": "Capital.com provides a public REST and WebSocket Open API with separate production and demo endpoints.",
     "status": "reported",
-    "url": "https://capital.com/en-int/api"
+    "url": "https://open-api.capital.com/"
    }
   ],
   "guardrails": [
