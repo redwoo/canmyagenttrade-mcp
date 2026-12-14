@@ -19,7 +19,7 @@ import { insertQuestion, searchPublishedQuestions, type QaSearchHit } from "./qa
 
 export const MCP_PATH = "/mcp";
 export const SERVER_NAME = "canmyagenttrade";
-export const SERVER_VERSION = "1.0.15";
+export const SERVER_VERSION = "1.0.16";
 export const PROTOCOL_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"] as const;
 export const DEFAULT_PROTOCOL_VERSION = "2025-06-18";
 export const SOURCE = "https://canmyagenttrade.com";
@@ -1117,6 +1117,13 @@ function listAgents(args: Record<string, unknown>): Record<string, unknown> {
   return { count: rows.length, agents: rows };
 }
 
+function compareQualifies(a: Platform, b: Platform): boolean {
+  if (a.slug === b.slug || a.kind !== b.kind) return false;
+  if (a.level < 3 || b.level < 3) return false;
+  const shared = a.products.filter((product) => b.products.includes(product));
+  return shared.length >= 2;
+}
+
 function comparePlatforms(args: Record<string, unknown>): Record<string, unknown> {
   const values = argStringArray(args, "platforms", 2, 4);
   const agentValue = argString(args, "agent");
@@ -1162,12 +1169,22 @@ function comparePlatforms(args: Record<string, unknown>): Record<string, unknown
     });
   }
 
+  const qualifies =
+    resolved.length === 2
+      ? compareQualifies(resolved[0], resolved[1])
+      : resolved.every((platform, index) =>
+          resolved
+            .slice(index + 1)
+            .every((other) => compareQualifies(platform, other))
+        );
+
   return {
     platforms: resolved.map((platform) => ({
       slug: platform.slug,
       name: platform.name,
       page_url: pageUrl(platform),
     })),
+    qualifies,
     rows,
   };
 }
