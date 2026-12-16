@@ -7,7 +7,7 @@ Ask your AI agent which brokers, crypto exchanges and prediction markets it can 
 - **Website:** https://canmyagenttrade.com
 - **Data in this repo:** [`data/`](data/) — a snapshot of the site's public JSON, refreshed after each data update
 
-The data covers 51 platforms and 22 agent clients (Claude, ChatGPT, Codex, Cursor, Gemini CLI, OpenClaw, OpenCode and more). Every fact is marked **verified** (a person opened the source on the date shown) or **reported** (first-pass research, not yet checked).
+The data covers 73 platforms and 23 agent clients (Claude, ChatGPT, Codex, Cursor, Gemini CLI, OpenClaw, OpenCode and more). Every fact is marked **verified** (a person opened the source on the date shown) or **reported** (first-pass research, not yet checked).
 
 This is information, not investment advice. Check each platform's own terms before you connect an agent to a real account.
 
@@ -41,7 +41,10 @@ Then ask things like:
 | `compare_platforms` | 2–4 platforms side by side |
 | `list_agents` | Agent clients and their MCP support |
 | `list_countries`, `list_markets` | Lookups |
-| `report_issue` | Tell us something is wrong or missing; returns a prefilled GitHub issue link |
+| `report_issue` | Tell us something is wrong or missing; returns a prefilled GitHub issue link and a receipt |
+| `ask_question` | Queue a question for human review (no guaranteed reply, no personal data) |
+| `search_answers` | Search answers a human reviewed and published |
+| `get_submission_status` | Check a `report_issue` or `ask_question` receipt without exposing stored details |
 
 ## Integration levels
 
